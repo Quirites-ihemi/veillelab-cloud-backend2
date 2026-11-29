@@ -14569,5 +14569,1940 @@
     "cible_id": "N2060",
     "page_source": "40",
     "chunk_id_source": "C1500"
+  },
+  {
+    "relation_id": "R146_01",
+    "publication_id": "PUB146",
+    "source_id": "N2061",
+    "type_relation": "REMET_EN_CAUSE",
+    "cible_id": "N2062",
+    "page_source": "19",
+    "chunk_id_source": "C1533"
+  },
+  {
+    "relation_id": "R146_02",
+    "publication_id": "PUB146",
+    "source_id": "N2061",
+    "type_relation": "MET_EN_EVIDENCE",
+    "cible_id": "N2063",
+    "page_source": "18;19",
+    "chunk_id_source": "C1533"
+  },
+  {
+    "relation_id": "R146_03",
+    "publication_id": "PUB146",
+    "source_id": "N0016",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2063",
+    "page_source": "18;19",
+    "chunk_id_source": "C1533"
+  },
+  {
+    "relation_id": "R146_04",
+    "publication_id": "PUB146",
+    "source_id": "N2070",
+    "type_relation": "APPARTIENT_A",
+    "cible_id": "N2069",
+    "page_source": "20",
+    "chunk_id_source": "C1536"
+  },
+  {
+    "relation_id": "R146_05",
+    "publication_id": "PUB146",
+    "source_id": "N2095",
+    "type_relation": "APPARTIENT_A",
+    "cible_id": "N2069",
+    "page_source": "20",
+    "chunk_id_source": "C1536;C1537"
+  },
+  {
+    "relation_id": "R146_06",
+    "publication_id": "PUB146",
+    "source_id": "N2100",
+    "type_relation": "CONCERNE",
+    "cible_id": "N0277",
+    "page_source": "20",
+    "chunk_id_source": "C1537"
+  },
+  {
+    "relation_id": "R146_07",
+    "publication_id": "PUB146",
+    "source_id": "N0277",
+    "type_relation": "ENTRAVE",
+    "cible_id": "N2071",
+    "page_source": "20",
+    "chunk_id_source": "C1537"
+  },
+  {
+    "relation_id": "R146_08",
+    "publication_id": "PUB146",
+    "source_id": "N2061",
+    "type_relation": "REMET_EN_CAUSE",
+    "cible_id": "N2064",
+    "page_source": "19",
+    "chunk_id_source": "C1534"
+  },
+  {
+    "relation_id": "R146_09",
+    "publication_id": "PUB146",
+    "source_id": "N2061",
+    "type_relation": "DOCUMENTE",
+    "cible_id": "N2065",
+    "page_source": "19;23",
+    "chunk_id_source": "C1534;C1543"
+  },
+  {
+    "relation_id": "R146_10",
+    "publication_id": "PUB146",
+    "source_id": "N2066",
+    "type_relation": "FAVORISE",
+    "cible_id": "N2067",
+    "page_source": "19",
+    "chunk_id_source": "C1534;C1535"
+  },
+  {
+    "relation_id": "R146_11",
+    "publication_id": "PUB146",
+    "source_id": "N2066",
+    "type_relation": "CONTRIBUE_A",
+    "cible_id": "N2068",
+    "page_source": "19",
+    "chunk_id_source": "C1535"
+  },
+  {
+    "relation_id": "R146_12",
+    "publication_id": "PUB146",
+    "source_id": "N2084",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2068",
+    "page_source": "19",
+    "chunk_id_source": "C1535"
+  },
+  {
+    "relation_id": "R146_13",
+    "publication_id": "PUB146",
+    "source_id": "N2085",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2068",
+    "page_source": "19",
+    "chunk_id_source": "C1535"
+  },
+  {
+    "relation_id": "R146_14",
+    "publication_id": "PUB146",
+    "source_id": "N2085",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2067",
+    "page_source": "19",
+    "chunk_id_source": "C1535"
+  },
+  {
+    "relation_id": "R146_15",
+    "publication_id": "PUB146",
+    "source_id": "N2082",
+    "type_relation": "ASSOCIATION",
+    "cible_id": "N2066",
+    "page_source": "23",
+    "chunk_id_source": "C1543"
+  },
+  {
+    "relation_id": "R146_16",
+    "publication_id": "PUB146",
+    "source_id": "N2061",
+    "type_relation": "PRESENTE",
+    "cible_id": "N2074",
+    "page_source": "20;21",
+    "chunk_id_source": "C1538"
+  },
+  {
+    "relation_id": "R146_17",
+    "publication_id": "PUB146",
+    "source_id": "N2090",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2074",
+    "page_source": "21",
+    "chunk_id_source": "C1538"
+  },
+  {
+    "relation_id": "R146_18",
+    "publication_id": "PUB146",
+    "source_id": "N2086",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2075",
+    "page_source": "21",
+    "chunk_id_source": "C1538"
+  },
+  {
+    "relation_id": "R146_19",
+    "publication_id": "PUB146",
+    "source_id": "N2087",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2075",
+    "page_source": "21",
+    "chunk_id_source": "C1538"
+  },
+  {
+    "relation_id": "R146_20",
+    "publication_id": "PUB146",
+    "source_id": "N2088",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2075",
+    "page_source": "21",
+    "chunk_id_source": "C1538"
+  },
+  {
+    "relation_id": "R146_21",
+    "publication_id": "PUB146",
+    "source_id": "N2089",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2076",
+    "page_source": "21",
+    "chunk_id_source": "C1539"
+  },
+  {
+    "relation_id": "R146_22",
+    "publication_id": "PUB146",
+    "source_id": "N2093",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2081",
+    "page_source": "22",
+    "chunk_id_source": "C1542"
+  },
+  {
+    "relation_id": "R146_23",
+    "publication_id": "PUB146",
+    "source_id": "N2094",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2081",
+    "page_source": "22",
+    "chunk_id_source": "C1542"
+  },
+  {
+    "relation_id": "R146_24",
+    "publication_id": "PUB146",
+    "source_id": "N2081",
+    "type_relation": "CONCERNE",
+    "cible_id": "N2083",
+    "page_source": "22",
+    "chunk_id_source": "C1542"
+  },
+  {
+    "relation_id": "R146_25",
+    "publication_id": "PUB146",
+    "source_id": "N2093",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2083",
+    "page_source": "22",
+    "chunk_id_source": "C1542"
+  },
+  {
+    "relation_id": "R146_26",
+    "publication_id": "PUB146",
+    "source_id": "N2094",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2083",
+    "page_source": "22",
+    "chunk_id_source": "C1542"
+  },
+  {
+    "relation_id": "R146_27",
+    "publication_id": "PUB146",
+    "source_id": "N2061",
+    "type_relation": "PRESENTE",
+    "cible_id": "N2077",
+    "page_source": "21",
+    "chunk_id_source": "C1539"
+  },
+  {
+    "relation_id": "R146_28",
+    "publication_id": "PUB146",
+    "source_id": "N2079",
+    "type_relation": "PEUT_CONTRIBUER_A",
+    "cible_id": "N2078",
+    "page_source": "22",
+    "chunk_id_source": "C1540"
+  },
+  {
+    "relation_id": "R146_29",
+    "publication_id": "PUB146",
+    "source_id": "N2080",
+    "type_relation": "ENTRAVE",
+    "cible_id": "N2078",
+    "page_source": "22",
+    "chunk_id_source": "C1541"
+  },
+  {
+    "relation_id": "R146_30",
+    "publication_id": "PUB146",
+    "source_id": "N2097",
+    "type_relation": "ASSOCIATION",
+    "cible_id": "N2098",
+    "page_source": "23",
+    "chunk_id_source": "C1543"
+  },
+  {
+    "relation_id": "R146_31",
+    "publication_id": "PUB146",
+    "source_id": "N2098",
+    "type_relation": "APPARTIENT_A",
+    "cible_id": "N2096",
+    "page_source": "23",
+    "chunk_id_source": "C1543"
+  },
+  {
+    "relation_id": "R146_32",
+    "publication_id": "PUB146",
+    "source_id": "N2099",
+    "type_relation": "CARACTERISE",
+    "cible_id": "N2072",
+    "page_source": "20",
+    "chunk_id_source": "C1538"
+  },
+  {
+    "relation_id": "R146_33",
+    "publication_id": "PUB146",
+    "source_id": "N2099",
+    "type_relation": "CONSTITUE",
+    "cible_id": "N2073",
+    "page_source": "20",
+    "chunk_id_source": "C1538"
+  },
+  {
+    "relation_id": "R146_34",
+    "publication_id": "PUB146",
+    "source_id": "N2100",
+    "type_relation": "CONCERNE",
+    "cible_id": "N2068",
+    "page_source": "19",
+    "chunk_id_source": "C1535"
+  },
+  {
+    "relation_id": "R146_35",
+    "publication_id": "PUB146",
+    "source_id": "N2100",
+    "type_relation": "DEVELOPPE",
+    "cible_id": "N2081",
+    "page_source": "22",
+    "chunk_id_source": "C1542"
+  },
+  {
+    "relation_id": "R146_36",
+    "publication_id": "PUB146",
+    "source_id": "N2098",
+    "type_relation": "ASSOCIATION",
+    "cible_id": "N2066",
+    "page_source": "19;22;23",
+    "chunk_id_source": "C1534;C1540;C1543"
+  },
+  {
+    "relation_id": "R146_37",
+    "publication_id": "PUB146",
+    "source_id": "N2100",
+    "type_relation": "ASSOCIATION",
+    "cible_id": "N2076",
+    "page_source": "21",
+    "chunk_id_source": "C1539"
+  },
+  {
+    "relation_id": "R146_38",
+    "publication_id": "PUB146",
+    "source_id": "N2099",
+    "type_relation": "ASSOCIATION",
+    "cible_id": "N2077",
+    "page_source": "21",
+    "chunk_id_source": "C1539"
+  },
+  {
+    "relation_id": "R147_01",
+    "publication_id": "PUB147",
+    "source_id": "N2101",
+    "type_relation": "APPARTIENT_A",
+    "cible_id": "N0292",
+    "page_source": "01:05–01:08",
+    "chunk_id_source": "C1544"
+  },
+  {
+    "relation_id": "R147_02",
+    "publication_id": "PUB147",
+    "source_id": "N0292",
+    "type_relation": "APPARTIENT_A",
+    "cible_id": "N2069",
+    "page_source": "00:04–00:23",
+    "chunk_id_source": "C1544"
+  },
+  {
+    "relation_id": "R147_03",
+    "publication_id": "PUB147",
+    "source_id": "N0292",
+    "type_relation": "ASSURE",
+    "cible_id": "N2104",
+    "page_source": "06:06–06:23",
+    "chunk_id_source": "C1546"
+  },
+  {
+    "relation_id": "R147_04",
+    "publication_id": "PUB147",
+    "source_id": "N0292",
+    "type_relation": "ASSURE",
+    "cible_id": "N2105",
+    "page_source": "06:25–06:50",
+    "chunk_id_source": "C1546"
+  },
+  {
+    "relation_id": "R147_05",
+    "publication_id": "PUB147",
+    "source_id": "N0292",
+    "type_relation": "ASSURE",
+    "cible_id": "N2106",
+    "page_source": "51:23–51:54",
+    "chunk_id_source": "C1560"
+  },
+  {
+    "relation_id": "R147_06",
+    "publication_id": "PUB147",
+    "source_id": "N0292",
+    "type_relation": "SE_CARACTERISE_PAR",
+    "cible_id": "N2107",
+    "page_source": "15:34–15:57",
+    "chunk_id_source": "C1550"
+  },
+  {
+    "relation_id": "R147_07",
+    "publication_id": "PUB147",
+    "source_id": "N2108",
+    "type_relation": "ENCADRE",
+    "cible_id": "N0292",
+    "page_source": "12:52–13:23",
+    "chunk_id_source": "C1550"
+  },
+  {
+    "relation_id": "R147_08",
+    "publication_id": "PUB147",
+    "source_id": "N2137",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2105",
+    "page_source": "42:26–42:55",
+    "chunk_id_source": "C1558"
+  },
+  {
+    "relation_id": "R147_09",
+    "publication_id": "PUB147",
+    "source_id": "N0292",
+    "type_relation": "ASSURE",
+    "cible_id": "N2112",
+    "page_source": "09:01–10:28",
+    "chunk_id_source": "C1548"
+  },
+  {
+    "relation_id": "R147_10",
+    "publication_id": "PUB147",
+    "source_id": "N2112",
+    "type_relation": "CONCERNE",
+    "cible_id": "N0293",
+    "page_source": "09:01–10:28",
+    "chunk_id_source": "C1548"
+  },
+  {
+    "relation_id": "R147_11",
+    "publication_id": "PUB147",
+    "source_id": "N0292",
+    "type_relation": "ASSURE",
+    "cible_id": "N2111",
+    "page_source": "02:22–02:49",
+    "chunk_id_source": "C1545"
+  },
+  {
+    "relation_id": "R147_12",
+    "publication_id": "PUB147",
+    "source_id": "N2111",
+    "type_relation": "CONCERNE",
+    "cible_id": "N2102",
+    "page_source": "02:22–02:49;39:00–39:31",
+    "chunk_id_source": "C1545;C1556"
+  },
+  {
+    "relation_id": "R147_13",
+    "publication_id": "PUB147",
+    "source_id": "N0293",
+    "type_relation": "EST_CONCERNE_PAR",
+    "cible_id": "N2114",
+    "page_source": "10:33–11:28",
+    "chunk_id_source": "C1549"
+  },
+  {
+    "relation_id": "R147_14",
+    "publication_id": "PUB147",
+    "source_id": "N2097",
+    "type_relation": "ASSOCIATION",
+    "cible_id": "N2109",
+    "page_source": "07:54–08:16",
+    "chunk_id_source": "C1547"
+  },
+  {
+    "relation_id": "R147_15",
+    "publication_id": "PUB147",
+    "source_id": "N2069",
+    "type_relation": "CONTRIBUE_A",
+    "cible_id": "N2113",
+    "page_source": "26:31–27:11",
+    "chunk_id_source": "C1553"
+  },
+  {
+    "relation_id": "R147_16",
+    "publication_id": "PUB147",
+    "source_id": "N2113",
+    "type_relation": "CONTRIBUE_A",
+    "cible_id": "N2115",
+    "page_source": "26:31–27:11",
+    "chunk_id_source": "C1553"
+  },
+  {
+    "relation_id": "R147_17",
+    "publication_id": "PUB147",
+    "source_id": "N2140",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2115",
+    "page_source": "25:32–27:34",
+    "chunk_id_source": "C1553"
+  },
+  {
+    "relation_id": "R147_18",
+    "publication_id": "PUB147",
+    "source_id": "N2118",
+    "type_relation": "CONTRIBUE_A",
+    "cible_id": "N2117",
+    "page_source": "01:40–03:37",
+    "chunk_id_source": "C1545"
+  },
+  {
+    "relation_id": "R147_19",
+    "publication_id": "PUB147",
+    "source_id": "N2118",
+    "type_relation": "CONCERNE",
+    "cible_id": "N2110",
+    "page_source": "01:40–03:37",
+    "chunk_id_source": "C1545"
+  },
+  {
+    "relation_id": "R147_20",
+    "publication_id": "PUB147",
+    "source_id": "N2111",
+    "type_relation": "A_POUR_OBJECTIF",
+    "cible_id": "N2110",
+    "page_source": "02:22–02:49",
+    "chunk_id_source": "C1545"
+  },
+  {
+    "relation_id": "R147_21",
+    "publication_id": "PUB147",
+    "source_id": "N2119",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2111",
+    "page_source": "39:00–39:31",
+    "chunk_id_source": "C1556"
+  },
+  {
+    "relation_id": "R147_22",
+    "publication_id": "PUB147",
+    "source_id": "N0292",
+    "type_relation": "ASSURE",
+    "cible_id": "N2121",
+    "page_source": "28:45–29:25",
+    "chunk_id_source": "C1554"
+  },
+  {
+    "relation_id": "R147_23",
+    "publication_id": "PUB147",
+    "source_id": "N0292",
+    "type_relation": "ASSURE",
+    "cible_id": "N2122",
+    "page_source": "35:08–38:40",
+    "chunk_id_source": "C1555"
+  },
+  {
+    "relation_id": "R147_24",
+    "publication_id": "PUB147",
+    "source_id": "N2121",
+    "type_relation": "CONTRIBUE_A",
+    "cible_id": "N2122",
+    "page_source": "28:45–29:25",
+    "chunk_id_source": "C1554"
+  },
+  {
+    "relation_id": "R147_25",
+    "publication_id": "PUB147",
+    "source_id": "N2120",
+    "type_relation": "ENCADRE",
+    "cible_id": "N2123",
+    "page_source": "29:52–30:12;37:08–37:29",
+    "chunk_id_source": "C1554;C1555"
+  },
+  {
+    "relation_id": "R147_26",
+    "publication_id": "PUB147",
+    "source_id": "N2125",
+    "type_relation": "FAIT_L_OBJET_DE",
+    "cible_id": "N2120",
+    "page_source": "28:45–30:12",
+    "chunk_id_source": "C1554"
+  },
+  {
+    "relation_id": "R147_27",
+    "publication_id": "PUB147",
+    "source_id": "N2124",
+    "type_relation": "INFLUENCE",
+    "cible_id": "N2122",
+    "page_source": "35:57–36:10",
+    "chunk_id_source": "C1555"
+  },
+  {
+    "relation_id": "R147_28",
+    "publication_id": "PUB147",
+    "source_id": "N2141",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2122",
+    "page_source": "31:21–33:39",
+    "chunk_id_source": "C1554"
+  },
+  {
+    "relation_id": "R147_29",
+    "publication_id": "PUB147",
+    "source_id": "N2142",
+    "type_relation": "EST_CONCERNE_PAR",
+    "cible_id": "N2124",
+    "page_source": "35:23–36:10",
+    "chunk_id_source": "C1555"
+  },
+  {
+    "relation_id": "R147_30",
+    "publication_id": "PUB147",
+    "source_id": "N2126",
+    "type_relation": "ASSOCIATION",
+    "cible_id": "N2127",
+    "page_source": "41:04–41:23;46:01–47:34",
+    "chunk_id_source": "C1557;C1559"
+  },
+  {
+    "relation_id": "R147_31",
+    "publication_id": "PUB147",
+    "source_id": "N2126",
+    "type_relation": "NECESSITE",
+    "cible_id": "N2128",
+    "page_source": "41:32–41:52",
+    "chunk_id_source": "C1557"
+  },
+  {
+    "relation_id": "R147_32",
+    "publication_id": "PUB147",
+    "source_id": "N0292",
+    "type_relation": "ASSURE",
+    "cible_id": "N2128",
+    "page_source": "41:32–41:52",
+    "chunk_id_source": "C1557"
+  },
+  {
+    "relation_id": "R147_33",
+    "publication_id": "PUB147",
+    "source_id": "N2126",
+    "type_relation": "ASSOCIATION",
+    "cible_id": "N2129",
+    "page_source": "48:23–49:00",
+    "chunk_id_source": "C1559"
+  },
+  {
+    "relation_id": "R147_34",
+    "publication_id": "PUB147",
+    "source_id": "N2143",
+    "type_relation": "EST_CONCERNE_PAR",
+    "cible_id": "N2126",
+    "page_source": "40:48–41:16",
+    "chunk_id_source": "C1557"
+  },
+  {
+    "relation_id": "R147_35",
+    "publication_id": "PUB147",
+    "source_id": "N2144",
+    "type_relation": "EST_CONCERNE_PAR",
+    "cible_id": "N2126",
+    "page_source": "39:50–40:06",
+    "chunk_id_source": "C1557"
+  },
+  {
+    "relation_id": "R147_36",
+    "publication_id": "PUB147",
+    "source_id": "N2132",
+    "type_relation": "EST_CONCERNE_PAR",
+    "cible_id": "N2131",
+    "page_source": "18:47–21:25",
+    "chunk_id_source": "C1551"
+  },
+  {
+    "relation_id": "R147_37",
+    "publication_id": "PUB147",
+    "source_id": "N2130",
+    "type_relation": "EST_PRIS_EN_COMPTE_PAR",
+    "cible_id": "N0292",
+    "page_source": "18:47–19:10",
+    "chunk_id_source": "C1551"
+  },
+  {
+    "relation_id": "R147_38",
+    "publication_id": "PUB147",
+    "source_id": "N2131",
+    "type_relation": "EST_PRIS_EN_COMPTE_PAR",
+    "cible_id": "N0292",
+    "page_source": "21:03–21:25",
+    "chunk_id_source": "C1551"
+  },
+  {
+    "relation_id": "R147_39",
+    "publication_id": "PUB147",
+    "source_id": "N0292",
+    "type_relation": "PILOTE",
+    "cible_id": "N2134",
+    "page_source": "22:10–24:14",
+    "chunk_id_source": "C1552"
+  },
+  {
+    "relation_id": "R147_40",
+    "publication_id": "PUB147",
+    "source_id": "N2135",
+    "type_relation": "CONTRIBUE_A",
+    "cible_id": "N2134",
+    "page_source": "22:29–22:36",
+    "chunk_id_source": "C1552"
+  },
+  {
+    "relation_id": "R147_41",
+    "publication_id": "PUB147",
+    "source_id": "N2136",
+    "type_relation": "CONTRIBUE_A",
+    "cible_id": "N2134",
+    "page_source": "22:36–22:45",
+    "chunk_id_source": "C1552"
+  },
+  {
+    "relation_id": "R147_42",
+    "publication_id": "PUB147",
+    "source_id": "N0292",
+    "type_relation": "ASSURE",
+    "cible_id": "N0466",
+    "page_source": "42:26–45:22",
+    "chunk_id_source": "C1558"
+  },
+  {
+    "relation_id": "R147_43",
+    "publication_id": "PUB147",
+    "source_id": "N2138",
+    "type_relation": "EST_CONCERNE_PAR",
+    "cible_id": "N2130",
+    "page_source": "18:47–19:10",
+    "chunk_id_source": "C1551"
+  },
+  {
+    "relation_id": "R147_44",
+    "publication_id": "PUB147",
+    "source_id": "N2138",
+    "type_relation": "EST_CONCERNE_PAR",
+    "cible_id": "N2116",
+    "page_source": "00:27–00:41",
+    "chunk_id_source": "C1544"
+  },
+  {
+    "relation_id": "R148_01",
+    "publication_id": "PUB148",
+    "source_id": "N2147",
+    "type_relation": "DOCUMENTE",
+    "cible_id": "N2158",
+    "page_source": "01:34–03:30",
+    "chunk_id_source": "C1562"
+  },
+  {
+    "relation_id": "R148_02",
+    "publication_id": "PUB148",
+    "source_id": "N2145",
+    "type_relation": "ALERTE_SUR",
+    "cible_id": "N2116",
+    "page_source": "06:53–08:19",
+    "chunk_id_source": "C1564"
+  },
+  {
+    "relation_id": "R148_03",
+    "publication_id": "PUB148",
+    "source_id": "N2145",
+    "type_relation": "PRECONISE",
+    "cible_id": "N2160",
+    "page_source": "08:19–09:27",
+    "chunk_id_source": "C1564"
+  },
+  {
+    "relation_id": "R148_04",
+    "publication_id": "PUB148",
+    "source_id": "N2145",
+    "type_relation": "PRECONISE",
+    "cible_id": "N2161",
+    "page_source": "22:48–23:03",
+    "chunk_id_source": "C1570"
+  },
+  {
+    "relation_id": "R148_05",
+    "publication_id": "PUB148",
+    "source_id": "N2148",
+    "type_relation": "PRECONISE",
+    "cible_id": "N2159",
+    "page_source": "05:48–06:37",
+    "chunk_id_source": "C1563"
+  },
+  {
+    "relation_id": "R148_06",
+    "publication_id": "PUB148",
+    "source_id": "N2154",
+    "type_relation": "FAVORISE",
+    "cible_id": "N2182",
+    "page_source": "12:43–13:00",
+    "chunk_id_source": "C1566"
+  },
+  {
+    "relation_id": "R148_07",
+    "publication_id": "PUB148",
+    "source_id": "N2154",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2104",
+    "page_source": "13:33–14:25",
+    "chunk_id_source": "C1566"
+  },
+  {
+    "relation_id": "R148_08",
+    "publication_id": "PUB148",
+    "source_id": "N2156",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2104",
+    "page_source": "16:46–17:19",
+    "chunk_id_source": "C1568"
+  },
+  {
+    "relation_id": "R148_09",
+    "publication_id": "PUB148",
+    "source_id": "N2155",
+    "type_relation": "CONTRIBUE_A",
+    "cible_id": "N2195",
+    "page_source": "24:30–24:47",
+    "chunk_id_source": "C1571"
+  },
+  {
+    "relation_id": "R148_10",
+    "publication_id": "PUB148",
+    "source_id": "N2147",
+    "type_relation": "MET_EN_EVIDENCE",
+    "cible_id": "N2162",
+    "page_source": "13:00–13:17",
+    "chunk_id_source": "C1566"
+  },
+  {
+    "relation_id": "R148_11",
+    "publication_id": "PUB148",
+    "source_id": "N2146",
+    "type_relation": "PRECONISE",
+    "cible_id": "N2168",
+    "page_source": "10:32–11:12",
+    "chunk_id_source": "C1565"
+  },
+  {
+    "relation_id": "R148_12",
+    "publication_id": "PUB148",
+    "source_id": "N0293",
+    "type_relation": "MOBILISE",
+    "cible_id": "N2169",
+    "page_source": "10:32–11:12",
+    "chunk_id_source": "C1565"
+  },
+  {
+    "relation_id": "R148_13",
+    "publication_id": "PUB148",
+    "source_id": "N2169",
+    "type_relation": "CONTRIBUE_A",
+    "cible_id": "N2168",
+    "page_source": "10:32–11:12",
+    "chunk_id_source": "C1565"
+  },
+  {
+    "relation_id": "R148_14",
+    "publication_id": "PUB148",
+    "source_id": "N2169",
+    "type_relation": "VISE_A_LIMITER",
+    "cible_id": "N2170",
+    "page_source": "10:32–11:12",
+    "chunk_id_source": "C1565"
+  },
+  {
+    "relation_id": "R148_15",
+    "publication_id": "PUB148",
+    "source_id": "N2168",
+    "type_relation": "FAVORISE",
+    "cible_id": "N2158",
+    "page_source": "10:32–11:12",
+    "chunk_id_source": "C1565"
+  },
+  {
+    "relation_id": "R148_16",
+    "publication_id": "PUB148",
+    "source_id": "N2196",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2168",
+    "page_source": "10:32–11:12",
+    "chunk_id_source": "C1565"
+  },
+  {
+    "relation_id": "R148_17",
+    "publication_id": "PUB148",
+    "source_id": "N2171",
+    "type_relation": "ENTRAVE",
+    "cible_id": "N2158",
+    "page_source": "12:22–12:43",
+    "chunk_id_source": "C1566"
+  },
+  {
+    "relation_id": "R148_18",
+    "publication_id": "PUB148",
+    "source_id": "N2172",
+    "type_relation": "CONTRIBUE_A",
+    "cible_id": "N2158",
+    "page_source": "18:35–19:11",
+    "chunk_id_source": "C1569"
+  },
+  {
+    "relation_id": "R148_19",
+    "publication_id": "PUB148",
+    "source_id": "N2145",
+    "type_relation": "PRECONISE",
+    "cible_id": "N2173",
+    "page_source": "21:26–21:44",
+    "chunk_id_source": "C1570"
+  },
+  {
+    "relation_id": "R148_20",
+    "publication_id": "PUB148",
+    "source_id": "N2146",
+    "type_relation": "PRECONISE",
+    "cible_id": "N2174",
+    "page_source": "28:58–29:43",
+    "chunk_id_source": "C1573"
+  },
+  {
+    "relation_id": "R148_21",
+    "publication_id": "PUB148",
+    "source_id": "N2196",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2174",
+    "page_source": "29:21–29:43",
+    "chunk_id_source": "C1573"
+  },
+  {
+    "relation_id": "R148_22",
+    "publication_id": "PUB148",
+    "source_id": "N2174",
+    "type_relation": "CONTRIBUE_A",
+    "cible_id": "N2157",
+    "page_source": "28:58–29:43",
+    "chunk_id_source": "C1573"
+  },
+  {
+    "relation_id": "R148_23",
+    "publication_id": "PUB148",
+    "source_id": "N2147",
+    "type_relation": "PRECONISE",
+    "cible_id": "N2175",
+    "page_source": "31:54–32:23",
+    "chunk_id_source": "C1574"
+  },
+  {
+    "relation_id": "R148_24",
+    "publication_id": "PUB148",
+    "source_id": "N2147",
+    "type_relation": "PRECONISE",
+    "cible_id": "N2177",
+    "page_source": "30:40–31:54",
+    "chunk_id_source": "C1574"
+  },
+  {
+    "relation_id": "R148_25",
+    "publication_id": "PUB148",
+    "source_id": "N2176",
+    "type_relation": "ENTRAVE",
+    "cible_id": "N2158",
+    "page_source": "32:47–33:18",
+    "chunk_id_source": "C1574"
+  },
+  {
+    "relation_id": "R148_26",
+    "publication_id": "PUB148",
+    "source_id": "N0293",
+    "type_relation": "CONTRIBUE_A",
+    "cible_id": "N2177",
+    "page_source": "33:56–34:41",
+    "chunk_id_source": "C1574"
+  },
+  {
+    "relation_id": "R148_27",
+    "publication_id": "PUB148",
+    "source_id": "N2179",
+    "type_relation": "ENTRAVE",
+    "cible_id": "N2158",
+    "page_source": "15:08–15:22",
+    "chunk_id_source": "C1567"
+  },
+  {
+    "relation_id": "R148_28",
+    "publication_id": "PUB148",
+    "source_id": "N2180",
+    "type_relation": "CONTRIBUE_A",
+    "cible_id": "N2158",
+    "page_source": "14:52–15:22",
+    "chunk_id_source": "C1567"
+  },
+  {
+    "relation_id": "R148_29",
+    "publication_id": "PUB148",
+    "source_id": "N2181",
+    "type_relation": "CONTRIBUE_A",
+    "cible_id": "N2180",
+    "page_source": "15:00–15:08",
+    "chunk_id_source": "C1567"
+  },
+  {
+    "relation_id": "R148_30",
+    "publication_id": "PUB148",
+    "source_id": "N2183",
+    "type_relation": "CONTRIBUE_A",
+    "cible_id": "N2163",
+    "page_source": "15:22–15:50",
+    "chunk_id_source": "C1567"
+  },
+  {
+    "relation_id": "R148_31",
+    "publication_id": "PUB148",
+    "source_id": "N2147",
+    "type_relation": "VALORISE",
+    "cible_id": "N2163",
+    "page_source": "15:22–15:50",
+    "chunk_id_source": "C1567"
+  },
+  {
+    "relation_id": "R148_32",
+    "publication_id": "PUB148",
+    "source_id": "N2147",
+    "type_relation": "VALORISE",
+    "cible_id": "N2164",
+    "page_source": "54:31–55:10",
+    "chunk_id_source": "C1582"
+  },
+  {
+    "relation_id": "R148_33",
+    "publication_id": "PUB148",
+    "source_id": "N2151",
+    "type_relation": "SE_CARACTERISE_PAR",
+    "cible_id": "N2164",
+    "page_source": "54:31–54:48",
+    "chunk_id_source": "C1582"
+  },
+  {
+    "relation_id": "R148_34",
+    "publication_id": "PUB148",
+    "source_id": "N2147",
+    "type_relation": "PRECONISE",
+    "cible_id": "N2178",
+    "page_source": "32:23–32:47",
+    "chunk_id_source": "C1574"
+  },
+  {
+    "relation_id": "R148_35",
+    "publication_id": "PUB148",
+    "source_id": "N0702",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2178",
+    "page_source": "32:23–32:47",
+    "chunk_id_source": "C1574"
+  },
+  {
+    "relation_id": "R148_36",
+    "publication_id": "PUB148",
+    "source_id": "N2199",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2178",
+    "page_source": "32:23–32:47",
+    "chunk_id_source": "C1574"
+  },
+  {
+    "relation_id": "R148_37",
+    "publication_id": "PUB148",
+    "source_id": "N2148",
+    "type_relation": "VALORISE",
+    "cible_id": "N2165",
+    "page_source": "19:43–20:15",
+    "chunk_id_source": "C1569"
+  },
+  {
+    "relation_id": "R148_38",
+    "publication_id": "PUB148",
+    "source_id": "N2165",
+    "type_relation": "FAVORISE",
+    "cible_id": "N2166",
+    "page_source": "19:43–20:15",
+    "chunk_id_source": "C1569"
+  },
+  {
+    "relation_id": "R148_39",
+    "publication_id": "PUB148",
+    "source_id": "N2086",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2164",
+    "page_source": "54:31–55:10",
+    "chunk_id_source": "C1582"
+  },
+  {
+    "relation_id": "R148_40",
+    "publication_id": "PUB148",
+    "source_id": "N2200",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2164",
+    "page_source": "54:31–55:10",
+    "chunk_id_source": "C1582"
+  },
+  {
+    "relation_id": "R148_41",
+    "publication_id": "PUB148",
+    "source_id": "N2202",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2164",
+    "page_source": "55:04–55:18",
+    "chunk_id_source": "C1582"
+  },
+  {
+    "relation_id": "R148_42",
+    "publication_id": "PUB148",
+    "source_id": "N2146",
+    "type_relation": "ALERTE_SUR",
+    "cible_id": "N2114",
+    "page_source": "35:26–36:36",
+    "chunk_id_source": "C1575"
+  },
+  {
+    "relation_id": "R148_43",
+    "publication_id": "PUB148",
+    "source_id": "N2114",
+    "type_relation": "LIMITE",
+    "cible_id": "N2168",
+    "page_source": "36:12–36:36",
+    "chunk_id_source": "C1575"
+  },
+  {
+    "relation_id": "R148_44",
+    "publication_id": "PUB148",
+    "source_id": "N2147",
+    "type_relation": "VALORISE",
+    "cible_id": "N2187",
+    "page_source": "51:38–52:38",
+    "chunk_id_source": "C1580"
+  },
+  {
+    "relation_id": "R148_45",
+    "publication_id": "PUB148",
+    "source_id": "N2187",
+    "type_relation": "FAVORISE",
+    "cible_id": "N2158",
+    "page_source": "51:54–52:14",
+    "chunk_id_source": "C1580"
+  },
+  {
+    "relation_id": "R148_46",
+    "publication_id": "PUB148",
+    "source_id": "N2185",
+    "type_relation": "CONTRIBUE_A",
+    "cible_id": "N2184",
+    "page_source": "37:45–38:16",
+    "chunk_id_source": "C1575"
+  },
+  {
+    "relation_id": "R148_47",
+    "publication_id": "PUB148",
+    "source_id": "N2184",
+    "type_relation": "FAVORISE",
+    "cible_id": "N2110",
+    "page_source": "37:45–38:16",
+    "chunk_id_source": "C1575"
+  },
+  {
+    "relation_id": "R148_48",
+    "publication_id": "PUB148",
+    "source_id": "N2148",
+    "type_relation": "PRECONISE_LA_BAISSE_DE",
+    "cible_id": "N2186",
+    "page_source": "39:01–40:18",
+    "chunk_id_source": "C1576"
+  },
+  {
+    "relation_id": "R148_49",
+    "publication_id": "PUB148",
+    "source_id": "N2147",
+    "type_relation": "PRECONISE_LE_CIBLAGE_DE",
+    "cible_id": "N2186",
+    "page_source": "50:57–52:46",
+    "chunk_id_source": "C1580"
+  },
+  {
+    "relation_id": "R148_50",
+    "publication_id": "PUB148",
+    "source_id": "N2145",
+    "type_relation": "PRECONISE",
+    "cible_id": "N2188",
+    "page_source": "23:20–23:52",
+    "chunk_id_source": "C1570"
+  },
+  {
+    "relation_id": "R148_51",
+    "publication_id": "PUB148",
+    "source_id": "N2145",
+    "type_relation": "PRECONISE",
+    "cible_id": "N2193",
+    "page_source": "22:18–23:03",
+    "chunk_id_source": "C1570"
+  },
+  {
+    "relation_id": "R148_52",
+    "publication_id": "PUB148",
+    "source_id": "N2148",
+    "type_relation": "PRECONISE",
+    "cible_id": "N2189",
+    "page_source": "48:33–49:46",
+    "chunk_id_source": "C1579"
+  },
+  {
+    "relation_id": "R148_53",
+    "publication_id": "PUB148",
+    "source_id": "N2145",
+    "type_relation": "PRECONISE",
+    "cible_id": "N2190",
+    "page_source": "46:11–46:36",
+    "chunk_id_source": "C1578"
+  },
+  {
+    "relation_id": "R148_54",
+    "publication_id": "PUB148",
+    "source_id": "N2145",
+    "type_relation": "ALERTE_SUR",
+    "cible_id": "N2192",
+    "page_source": "23:03–24:17",
+    "chunk_id_source": "C1570"
+  },
+  {
+    "relation_id": "R148_55",
+    "publication_id": "PUB148",
+    "source_id": "N2147",
+    "type_relation": "ALERTE_SUR",
+    "cible_id": "N2192",
+    "page_source": "53:38–54:07",
+    "chunk_id_source": "C1582"
+  },
+  {
+    "relation_id": "R148_56",
+    "publication_id": "PUB148",
+    "source_id": "N2200",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2192",
+    "page_source": "53:57–54:07",
+    "chunk_id_source": "C1582"
+  },
+  {
+    "relation_id": "R148_57",
+    "publication_id": "PUB148",
+    "source_id": "N2145",
+    "type_relation": "VALORISE",
+    "cible_id": "N2191",
+    "page_source": "45:40–46:04",
+    "chunk_id_source": "C1578"
+  },
+  {
+    "relation_id": "R148_58",
+    "publication_id": "PUB148",
+    "source_id": "N2147",
+    "type_relation": "PRECONISE",
+    "cible_id": "N2194",
+    "page_source": "52:50–53:38",
+    "chunk_id_source": "C1581"
+  },
+  {
+    "relation_id": "R148_59",
+    "publication_id": "PUB148",
+    "source_id": "N2194",
+    "type_relation": "FAVORISE",
+    "cible_id": "N2158",
+    "page_source": "53:11–53:38",
+    "chunk_id_source": "C1581"
+  },
+  {
+    "relation_id": "R148_60",
+    "publication_id": "PUB148",
+    "source_id": "N0702",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2195",
+    "page_source": "25:17–25:31",
+    "chunk_id_source": "C1571"
+  },
+  {
+    "relation_id": "R148_61",
+    "publication_id": "PUB148",
+    "source_id": "N2197",
+    "type_relation": "ILLUSTRE",
+    "cible_id": "N2116",
+    "page_source": "07:40–08:04",
+    "chunk_id_source": "C1564"
+  },
+  {
+    "relation_id": "R149_01",
+    "publication_id": "PUB149",
+    "source_id": "N2208",
+    "type_relation": "EST_UNE_FORME_DE",
+    "cible_id": "N2207",
+    "page_source": "Introduction;Findings",
+    "chunk_id_source": "C1583;C1586"
+  },
+  {
+    "relation_id": "R149_02",
+    "publication_id": "PUB149",
+    "source_id": "N2203",
+    "type_relation": "MOBILISE",
+    "cible_id": "N2208",
+    "page_source": "The dataset;Findings",
+    "chunk_id_source": "C1585;C1586"
+  },
+  {
+    "relation_id": "R149_03",
+    "publication_id": "PUB149",
+    "source_id": "N2204",
+    "type_relation": "MOBILISE",
+    "cible_id": "N2207",
+    "page_source": "Known risks",
+    "chunk_id_source": "C1584"
+  },
+  {
+    "relation_id": "R149_04",
+    "publication_id": "PUB149",
+    "source_id": "N2212",
+    "type_relation": "CONTRIBUE_A",
+    "cible_id": "N2210",
+    "page_source": "What next?",
+    "chunk_id_source": "C1588;C1592"
+  },
+  {
+    "relation_id": "R149_05",
+    "publication_id": "PUB149",
+    "source_id": "N2207",
+    "type_relation": "CONTRIBUE_A",
+    "cible_id": "N2211",
+    "page_source": "Known risks",
+    "chunk_id_source": "C1584"
+  },
+  {
+    "relation_id": "R149_06",
+    "publication_id": "PUB149",
+    "source_id": "N2211",
+    "type_relation": "COMPREND",
+    "cible_id": "N2214",
+    "page_source": "Known risks",
+    "chunk_id_source": "C1584"
+  },
+  {
+    "relation_id": "R149_07",
+    "publication_id": "PUB149",
+    "source_id": "N2208",
+    "type_relation": "CONTRIBUE_A",
+    "cible_id": "N2213",
+    "page_source": "Findings",
+    "chunk_id_source": "C1587"
+  },
+  {
+    "relation_id": "R149_08",
+    "publication_id": "PUB149",
+    "source_id": "N2213",
+    "type_relation": "PEUT_CONTRIBUER_A",
+    "cible_id": "N2221",
+    "page_source": "What next?",
+    "chunk_id_source": "C1590"
+  },
+  {
+    "relation_id": "R149_09",
+    "publication_id": "PUB149",
+    "source_id": "N2208",
+    "type_relation": "PEUT_CONTRIBUER_A",
+    "cible_id": "N2219",
+    "page_source": "What next?",
+    "chunk_id_source": "C1590"
+  },
+  {
+    "relation_id": "R149_10",
+    "publication_id": "PUB149",
+    "source_id": "N2219",
+    "type_relation": "PEUT_CONTRIBUER_A",
+    "cible_id": "N2218",
+    "page_source": "What next?",
+    "chunk_id_source": "C1590"
+  },
+  {
+    "relation_id": "R149_11",
+    "publication_id": "PUB149",
+    "source_id": "N2208",
+    "type_relation": "PEUT_CONTRIBUER_A",
+    "cible_id": "N2220",
+    "page_source": "Findings;What next?",
+    "chunk_id_source": "C1587;C1590"
+  },
+  {
+    "relation_id": "R149_12",
+    "publication_id": "PUB149",
+    "source_id": "N2208",
+    "type_relation": "CONTRIBUE_A",
+    "cible_id": "N2221",
+    "page_source": "Findings",
+    "chunk_id_source": "C1587"
+  },
+  {
+    "relation_id": "R149_13",
+    "publication_id": "PUB149",
+    "source_id": "N2221",
+    "type_relation": "PEUT_CONTRIBUER_A",
+    "cible_id": "N2215",
+    "page_source": "Findings;What next?",
+    "chunk_id_source": "C1587;C1590"
+  },
+  {
+    "relation_id": "R149_14",
+    "publication_id": "PUB149",
+    "source_id": "N2212",
+    "type_relation": "ASSOCIATION",
+    "cible_id": "N2216",
+    "page_source": "The dataset;What next?",
+    "chunk_id_source": "C1585;C1588"
+  },
+  {
+    "relation_id": "R149_15",
+    "publication_id": "PUB149",
+    "source_id": "N2212",
+    "type_relation": "ASSOCIATION",
+    "cible_id": "N2226",
+    "page_source": "The dataset",
+    "chunk_id_source": "C1585"
+  },
+  {
+    "relation_id": "R149_16",
+    "publication_id": "PUB149",
+    "source_id": "N2212",
+    "type_relation": "ASSOCIATION",
+    "cible_id": "N2225",
+    "page_source": "The dataset",
+    "chunk_id_source": "C1585"
+  },
+  {
+    "relation_id": "R149_17",
+    "publication_id": "PUB149",
+    "source_id": "N2212",
+    "type_relation": "ASSOCIATION",
+    "cible_id": "N2224",
+    "page_source": "The dataset",
+    "chunk_id_source": "C1585"
+  },
+  {
+    "relation_id": "R149_18",
+    "publication_id": "PUB149",
+    "source_id": "N2212",
+    "type_relation": "ASSOCIATION",
+    "cible_id": "N2223",
+    "page_source": "The dataset",
+    "chunk_id_source": "C1585"
+  },
+  {
+    "relation_id": "R149_19",
+    "publication_id": "PUB149",
+    "source_id": "N2212",
+    "type_relation": "ASSOCIATION",
+    "cible_id": "N0059",
+    "page_source": "The dataset",
+    "chunk_id_source": "C1585"
+  },
+  {
+    "relation_id": "R149_20",
+    "publication_id": "PUB149",
+    "source_id": "N2228",
+    "type_relation": "CONSTITUE",
+    "cible_id": "N2227",
+    "page_source": "What next?",
+    "chunk_id_source": "C1589"
+  },
+  {
+    "relation_id": "R149_21",
+    "publication_id": "PUB149",
+    "source_id": "N2212",
+    "type_relation": "PEUT_CONTRIBUER_A",
+    "cible_id": "N2229",
+    "page_source": "What next?",
+    "chunk_id_source": "C1589"
+  },
+  {
+    "relation_id": "R149_22",
+    "publication_id": "PUB149",
+    "source_id": "N2230",
+    "type_relation": "FAVORISE",
+    "cible_id": "N2212",
+    "page_source": "Known risks;What next?",
+    "chunk_id_source": "C1584;C1588"
+  },
+  {
+    "relation_id": "R149_23",
+    "publication_id": "PUB149",
+    "source_id": "N2205",
+    "type_relation": "EST_CONCERNE_PAR",
+    "cible_id": "N2232",
+    "page_source": "What next?",
+    "chunk_id_source": "C1589"
+  },
+  {
+    "relation_id": "R149_24",
+    "publication_id": "PUB149",
+    "source_id": "N2232",
+    "type_relation": "CONCERNE",
+    "cible_id": "N2231",
+    "page_source": "What next?",
+    "chunk_id_source": "C1589"
+  },
+  {
+    "relation_id": "R149_25",
+    "publication_id": "PUB149",
+    "source_id": "N2231",
+    "type_relation": "CONCERNE",
+    "cible_id": "N2206",
+    "page_source": "What next?",
+    "chunk_id_source": "C1589"
+  },
+  {
+    "relation_id": "R149_26",
+    "publication_id": "PUB149",
+    "source_id": "N2212",
+    "type_relation": "PEUT_CONTRIBUER_A",
+    "cible_id": "N2235",
+    "page_source": "What next?",
+    "chunk_id_source": "C1591"
+  },
+  {
+    "relation_id": "R149_27",
+    "publication_id": "PUB149",
+    "source_id": "N2237",
+    "type_relation": "PEUT_CONTRIBUER_A",
+    "cible_id": "N2236",
+    "page_source": "What next?",
+    "chunk_id_source": "C1591"
+  },
+  {
+    "relation_id": "R149_28",
+    "publication_id": "PUB149",
+    "source_id": "N2238",
+    "type_relation": "PEUT_CONTRIBUER_A",
+    "cible_id": "N2214",
+    "page_source": "What next?",
+    "chunk_id_source": "C1591"
+  },
+  {
+    "relation_id": "R149_29",
+    "publication_id": "PUB149",
+    "source_id": "N2240",
+    "type_relation": "PEUT_FRAGILISER",
+    "cible_id": "N2234",
+    "page_source": "What next?",
+    "chunk_id_source": "C1591"
+  },
+  {
+    "relation_id": "R149_30",
+    "publication_id": "PUB149",
+    "source_id": "N2212",
+    "type_relation": "OBSERVEE_DANS",
+    "cible_id": "N0116",
+    "page_source": "Findings",
+    "chunk_id_source": "C1586"
+  },
+  {
+    "relation_id": "R149_31",
+    "publication_id": "PUB149",
+    "source_id": "N2212",
+    "type_relation": "OBSERVEE_DANS",
+    "cible_id": "N2241",
+    "page_source": "Findings",
+    "chunk_id_source": "C1586"
+  },
+  {
+    "relation_id": "R149_32",
+    "publication_id": "PUB149",
+    "source_id": "N2212",
+    "type_relation": "OBSERVEE_DANS",
+    "cible_id": "N0066",
+    "page_source": "Findings",
+    "chunk_id_source": "C1586"
+  },
+  {
+    "relation_id": "R149_33",
+    "publication_id": "PUB149",
+    "source_id": "N2212",
+    "type_relation": "OBSERVEE_DANS",
+    "cible_id": "N2242",
+    "page_source": "Findings",
+    "chunk_id_source": "C1586"
+  },
+  {
+    "relation_id": "R149_34",
+    "publication_id": "PUB149",
+    "source_id": "N2212",
+    "type_relation": "OBSERVEE_DANS",
+    "cible_id": "N2243",
+    "page_source": "Findings",
+    "chunk_id_source": "C1586"
+  },
+  {
+    "relation_id": "R149_35",
+    "publication_id": "PUB149",
+    "source_id": "N2212",
+    "type_relation": "OBSERVEE_DANS",
+    "cible_id": "N1309",
+    "page_source": "Findings",
+    "chunk_id_source": "C1586"
+  },
+  {
+    "relation_id": "R149_36",
+    "publication_id": "PUB149",
+    "source_id": "N2212",
+    "type_relation": "OBSERVEE_DANS",
+    "cible_id": "N2244",
+    "page_source": "Findings",
+    "chunk_id_source": "C1586"
+  },
+  {
+    "relation_id": "R149_37",
+    "publication_id": "PUB149",
+    "source_id": "N2212",
+    "type_relation": "OBSERVEE_DANS",
+    "cible_id": "N2245",
+    "page_source": "Findings",
+    "chunk_id_source": "C1586"
+  },
+  {
+    "relation_id": "R150_01",
+    "publication_id": "PUB150",
+    "source_id": "N2246",
+    "type_relation": "MOBILISE",
+    "cible_id": "N2255",
+    "page_source": "6;7",
+    "chunk_id_source": "C1594;C1595"
+  },
+  {
+    "relation_id": "R150_02",
+    "publication_id": "PUB150",
+    "source_id": "N2253",
+    "type_relation": "S_INSCRIT_DANS",
+    "cible_id": "N2252",
+    "page_source": "6;7;15",
+    "chunk_id_source": "C1594;C1595;C1596"
+  },
+  {
+    "relation_id": "R150_03",
+    "publication_id": "PUB150",
+    "source_id": "N2253",
+    "type_relation": "REPOSE_SUR",
+    "cible_id": "N2254",
+    "page_source": "6",
+    "chunk_id_source": "C1594"
+  },
+  {
+    "relation_id": "R150_04",
+    "publication_id": "PUB150",
+    "source_id": "N2254",
+    "type_relation": "REPOSE_SUR",
+    "cible_id": "N2255",
+    "page_source": "6",
+    "chunk_id_source": "C1594"
+  },
+  {
+    "relation_id": "R150_05",
+    "publication_id": "PUB150",
+    "source_id": "N2247",
+    "type_relation": "PARTICIPE_A",
+    "cible_id": "N2253",
+    "page_source": "7",
+    "chunk_id_source": "C1595"
+  },
+  {
+    "relation_id": "R150_06",
+    "publication_id": "PUB150",
+    "source_id": "N2246",
+    "type_relation": "ASSOCIATION",
+    "cible_id": "N2259",
+    "page_source": "7",
+    "chunk_id_source": "C1595"
+  },
+  {
+    "relation_id": "R150_07",
+    "publication_id": "PUB150",
+    "source_id": "N2257",
+    "type_relation": "ALIMENTE",
+    "cible_id": "N2256",
+    "page_source": "6;7",
+    "chunk_id_source": "C1594;C1595"
+  },
+  {
+    "relation_id": "R150_08",
+    "publication_id": "PUB150",
+    "source_id": "N2258",
+    "type_relation": "FAVORISE",
+    "cible_id": "N2257",
+    "page_source": "6",
+    "chunk_id_source": "C1594"
+  },
+  {
+    "relation_id": "R150_09",
+    "publication_id": "PUB150",
+    "source_id": "N2256",
+    "type_relation": "CONCERNE",
+    "cible_id": "N2245",
+    "page_source": "6;7",
+    "chunk_id_source": "C1594;C1595"
+  },
+  {
+    "relation_id": "R150_10",
+    "publication_id": "PUB150",
+    "source_id": "N2256",
+    "type_relation": "CONCERNE",
+    "cible_id": "N2275",
+    "page_source": "6",
+    "chunk_id_source": "C1594"
+  },
+  {
+    "relation_id": "R150_11",
+    "publication_id": "PUB150",
+    "source_id": "N2256",
+    "type_relation": "CONCERNE",
+    "cible_id": "N2276",
+    "page_source": "6",
+    "chunk_id_source": "C1594"
+  },
+  {
+    "relation_id": "R150_12",
+    "publication_id": "PUB150",
+    "source_id": "N2256",
+    "type_relation": "CONCERNE",
+    "cible_id": "N2277",
+    "page_source": "6",
+    "chunk_id_source": "C1594"
+  },
+  {
+    "relation_id": "R150_13",
+    "publication_id": "PUB150",
+    "source_id": "N2256",
+    "type_relation": "CONCERNE",
+    "cible_id": "N0014",
+    "page_source": "7",
+    "chunk_id_source": "C1595"
+  },
+  {
+    "relation_id": "R150_14",
+    "publication_id": "PUB150",
+    "source_id": "N2249",
+    "type_relation": "EST_CONCERNE_PAR",
+    "cible_id": "N2261",
+    "page_source": "6",
+    "chunk_id_source": "C1594"
+  },
+  {
+    "relation_id": "R150_15",
+    "publication_id": "PUB150",
+    "source_id": "N2261",
+    "type_relation": "ASSOCIATION",
+    "cible_id": "N2262",
+    "page_source": "6",
+    "chunk_id_source": "C1594"
+  },
+  {
+    "relation_id": "R150_16",
+    "publication_id": "PUB150",
+    "source_id": "N2249",
+    "type_relation": "EST_CONCERNE_PAR",
+    "cible_id": "N2259",
+    "page_source": "6;7",
+    "chunk_id_source": "C1594;C1595"
+  },
+  {
+    "relation_id": "R150_17",
+    "publication_id": "PUB150",
+    "source_id": "N2267",
+    "type_relation": "FAVORISE",
+    "cible_id": "N2256",
+    "page_source": "15",
+    "chunk_id_source": "C1596"
+  },
+  {
+    "relation_id": "R150_18",
+    "publication_id": "PUB150",
+    "source_id": "N2252",
+    "type_relation": "FAIT_L_OBJET_DE",
+    "cible_id": "N2266",
+    "page_source": "15",
+    "chunk_id_source": "C1596"
+  },
+  {
+    "relation_id": "R150_19",
+    "publication_id": "PUB150",
+    "source_id": "N2250",
+    "type_relation": "BENEFICIE_DE",
+    "cible_id": "N2269",
+    "page_source": "15",
+    "chunk_id_source": "C1596"
+  },
+  {
+    "relation_id": "R150_20",
+    "publication_id": "PUB150",
+    "source_id": "N2250",
+    "type_relation": "LUTTE_CONTRE",
+    "cible_id": "N2256",
+    "page_source": "15",
+    "chunk_id_source": "C1596"
+  },
+  {
+    "relation_id": "R150_21",
+    "publication_id": "PUB150",
+    "source_id": "N2269",
+    "type_relation": "S_INSCRIT_DANS",
+    "cible_id": "N2268",
+    "page_source": "15",
+    "chunk_id_source": "C1596"
+  },
+  {
+    "relation_id": "R150_22",
+    "publication_id": "PUB150",
+    "source_id": "N2270",
+    "type_relation": "S_APPUIE_SUR",
+    "cible_id": "N2251",
+    "page_source": "Synthèse p. 2",
+    "chunk_id_source": "C1597"
+  },
+  {
+    "relation_id": "R150_23",
+    "publication_id": "PUB150",
+    "source_id": "N2270",
+    "type_relation": "REPOND_A",
+    "cible_id": "N2264",
+    "page_source": "Synthèse p. 2",
+    "chunk_id_source": "C1597"
+  },
+  {
+    "relation_id": "R150_24",
+    "publication_id": "PUB150",
+    "source_id": "N2270",
+    "type_relation": "A_POUR_OBJECTIF",
+    "cible_id": "N2268",
+    "page_source": "Synthèse p. 2",
+    "chunk_id_source": "C1597"
+  },
+  {
+    "relation_id": "R150_25",
+    "publication_id": "PUB150",
+    "source_id": "N2271",
+    "type_relation": "REPOND_A",
+    "cible_id": "N2261",
+    "page_source": "Synthèse p. 2",
+    "chunk_id_source": "C1597"
+  },
+  {
+    "relation_id": "R150_26",
+    "publication_id": "PUB150",
+    "source_id": "N2271",
+    "type_relation": "REPOND_A",
+    "cible_id": "N2266",
+    "page_source": "Synthèse p. 2",
+    "chunk_id_source": "C1597"
+  },
+  {
+    "relation_id": "R150_27",
+    "publication_id": "PUB150",
+    "source_id": "N2272",
+    "type_relation": "REPOND_A",
+    "cible_id": "N1329",
+    "page_source": "Synthèse p. 2",
+    "chunk_id_source": "C1597"
+  },
+  {
+    "relation_id": "R150_28",
+    "publication_id": "PUB150",
+    "source_id": "N2273",
+    "type_relation": "REPOND_A",
+    "cible_id": "N2267",
+    "page_source": "Synthèse p. 2",
+    "chunk_id_source": "C1597"
+  },
+  {
+    "relation_id": "R150_29",
+    "publication_id": "PUB150",
+    "source_id": "N2273",
+    "type_relation": "PRECONISE",
+    "cible_id": "N1498",
+    "page_source": "Synthèse p. 2",
+    "chunk_id_source": "C1597"
+  },
+  {
+    "relation_id": "R150_30",
+    "publication_id": "PUB150",
+    "source_id": "N2274",
+    "type_relation": "VISE_A_LIMITER",
+    "cible_id": "N2260",
+    "page_source": "Synthèse p. 2",
+    "chunk_id_source": "C1597"
+  },
+  {
+    "relation_id": "R150_31",
+    "publication_id": "PUB150",
+    "source_id": "N2278",
+    "type_relation": "PRECONISE",
+    "cible_id": "N2270",
+    "page_source": "Synthèse p. 2",
+    "chunk_id_source": "C1597"
+  },
+  {
+    "relation_id": "R150_32",
+    "publication_id": "PUB150",
+    "source_id": "N2278",
+    "type_relation": "PRECONISE",
+    "cible_id": "N2271",
+    "page_source": "Synthèse p. 2",
+    "chunk_id_source": "C1597"
+  },
+  {
+    "relation_id": "R150_33",
+    "publication_id": "PUB150",
+    "source_id": "N2278",
+    "type_relation": "PRECONISE",
+    "cible_id": "N2272",
+    "page_source": "Synthèse p. 2",
+    "chunk_id_source": "C1597"
+  },
+  {
+    "relation_id": "R150_34",
+    "publication_id": "PUB150",
+    "source_id": "N2278",
+    "type_relation": "PRECONISE",
+    "cible_id": "N2273",
+    "page_source": "Synthèse p. 2",
+    "chunk_id_source": "C1597"
+  },
+  {
+    "relation_id": "R150_35",
+    "publication_id": "PUB150",
+    "source_id": "N2278",
+    "type_relation": "PRECONISE",
+    "cible_id": "N2274",
+    "page_source": "Synthèse p. 2",
+    "chunk_id_source": "C1597"
   }
 ]

@@ -151,7 +151,7 @@
     "auteurs_MI": "Stéphanie Beucher, Patrick Moreau",
     "organisme_producteur": "Inspection générale de l’administration",
     "type_document": "Rapport",
-    "domaine": "Administration territoriale de l'Etat",
+    "domaine": "Administration territoriale de l'État",
     "url_contenu": "https://www.interieur.gouv.fr/sites/minint/files/medias/documents/2026-04/24121R%20-%20R%C3%A9silience%20Alpes%20Fran%C3%A7aises.pdf",
     "url_source": "https://www.interieur.gouv.fr/documentation/rapports/identification-de-lignes-directrices-pour-des-plans-de-resilience-a-proposer-aux-autorites-et.html",
     "node_count": 47,
@@ -295,7 +295,7 @@
     "auteurs_MI": "",
     "organisme_producteur": "Préfecture de la région Auvergne-Rhône-Alpes",
     "type_document": "Podcast",
-    "domaine": "Administration territoriale de l'Etat",
+    "domaine": "Administration territoriale de l'État",
     "url_contenu": "https://audioblog.arteradio.com/blog/252815/podcast/276221/echange-avec-benoit-romain-et-adrien-agents-de-l-ofb",
     "url_source": "https://audioblog.arteradio.com/blog/252815/podcast/276221/echange-avec-benoit-romain-et-adrien-agents-de-l-ofb",
     "node_count": 26,
@@ -313,7 +313,7 @@
     "auteurs_MI": "François-Xavier Bieuville",
     "organisme_producteur": "Association du corps préfectoral et des hauts fonctionnaires du ministère de l’Intérieur",
     "type_document": "Articles et collections d'articles",
-    "domaine": "Administration territoriale de l'Etat",
+    "domaine": "Administration territoriale de l'État",
     "url_contenu": "https://droit.cairn.info/revue-administration-2026-1-page-30?lang=fr",
     "url_source": "https://www.acphfmi.fr/la-revue-administration-2/",
     "node_count": 28,
@@ -590,8 +590,8 @@
     "relation_count": 14,
     "chunk_count": 0,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB068.png"
   },
   {
     "publication_id": "PUB090",
@@ -1004,8 +1004,8 @@
     "relation_count": 9,
     "chunk_count": 16,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB131.png"
   },
   {
     "publication_id": "PUB132",
@@ -1022,8 +1022,8 @@
     "relation_count": 15,
     "chunk_count": 28,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB132.png"
   },
   {
     "publication_id": "PUB133",
@@ -1040,8 +1040,8 @@
     "relation_count": 12,
     "chunk_count": 0,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB133.png"
   },
   {
     "publication_id": "PUB134",
@@ -1058,8 +1058,8 @@
     "relation_count": 16,
     "chunk_count": 30,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB134.png"
   },
   {
     "publication_id": "PUB135",
@@ -1076,8 +1076,8 @@
     "relation_count": 8,
     "chunk_count": 21,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB135.png"
   },
   {
     "publication_id": "PUB136",
@@ -1094,8 +1094,8 @@
     "relation_count": 17,
     "chunk_count": 35,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB136.png"
   },
   {
     "publication_id": "PUB137",
@@ -1112,8 +1112,8 @@
     "relation_count": 12,
     "chunk_count": 25,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB137.PNG"
   },
   {
     "publication_id": "PUB138",
@@ -1130,8 +1130,8 @@
     "relation_count": 24,
     "chunk_count": 13,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB138.png"
   },
   {
     "publication_id": "PUB139",
@@ -1148,8 +1148,8 @@
     "relation_count": 24,
     "chunk_count": 14,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB139.png"
   },
   {
     "publication_id": "PUB140",
@@ -1166,8 +1166,8 @@
     "relation_count": 35,
     "chunk_count": 23,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB140.png"
   },
   {
     "publication_id": "PUB141",
@@ -1184,8 +1184,8 @@
     "relation_count": 40,
     "chunk_count": 29,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB141.PNG"
   },
   {
     "publication_id": "PUB142",
@@ -1202,8 +1202,8 @@
     "relation_count": 41,
     "chunk_count": 32,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB142.png"
   },
   {
     "publication_id": "PUB143",
@@ -1220,8 +1220,8 @@
     "relation_count": 59,
     "chunk_count": 23,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB143.PNG"
   },
   {
     "publication_id": "PUB144",
@@ -1238,8 +1238,8 @@
     "relation_count": 22,
     "chunk_count": 0,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB144.PNG"
   },
   {
     "publication_id": "PUB145",
@@ -1255,6 +1255,96 @@
     "node_count": 64,
     "relation_count": 42,
     "chunk_count": 27,
+    "has_graph": true,
+    "has_image": true,
+    "image_path": "/images/publications/PUB145.png"
+  },
+  {
+    "publication_id": "PUB146",
+    "titre": "On ne peut pas tout faire partout, mais partout on peut faire des choses qui marchent",
+    "année_publication": "2026",
+    "image_publication": "PUB146.png",
+    "auteurs_MI": "",
+    "organisme_producteur": "235 Villes d’avenir",
+    "type_document": "Entretien",
+    "domaine": "Administration territoriale de l'État",
+    "url_contenu": "",
+    "url_source": "",
+    "node_count": 43,
+    "relation_count": 38,
+    "chunk_count": 0,
+    "has_graph": true,
+    "has_image": false,
+    "image_path": ""
+  },
+  {
+    "publication_id": "PUB147",
+    "titre": "Madame la préfète",
+    "année_publication": "2026",
+    "image_publication": "PUB147.png",
+    "auteurs_MI": "",
+    "organisme_producteur": "Public Sénat",
+    "type_document": "Documentaire",
+    "domaine": "Administration territoriale de l'État",
+    "url_contenu": "",
+    "url_source": "https://www.publicsenat.fr/emission/documentaire/madame-la-prefete-e0",
+    "node_count": 49,
+    "relation_count": 44,
+    "chunk_count": 17,
+    "has_graph": true,
+    "has_image": false,
+    "image_path": ""
+  },
+  {
+    "publication_id": "PUB148",
+    "titre": "Réindustrialisation, la revanche des territoires",
+    "année_publication": "2026",
+    "image_publication": "PUB148.png",
+    "auteurs_MI": "",
+    "organisme_producteur": "La Gazette des communes ; Institut Terram",
+    "type_document": "Podcast",
+    "domaine": "Réindustrialisation et développement territorial",
+    "url_contenu": "",
+    "url_source": "https://www.youtube.com/watch?v=9i-mbHpWL4U",
+    "node_count": 65,
+    "relation_count": 61,
+    "chunk_count": 22,
+    "has_graph": true,
+    "has_image": false,
+    "image_path": ""
+  },
+  {
+    "publication_id": "PUB149",
+    "titre": "Tell Me How to Make a Bomb: Terrorist Use of Conversational AI, Evidence and Prospects",
+    "année_publication": "2026",
+    "image_publication": "PUB149.png",
+    "auteurs_MI": "",
+    "organisme_producteur": "International Centre for Counter-Terrorism (ICCT)",
+    "type_document": "Article d'analyse",
+    "domaine": "Terrorisme et intelligence artificielle",
+    "url_contenu": "",
+    "url_source": "https://icct.nl/publication/tell-me-how-make-bomb-terrorist-use-conversational-ai-evidence-and-prospects",
+    "node_count": 47,
+    "relation_count": 37,
+    "chunk_count": 11,
+    "has_graph": true,
+    "has_image": false,
+    "image_path": ""
+  },
+  {
+    "publication_id": "PUB150",
+    "titre": "Tackling Organised Vehicle Crime: From Drives to Ports",
+    "année_publication": "2026",
+    "image_publication": "PUB150.png",
+    "auteurs_MI": "",
+    "organisme_producteur": "Royal United Services Institute (RUSI)",
+    "type_document": "Rapport d'analyse",
+    "domaine": "Criminalité organisée, vols de véhicules",
+    "url_contenu": "",
+    "url_source": "https://www.rusi.org/explore-our-research/publications/insights-papers/tackling-organised-vehicle-crime-drives-ports",
+    "node_count": 37,
+    "relation_count": 35,
+    "chunk_count": 5,
     "has_graph": true,
     "has_image": false,
     "image_path": ""

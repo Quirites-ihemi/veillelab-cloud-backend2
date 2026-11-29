@@ -17287,5 +17287,2174 @@
     "libelle_normalise": "anticipation nouvelles menaces criminelles",
     "page_source": "16",
     "chunk_id_source": "C1071"
+  },
+  {
+    "node_id": "N2061",
+    "publication_id": "PUB146",
+    "type_noeud": "acteur",
+    "libelle": "Jacques Lévy",
+    "libelle_normalise": "jacques levy",
+    "page_source": "18;19;20;21;22;23",
+    "chunk_id_source": "C1533;C1534;C1535;C1536;C1537;C1538;C1539;C1540;C1541;C1542;C1543"
+  },
+  {
+    "node_id": "N2062",
+    "publication_id": "PUB146",
+    "type_noeud": "notion_idee",
+    "libelle": "Centralisation de l'État",
+    "libelle_normalise": "centralisation etat",
+    "page_source": "18;19",
+    "chunk_id_source": "C1533"
+  },
+  {
+    "node_id": "N2063",
+    "publication_id": "PUB146",
+    "type_noeud": "probleme",
+    "libelle": "Inadaptation des périmètres administratifs",
+    "libelle_normalise": "inadaptation perimetres administratifs",
+    "page_source": "18;19",
+    "chunk_id_source": "C1533"
+  },
+  {
+    "node_id": "N2064",
+    "publication_id": "PUB146",
+    "type_noeud": "notion_idee",
+    "libelle": "Fractures territoriales",
+    "libelle_normalise": "fractures territoriales",
+    "page_source": "19",
+    "chunk_id_source": "C1534"
+  },
+  {
+    "node_id": "N2065",
+    "publication_id": "PUB146",
+    "type_noeud": "notion_idee",
+    "libelle": "Modes d'habiter",
+    "libelle_normalise": "modes habiter",
+    "page_source": "19;23",
+    "chunk_id_source": "C1534;C1543"
+  },
+  {
+    "node_id": "N2066",
+    "publication_id": "PUB146",
+    "type_noeud": "notion_idee",
+    "libelle": "Choix résidentiels",
+    "libelle_normalise": "choix residentiels",
+    "page_source": "19;22;23",
+    "chunk_id_source": "C1534;C1535;C1540;C1543"
+  },
+  {
+    "node_id": "N2067",
+    "publication_id": "PUB146",
+    "type_noeud": "notion_idee",
+    "libelle": "Périurbanisation",
+    "libelle_normalise": "periurbanisation",
+    "page_source": "19",
+    "chunk_id_source": "C1534;C1535"
+  },
+  {
+    "node_id": "N2068",
+    "publication_id": "PUB146",
+    "type_noeud": "probleme",
+    "libelle": "Déclin des centres des petites villes",
+    "libelle_normalise": "declin centres petites villes",
+    "page_source": "19",
+    "chunk_id_source": "C1535"
+  },
+  {
+    "node_id": "N2069",
+    "publication_id": "PUB146",
+    "type_noeud": "acteur",
+    "libelle": "Administration déconcentrée de l'État",
+    "libelle_normalise": "administration deconcentree etat",
+    "page_source": "20",
+    "chunk_id_source": "C1536"
+  },
+  {
+    "node_id": "N2070",
+    "publication_id": "PUB146",
+    "type_noeud": "acteur",
+    "libelle": "Sous-préfectures",
+    "libelle_normalise": "sous prefectures",
+    "page_source": "20",
+    "chunk_id_source": "C1536"
+  },
+  {
+    "node_id": "N0277",
+    "publication_id": "PUB146",
+    "type_noeud": "probleme",
+    "libelle": "Faiblesse de l’ingénierie technique territoriale",
+    "libelle_normalise": "faiblesse ingenierie technique territoriale",
+    "page_source": "20",
+    "chunk_id_source": "C1537"
+  },
+  {
+    "node_id": "N2071",
+    "publication_id": "PUB146",
+    "type_noeud": "notion_idee",
+    "libelle": "Autonomie des collectivités territoriales",
+    "libelle_normalise": "autonomie collectivites territoriales",
+    "page_source": "20",
+    "chunk_id_source": "C1537"
+  },
+  {
+    "node_id": "N2072",
+    "publication_id": "PUB146",
+    "type_noeud": "notion_idee",
+    "libelle": "Capital spatial",
+    "libelle_normalise": "capital spatial",
+    "page_source": "20",
+    "chunk_id_source": "C1538"
+  },
+  {
+    "node_id": "N2073",
+    "publication_id": "PUB146",
+    "type_noeud": "notion_idee",
+    "libelle": "Milieux innovateurs",
+    "libelle_normalise": "milieux innovateurs",
+    "page_source": "20",
+    "chunk_id_source": "C1538"
+  },
+  {
+    "node_id": "N2074",
+    "publication_id": "PUB146",
+    "type_noeud": "notion_idee",
+    "libelle": "Tourisme",
+    "libelle_normalise": "tourisme",
+    "page_source": "20;21",
+    "chunk_id_source": "C1538"
+  },
+  {
+    "node_id": "N2075",
+    "publication_id": "PUB146",
+    "type_noeud": "notion_idee",
+    "libelle": "Ressources sociohistoriques des territoires",
+    "libelle_normalise": "ressources sociohistoriques territoires",
+    "page_source": "21",
+    "chunk_id_source": "C1538"
+  },
+  {
+    "node_id": "N2076",
+    "publication_id": "PUB146",
+    "type_noeud": "notion_idee",
+    "libelle": "Avantages comparatifs périmétropolitains",
+    "libelle_normalise": "avantages comparatifs perimetropolitains",
+    "page_source": "21",
+    "chunk_id_source": "C1539"
+  },
+  {
+    "node_id": "N2077",
+    "publication_id": "PUB146",
+    "type_noeud": "notion_idee",
+    "libelle": "Coopétition entre villes",
+    "libelle_normalise": "coopetition entre villes",
+    "page_source": "21",
+    "chunk_id_source": "C1539"
+  },
+  {
+    "node_id": "N2078",
+    "publication_id": "PUB146",
+    "type_noeud": "notion_idee",
+    "libelle": "Accessibilité des services publics",
+    "libelle_normalise": "accessibilite services publics",
+    "page_source": "22",
+    "chunk_id_source": "C1540"
+  },
+  {
+    "node_id": "N2079",
+    "publication_id": "PUB146",
+    "type_noeud": "notion_idee",
+    "libelle": "Mobilité des services",
+    "libelle_normalise": "mobilite services",
+    "page_source": "22",
+    "chunk_id_source": "C1540"
+  },
+  {
+    "node_id": "N2080",
+    "publication_id": "PUB146",
+    "type_noeud": "probleme",
+    "libelle": "Déserts médicaux",
+    "libelle_normalise": "deserts medicaux",
+    "page_source": "22",
+    "chunk_id_source": "C1541"
+  },
+  {
+    "node_id": "N2081",
+    "publication_id": "PUB146",
+    "type_noeud": "notion_idee",
+    "libelle": "Spécialisation des petites villes",
+    "libelle_normalise": "specialisation petites villes",
+    "page_source": "22",
+    "chunk_id_source": "C1542"
+  },
+  {
+    "node_id": "N2082",
+    "publication_id": "PUB146",
+    "type_noeud": "notion_idee",
+    "libelle": "Rapport à l'altérité",
+    "libelle_normalise": "rapport alterite",
+    "page_source": "23",
+    "chunk_id_source": "C1543"
+  },
+  {
+    "node_id": "N0293",
+    "publication_id": "PUB146",
+    "type_noeud": "acteur",
+    "libelle": "Collectivités territoriales",
+    "libelle_normalise": "collectivites territoriales",
+    "page_source": "18;19;20",
+    "chunk_id_source": "C1533;C1537"
+  },
+  {
+    "node_id": "N2083",
+    "publication_id": "PUB146",
+    "type_noeud": "notion_idee",
+    "libelle": "Enseignement supérieur",
+    "libelle_normalise": "enseignement superieur",
+    "page_source": "22",
+    "chunk_id_source": "C1540;C1542"
+  },
+  {
+    "node_id": "N0016",
+    "publication_id": "PUB146",
+    "type_noeud": "localisation",
+    "libelle": "Paris",
+    "libelle_normalise": "Paris",
+    "page_source": "18;19;21",
+    "chunk_id_source": "C1533;C1539"
+  },
+  {
+    "node_id": "N2084",
+    "publication_id": "PUB146",
+    "type_noeud": "localisation",
+    "libelle": "Nevers",
+    "libelle_normalise": "nevers",
+    "page_source": "19",
+    "chunk_id_source": "C1535"
+  },
+  {
+    "node_id": "N2085",
+    "publication_id": "PUB146",
+    "type_noeud": "localisation",
+    "libelle": "Castres",
+    "libelle_normalise": "castres",
+    "page_source": "19;21",
+    "chunk_id_source": "C1535"
+  },
+  {
+    "node_id": "N2086",
+    "publication_id": "PUB146",
+    "type_noeud": "localisation",
+    "libelle": "Vendée",
+    "libelle_normalise": "vendee",
+    "page_source": "21",
+    "chunk_id_source": "C1538"
+  },
+  {
+    "node_id": "N2087",
+    "publication_id": "PUB146",
+    "type_noeud": "localisation",
+    "libelle": "Choletais",
+    "libelle_normalise": "choletais",
+    "page_source": "21",
+    "chunk_id_source": "C1538"
+  },
+  {
+    "node_id": "N2088",
+    "publication_id": "PUB146",
+    "type_noeud": "localisation",
+    "libelle": "Troisième Italie",
+    "libelle_normalise": "troisieme italie",
+    "page_source": "21",
+    "chunk_id_source": "C1538"
+  },
+  {
+    "node_id": "N2089",
+    "publication_id": "PUB146",
+    "type_noeud": "localisation",
+    "libelle": "Reims",
+    "libelle_normalise": "reims",
+    "page_source": "21",
+    "chunk_id_source": "C1539"
+  },
+  {
+    "node_id": "N2090",
+    "publication_id": "PUB146",
+    "type_noeud": "localisation",
+    "libelle": "Puy du Fou",
+    "libelle_normalise": "puy du fou",
+    "page_source": "21",
+    "chunk_id_source": "C1538"
+  },
+  {
+    "node_id": "N2091",
+    "publication_id": "PUB146",
+    "type_noeud": "localisation",
+    "libelle": "Côte d'Azur",
+    "libelle_normalise": "cote azur",
+    "page_source": "22",
+    "chunk_id_source": "C1541"
+  },
+  {
+    "node_id": "N2092",
+    "publication_id": "PUB146",
+    "type_noeud": "localisation",
+    "libelle": "Aubusson",
+    "libelle_normalise": "aubusson",
+    "page_source": "22",
+    "chunk_id_source": "C1542"
+  },
+  {
+    "node_id": "N2093",
+    "publication_id": "PUB146",
+    "type_noeud": "localisation",
+    "libelle": "Compiègne",
+    "libelle_normalise": "compiegne",
+    "page_source": "22",
+    "chunk_id_source": "C1542"
+  },
+  {
+    "node_id": "N2094",
+    "publication_id": "PUB146",
+    "type_noeud": "localisation",
+    "libelle": "Troyes",
+    "libelle_normalise": "troyes",
+    "page_source": "22",
+    "chunk_id_source": "C1542"
+  },
+  {
+    "node_id": "N2095",
+    "publication_id": "PUB146",
+    "type_noeud": "acteur",
+    "libelle": "Sous-préfet",
+    "libelle_normalise": "sous prefet",
+    "page_source": "20",
+    "chunk_id_source": "C1536;C1537"
+  },
+  {
+    "node_id": "N2096",
+    "publication_id": "PUB146",
+    "type_noeud": "notion_idee",
+    "libelle": "Système urbain",
+    "libelle_normalise": "systeme urbain",
+    "page_source": "23",
+    "chunk_id_source": "C1543"
+  },
+  {
+    "node_id": "N2097",
+    "publication_id": "PUB146",
+    "type_noeud": "notion_idee",
+    "libelle": "Espaces ruraux",
+    "libelle_normalise": "espaces ruraux",
+    "page_source": "18;19;22;23",
+    "chunk_id_source": "C1533;C1541;C1543"
+  },
+  {
+    "node_id": "N2098",
+    "publication_id": "PUB146",
+    "type_noeud": "notion_idee",
+    "libelle": "Espaces périurbains",
+    "libelle_normalise": "espaces periurbains",
+    "page_source": "19;22;23",
+    "chunk_id_source": "C1534;C1535;C1540;C1543"
+  },
+  {
+    "node_id": "N2099",
+    "publication_id": "PUB146",
+    "type_noeud": "notion_idee",
+    "libelle": "Grandes villes",
+    "libelle_normalise": "grandes villes",
+    "page_source": "18;19;20;21;22;23",
+    "chunk_id_source": "C1533;C1534;C1537;C1538;C1539;C1541;C1543"
+  },
+  {
+    "node_id": "N2100",
+    "publication_id": "PUB146",
+    "type_noeud": "notion_idee",
+    "libelle": "Petites et moyennes villes",
+    "libelle_normalise": "petites moyennes villes",
+    "page_source": "19;20;21;22",
+    "chunk_id_source": "C1535;C1537;C1538;C1539;C1542"
+  },
+  {
+    "node_id": "N2101",
+    "publication_id": "PUB147",
+    "type_noeud": "acteur",
+    "libelle": "Valérie Michel-Moreaux",
+    "libelle_normalise": "valerie michel moreaux",
+    "page_source": "01:05–01:08",
+    "chunk_id_source": "C1544"
+  },
+  {
+    "node_id": "N0292",
+    "publication_id": "PUB147",
+    "type_noeud": "acteur",
+    "libelle": "Préfets",
+    "libelle_normalise": "prefets",
+    "page_source": "00:04–00:23",
+    "chunk_id_source": "C1544"
+  },
+  {
+    "node_id": "N2069",
+    "publication_id": "PUB147",
+    "type_noeud": "acteur",
+    "libelle": "Administration déconcentrée de l'État",
+    "libelle_normalise": "administration deconcentree etat",
+    "page_source": "11:39–12:18",
+    "chunk_id_source": "C1549"
+  },
+  {
+    "node_id": "N0293",
+    "publication_id": "PUB147",
+    "type_noeud": "acteur",
+    "libelle": "Collectivités territoriales",
+    "libelle_normalise": "collectivites territoriales",
+    "page_source": "09:01–12:18",
+    "chunk_id_source": "C1548;C1549"
+  },
+  {
+    "node_id": "N2102",
+    "publication_id": "PUB147",
+    "type_noeud": "acteur",
+    "libelle": "Élus locaux",
+    "libelle_normalise": "elus locaux",
+    "page_source": "01:40–02:49",
+    "chunk_id_source": "C1545"
+  },
+  {
+    "node_id": "N2103",
+    "publication_id": "PUB147",
+    "type_noeud": "acteur",
+    "libelle": "Secrétaire général de préfecture",
+    "libelle_normalise": "secretaire general prefecture",
+    "page_source": "03:06–03:30",
+    "chunk_id_source": "C1545"
+  },
+  {
+    "node_id": "N2104",
+    "publication_id": "PUB147",
+    "type_noeud": "notion_idee",
+    "libelle": "Territorialisation des politiques publiques",
+    "libelle_normalise": "territorialisation politiques publiques",
+    "page_source": "06:06–06:23",
+    "chunk_id_source": "C1546"
+  },
+  {
+    "node_id": "N2105",
+    "publication_id": "PUB147",
+    "type_noeud": "notion_idee",
+    "libelle": "Représentation de l'État",
+    "libelle_normalise": "representation etat",
+    "page_source": "06:25–06:50;13:48–15:06",
+    "chunk_id_source": "C1546;C1550"
+  },
+  {
+    "node_id": "N2106",
+    "publication_id": "PUB147",
+    "type_noeud": "notion_idee",
+    "libelle": "Continuité de l'État",
+    "libelle_normalise": "continuite etat",
+    "page_source": "51:23–51:54",
+    "chunk_id_source": "C1560"
+  },
+  {
+    "node_id": "N2107",
+    "publication_id": "PUB147",
+    "type_noeud": "notion_idee",
+    "libelle": "Disponibilité permanente du préfet",
+    "libelle_normalise": "disponibilite permanente prefet",
+    "page_source": "15:34–15:57",
+    "chunk_id_source": "C1550"
+  },
+  {
+    "node_id": "N2108",
+    "publication_id": "PUB147",
+    "type_noeud": "notion_idee",
+    "libelle": "Temporalité de l'action préfectorale",
+    "libelle_normalise": "temporalite action prefectorale",
+    "page_source": "12:52–13:23",
+    "chunk_id_source": "C1550"
+  },
+  {
+    "node_id": "N2109",
+    "publication_id": "PUB147",
+    "type_noeud": "notion_idee",
+    "libelle": "Sentiment d'abandon territorial",
+    "libelle_normalise": "sentiment abandon territorial",
+    "page_source": "07:54–08:16",
+    "chunk_id_source": "C1547"
+  },
+  {
+    "node_id": "N2110",
+    "publication_id": "PUB147",
+    "type_noeud": "notion_idee",
+    "libelle": "Acceptabilité locale des projets",
+    "libelle_normalise": "acceptabilite locale projets",
+    "page_source": "01:40–03:37",
+    "chunk_id_source": "C1545"
+  },
+  {
+    "node_id": "N2111",
+    "publication_id": "PUB147",
+    "type_noeud": "notion_idee",
+    "libelle": "Concertation avec les élus",
+    "libelle_normalise": "concertation elus",
+    "page_source": "02:22–02:49;39:00–39:31",
+    "chunk_id_source": "C1545;C1556"
+  },
+  {
+    "node_id": "N2112",
+    "publication_id": "PUB147",
+    "type_noeud": "notion_idee",
+    "libelle": "Accompagnement des collectivités",
+    "libelle_normalise": "accompagnement collectivites",
+    "page_source": "09:01–10:28",
+    "chunk_id_source": "C1548"
+  },
+  {
+    "node_id": "N2113",
+    "publication_id": "PUB147",
+    "type_noeud": "notion_idee",
+    "libelle": "Financement des projets territoriaux",
+    "libelle_normalise": "financement projets territoriaux",
+    "page_source": "26:31–27:11",
+    "chunk_id_source": "C1553"
+  },
+  {
+    "node_id": "N2114",
+    "publication_id": "PUB147",
+    "type_noeud": "probleme",
+    "libelle": "Contraintes budgétaires des collectivités",
+    "libelle_normalise": "contraintes budgetaires collectivites",
+    "page_source": "10:33–11:28",
+    "chunk_id_source": "C1549"
+  },
+  {
+    "node_id": "N2115",
+    "publication_id": "PUB147",
+    "type_noeud": "notion_idee",
+    "libelle": "Revitalisation territoriale",
+    "libelle_normalise": "revitalisation territoriale",
+    "page_source": "25:32–27:34",
+    "chunk_id_source": "C1553"
+  },
+  {
+    "node_id": "N2097",
+    "publication_id": "PUB147",
+    "type_noeud": "notion_idee",
+    "libelle": "Espaces ruraux",
+    "libelle_normalise": "espaces ruraux",
+    "page_source": "07:54–08:16;50:41–51:02",
+    "chunk_id_source": "C1547;C1560"
+  },
+  {
+    "node_id": "N2116",
+    "publication_id": "PUB147",
+    "type_noeud": "probleme",
+    "libelle": "Désindustrialisation",
+    "libelle_normalise": "desindustrialisation",
+    "page_source": "00:27–00:41",
+    "chunk_id_source": "C1544"
+  },
+  {
+    "node_id": "N2117",
+    "publication_id": "PUB147",
+    "type_noeud": "notion_idee",
+    "libelle": "Transition énergétique",
+    "libelle_normalise": "transition energetique",
+    "page_source": "01:40–03:37",
+    "chunk_id_source": "C1545"
+  },
+  {
+    "node_id": "N2118",
+    "publication_id": "PUB147",
+    "type_noeud": "notion_idee",
+    "libelle": "Éoliennes",
+    "libelle_normalise": "eoliennes",
+    "page_source": "01:40–03:37",
+    "chunk_id_source": "C1545"
+  },
+  {
+    "node_id": "N2119",
+    "publication_id": "PUB147",
+    "type_noeud": "notion_idee",
+    "libelle": "Photovoltaïque",
+    "libelle_normalise": "photovoltaique",
+    "page_source": "39:00–39:31",
+    "chunk_id_source": "C1556"
+  },
+  {
+    "node_id": "N2120",
+    "publication_id": "PUB147",
+    "type_noeud": "notion_idee",
+    "libelle": "Police environnementale",
+    "libelle_normalise": "police environnementale",
+    "page_source": "29:52–30:12",
+    "chunk_id_source": "C1554"
+  },
+  {
+    "node_id": "N2121",
+    "publication_id": "PUB147",
+    "type_noeud": "notion_idee",
+    "libelle": "Médiation avec les entreprises",
+    "libelle_normalise": "mediation entreprises",
+    "page_source": "28:45–29:25",
+    "chunk_id_source": "C1554"
+  },
+  {
+    "node_id": "N2122",
+    "publication_id": "PUB147",
+    "type_noeud": "notion_idee",
+    "libelle": "Arbitrage entre économie et environnement",
+    "libelle_normalise": "arbitrage economie environnement",
+    "page_source": "31:21–33:39;35:08–38:40",
+    "chunk_id_source": "C1554;C1555"
+  },
+  {
+    "node_id": "N2123",
+    "publication_id": "PUB147",
+    "type_noeud": "notion_idee",
+    "libelle": "Installations classées pour la protection de l'environnement (ICPE)",
+    "libelle_normalise": "installations classees protection environnement icpe",
+    "page_source": "37:08–37:29",
+    "chunk_id_source": "C1555"
+  },
+  {
+    "node_id": "N2124",
+    "publication_id": "PUB147",
+    "type_noeud": "notion_idee",
+    "libelle": "Risque d'inondation",
+    "libelle_normalise": "risque inondation",
+    "page_source": "35:57–36:10",
+    "chunk_id_source": "C1555"
+  },
+  {
+    "node_id": "N2125",
+    "publication_id": "PUB147",
+    "type_noeud": "probleme",
+    "libelle": "Pollution industrielle",
+    "libelle_normalise": "pollution industrielle",
+    "page_source": "28:45–33:39",
+    "chunk_id_source": "C1554"
+  },
+  {
+    "node_id": "N2126",
+    "publication_id": "PUB147",
+    "type_noeud": "probleme",
+    "libelle": "Pollution aux PFAS",
+    "libelle_normalise": "pollution pfas",
+    "page_source": "39:50–41:52;46:01–49:00",
+    "chunk_id_source": "C1557;C1559"
+  },
+  {
+    "node_id": "N2127",
+    "publication_id": "PUB147",
+    "type_noeud": "notion_idee",
+    "libelle": "Épandage agricole",
+    "libelle_normalise": "epandage agricole",
+    "page_source": "41:04–41:23;46:01–47:34",
+    "chunk_id_source": "C1557;C1559"
+  },
+  {
+    "node_id": "N2128",
+    "publication_id": "PUB147",
+    "type_noeud": "notion_idee",
+    "libelle": "Information des populations",
+    "libelle_normalise": "information populations",
+    "page_source": "41:32–41:52;48:23–49:00",
+    "chunk_id_source": "C1557;C1559"
+  },
+  {
+    "node_id": "N2129",
+    "publication_id": "PUB147",
+    "type_noeud": "probleme",
+    "libelle": "Défiance envers l'État",
+    "libelle_normalise": "defiance etat",
+    "page_source": "48:23–49:00",
+    "chunk_id_source": "C1559"
+  },
+  {
+    "node_id": "N2130",
+    "publication_id": "PUB147",
+    "type_noeud": "probleme",
+    "libelle": "Suicide des agriculteurs",
+    "libelle_normalise": "suicide agriculteurs",
+    "page_source": "18:47–19:10",
+    "chunk_id_source": "C1551"
+  },
+  {
+    "node_id": "N2131",
+    "publication_id": "PUB147",
+    "type_noeud": "probleme",
+    "libelle": "Tensions entre agriculteurs et associations",
+    "libelle_normalise": "tensions agriculteurs associations",
+    "page_source": "18:47–21:25",
+    "chunk_id_source": "C1551"
+  },
+  {
+    "node_id": "N2132",
+    "publication_id": "PUB147",
+    "type_noeud": "acteur",
+    "libelle": "L214",
+    "libelle_normalise": "l214",
+    "page_source": "18:47–21:09",
+    "chunk_id_source": "C1551"
+  },
+  {
+    "node_id": "N2133",
+    "publication_id": "PUB147",
+    "type_noeud": "acteur",
+    "libelle": "Services vétérinaires",
+    "libelle_normalise": "services veterinaires",
+    "page_source": "18:47–19:10",
+    "chunk_id_source": "C1551"
+  },
+  {
+    "node_id": "N2134",
+    "publication_id": "PUB147",
+    "type_noeud": "notion_idee",
+    "libelle": "Sécurisation des grands rassemblements",
+    "libelle_normalise": "securisation grands rassemblements",
+    "page_source": "22:10–24:14",
+    "chunk_id_source": "C1552"
+  },
+  {
+    "node_id": "N2135",
+    "publication_id": "PUB147",
+    "type_noeud": "acteur",
+    "libelle": "Police municipale",
+    "libelle_normalise": "police municipale",
+    "page_source": "22:29–22:36",
+    "chunk_id_source": "C1552"
+  },
+  {
+    "node_id": "N2136",
+    "publication_id": "PUB147",
+    "type_noeud": "acteur",
+    "libelle": "Sapeurs-pompiers",
+    "libelle_normalise": "sapeurs pompiers",
+    "page_source": "22:36–22:45",
+    "chunk_id_source": "C1552"
+  },
+  {
+    "node_id": "N0466",
+    "publication_id": "PUB147",
+    "type_noeud": "action",
+    "libelle": "Maintien de l’ordre",
+    "libelle_normalise": "maintien de l’ordre",
+    "page_source": "42:26–45:22",
+    "chunk_id_source": "C1558"
+  },
+  {
+    "node_id": "N2137",
+    "publication_id": "PUB147",
+    "type_noeud": "notion_idee",
+    "libelle": "Préfecture comme symbole de la République",
+    "libelle_normalise": "prefecture symbole republique",
+    "page_source": "42:26–42:55",
+    "chunk_id_source": "C1558"
+  },
+  {
+    "node_id": "N2138",
+    "publication_id": "PUB147",
+    "type_noeud": "localisation",
+    "libelle": "Vosges",
+    "libelle_normalise": "vosges",
+    "page_source": "00:27–00:41;18:47–19:10;50:41–51:02",
+    "chunk_id_source": "C1544;C1551;C1560"
+  },
+  {
+    "node_id": "N2139",
+    "publication_id": "PUB147",
+    "type_noeud": "localisation",
+    "libelle": "Épinal",
+    "libelle_normalise": "epinal",
+    "page_source": "14:15–15:06",
+    "chunk_id_source": "C1550"
+  },
+  {
+    "node_id": "N2140",
+    "publication_id": "PUB147",
+    "type_noeud": "localisation",
+    "libelle": "Plombières-les-Bains",
+    "libelle_normalise": "plombieres les bains",
+    "page_source": "25:32–27:34",
+    "chunk_id_source": "C1553"
+  },
+  {
+    "node_id": "N2141",
+    "publication_id": "PUB147",
+    "type_noeud": "localisation",
+    "libelle": "Gérardmer",
+    "libelle_normalise": "gerardmer",
+    "page_source": "33:23–33:39",
+    "chunk_id_source": "C1554"
+  },
+  {
+    "node_id": "N2142",
+    "publication_id": "PUB147",
+    "type_noeud": "localisation",
+    "libelle": "Moselle (cours d'eau)",
+    "libelle_normalise": "moselle cours eau",
+    "page_source": "35:23–36:10",
+    "chunk_id_source": "C1555"
+  },
+  {
+    "node_id": "N2143",
+    "publication_id": "PUB147",
+    "type_noeud": "localisation",
+    "libelle": "Tendon",
+    "libelle_normalise": "tendon",
+    "page_source": "40:48–41:16",
+    "chunk_id_source": "C1557"
+  },
+  {
+    "node_id": "N2144",
+    "publication_id": "PUB147",
+    "type_noeud": "localisation",
+    "libelle": "Corcieux",
+    "libelle_normalise": "corcieux",
+    "page_source": "39:50–40:06",
+    "chunk_id_source": "C1557"
+  },
+  {
+    "node_id": "N2145",
+    "publication_id": "PUB148",
+    "type_noeud": "acteur",
+    "libelle": "Aurélie Trouvé",
+    "libelle_normalise": "aurelie trouve",
+    "page_source": "00:47–00:56",
+    "chunk_id_source": "C1561"
+  },
+  {
+    "node_id": "N2146",
+    "publication_id": "PUB148",
+    "type_noeud": "acteur",
+    "libelle": "Patrice Leclerc",
+    "libelle_normalise": "patrice leclerc",
+    "page_source": "00:56–01:03",
+    "chunk_id_source": "C1561"
+  },
+  {
+    "node_id": "N2147",
+    "publication_id": "PUB148",
+    "type_noeud": "acteur",
+    "libelle": "Nicolas Portier",
+    "libelle_normalise": "nicolas portier",
+    "page_source": "01:03–01:12",
+    "chunk_id_source": "C1561"
+  },
+  {
+    "node_id": "N2148",
+    "publication_id": "PUB148",
+    "type_noeud": "acteur",
+    "libelle": "Marc Ferracci",
+    "libelle_normalise": "marc ferracci",
+    "page_source": "01:12–01:21",
+    "chunk_id_source": "C1561"
+  },
+  {
+    "node_id": "N0293",
+    "publication_id": "PUB148",
+    "type_noeud": "acteur",
+    "libelle": "Collectivités territoriales",
+    "libelle_normalise": "collectivites territoriales",
+    "page_source": "10:32–11:12",
+    "chunk_id_source": "C1565"
+  },
+  {
+    "node_id": "N2149",
+    "publication_id": "PUB148",
+    "type_noeud": "acteur",
+    "libelle": "Intercommunalités",
+    "libelle_normalise": "intercommunalites",
+    "page_source": "12:06–12:37;31:54–32:17",
+    "chunk_id_source": "C1566;C1574"
+  },
+  {
+    "node_id": "N2150",
+    "publication_id": "PUB148",
+    "type_noeud": "acteur",
+    "libelle": "Entreprises industrielles",
+    "libelle_normalise": "entreprises industrielles",
+    "page_source": "16:09–16:30",
+    "chunk_id_source": "C1568"
+  },
+  {
+    "node_id": "N2151",
+    "publication_id": "PUB148",
+    "type_noeud": "acteur",
+    "libelle": "Entreprises familiales",
+    "libelle_normalise": "entreprises familiales",
+    "page_source": "54:31–55:10",
+    "chunk_id_source": "C1582"
+  },
+  {
+    "node_id": "N2152",
+    "publication_id": "PUB148",
+    "type_noeud": "acteur",
+    "libelle": "Bpifrance",
+    "libelle_normalise": "bpifrance",
+    "page_source": "23:12–23:52",
+    "chunk_id_source": "C1570"
+  },
+  {
+    "node_id": "N2153",
+    "publication_id": "PUB148",
+    "type_noeud": "acteur",
+    "libelle": "Fonds d'investissement",
+    "libelle_normalise": "fonds investissement",
+    "page_source": "48:12–48:30;53:38–54:07",
+    "chunk_id_source": "C1579;C1582"
+  },
+  {
+    "node_id": "N2154",
+    "publication_id": "PUB148",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "Territoires d'industrie",
+    "libelle_normalise": "territoires industrie",
+    "page_source": "11:18–14:25",
+    "chunk_id_source": "C1566"
+  },
+  {
+    "node_id": "N2155",
+    "publication_id": "PUB148",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "France 2030",
+    "libelle_normalise": "france 2030",
+    "page_source": "16:30–16:46;20:22–21:10",
+    "chunk_id_source": "C1568;C1570"
+  },
+  {
+    "node_id": "N2156",
+    "publication_id": "PUB148",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "France Relance",
+    "libelle_normalise": "france relance",
+    "page_source": "16:46–17:19",
+    "chunk_id_source": "C1568"
+  },
+  {
+    "node_id": "N2157",
+    "publication_id": "PUB148",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "Zéro artificialisation nette (ZAN)",
+    "libelle_normalise": "zero artificialisation nette zan",
+    "page_source": "17:27–19:19;28:44–29:34",
+    "chunk_id_source": "C1569;C1573"
+  },
+  {
+    "node_id": "N2158",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Réindustrialisation",
+    "libelle_normalise": "reindustrialisation",
+    "page_source": "01:30–03:30",
+    "chunk_id_source": "C1562"
+  },
+  {
+    "node_id": "N2116",
+    "publication_id": "PUB148",
+    "type_noeud": "probleme",
+    "libelle": "Désindustrialisation",
+    "libelle_normalise": "desindustrialisation",
+    "page_source": "01:30–03:30;06:53–08:19",
+    "chunk_id_source": "C1562;C1564"
+  },
+  {
+    "node_id": "N2159",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Souveraineté industrielle",
+    "libelle_normalise": "souverainete industrielle",
+    "page_source": "05:48–06:37;09:19–09:27",
+    "chunk_id_source": "C1563;C1564"
+  },
+  {
+    "node_id": "N2160",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Planification industrielle",
+    "libelle_normalise": "planification industrielle",
+    "page_source": "08:19–09:27",
+    "chunk_id_source": "C1564"
+  },
+  {
+    "node_id": "N2161",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "État stratège",
+    "libelle_normalise": "etat stratege",
+    "page_source": "22:48–23:03",
+    "chunk_id_source": "C1570"
+  },
+  {
+    "node_id": "N2104",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Territorialisation des politiques publiques",
+    "libelle_normalise": "territorialisation politiques publiques",
+    "page_source": "15:50–17:19",
+    "chunk_id_source": "C1567;C1568"
+  },
+  {
+    "node_id": "N2162",
+    "publication_id": "PUB148",
+    "type_noeud": "probleme",
+    "libelle": "Dépendance industrielle des territoires ruraux",
+    "libelle_normalise": "dependance industrielle territoires ruraux",
+    "page_source": "13:00–13:17",
+    "chunk_id_source": "C1566"
+  },
+  {
+    "node_id": "N2163",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Écosystèmes industriels territoriaux",
+    "libelle_normalise": "ecosystemes industriels territoriaux",
+    "page_source": "15:22–15:50",
+    "chunk_id_source": "C1567"
+  },
+  {
+    "node_id": "N2164",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Ancrage territorial des entreprises",
+    "libelle_normalise": "ancrage territorial entreprises",
+    "page_source": "54:31–55:10",
+    "chunk_id_source": "C1582"
+  },
+  {
+    "node_id": "N2165",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Fierté industrielle",
+    "libelle_normalise": "fierte industrielle",
+    "page_source": "13:17–13:33;19:43–20:15",
+    "chunk_id_source": "C1566;C1569"
+  },
+  {
+    "node_id": "N2166",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Attractivité des métiers industriels",
+    "libelle_normalise": "attractivite metiers industriels",
+    "page_source": "19:43–20:15",
+    "chunk_id_source": "C1569"
+  },
+  {
+    "node_id": "N2167",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Compétitivité industrielle",
+    "libelle_normalise": "competitivite industrielle",
+    "page_source": "02:39–02:48;39:01–41:10",
+    "chunk_id_source": "C1562;C1576"
+  },
+  {
+    "node_id": "N2168",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Maîtrise publique du foncier",
+    "libelle_normalise": "maitrise publique foncier",
+    "page_source": "10:32–11:12",
+    "chunk_id_source": "C1565"
+  },
+  {
+    "node_id": "N2169",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Préemption foncière",
+    "libelle_normalise": "preemption fonciere",
+    "page_source": "10:32–11:12;18:35–19:19",
+    "chunk_id_source": "C1565;C1569"
+  },
+  {
+    "node_id": "N2170",
+    "publication_id": "PUB148",
+    "type_noeud": "probleme",
+    "libelle": "Spéculation foncière",
+    "libelle_normalise": "speculation fonciere",
+    "page_source": "10:32–11:12",
+    "chunk_id_source": "C1565"
+  },
+  {
+    "node_id": "N2171",
+    "publication_id": "PUB148",
+    "type_noeud": "probleme",
+    "libelle": "Rareté du foncier industriel",
+    "libelle_normalise": "rarete foncier industriel",
+    "page_source": "12:22–12:43",
+    "chunk_id_source": "C1566"
+  },
+  {
+    "node_id": "N2172",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Friches industrielles",
+    "libelle_normalise": "friches industrielles",
+    "page_source": "18:35–19:11;21:18–21:44",
+    "chunk_id_source": "C1569;C1570"
+  },
+  {
+    "node_id": "N2173",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Dépollution des friches industrielles",
+    "libelle_normalise": "depollution friches industrielles",
+    "page_source": "21:26–21:44",
+    "chunk_id_source": "C1570"
+  },
+  {
+    "node_id": "N2174",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Densification des bâtiments industriels",
+    "libelle_normalise": "densification batiments industriels",
+    "page_source": "28:58–29:43;33:18–33:30",
+    "chunk_id_source": "C1573;C1574"
+  },
+  {
+    "node_id": "N2175",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Régénération des zones d'activité",
+    "libelle_normalise": "regeneration zones activite",
+    "page_source": "31:54–32:23",
+    "chunk_id_source": "C1574"
+  },
+  {
+    "node_id": "N2176",
+    "publication_id": "PUB148",
+    "type_noeud": "probleme",
+    "libelle": "Concurrence entre usages du foncier",
+    "libelle_normalise": "concurrence usages foncier",
+    "page_source": "32:47–33:18",
+    "chunk_id_source": "C1574"
+  },
+  {
+    "node_id": "N2177",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Planification spatiale des activités industrielles",
+    "libelle_normalise": "planification spatiale activites industrielles",
+    "page_source": "30:40–31:54;33:38–34:03",
+    "chunk_id_source": "C1574"
+  },
+  {
+    "node_id": "N2178",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Écologie industrielle territoriale",
+    "libelle_normalise": "ecologie industrielle territoriale",
+    "page_source": "32:23–32:47",
+    "chunk_id_source": "C1574"
+  },
+  {
+    "node_id": "N2179",
+    "publication_id": "PUB148",
+    "type_noeud": "probleme",
+    "libelle": "Pénurie de compétences industrielles",
+    "libelle_normalise": "penurie competences industrielles",
+    "page_source": "14:52–15:22;19:26–19:43",
+    "chunk_id_source": "C1567;C1569"
+  },
+  {
+    "node_id": "N2180",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Construction locale des compétences",
+    "libelle_normalise": "construction locale competences",
+    "page_source": "14:52–15:22",
+    "chunk_id_source": "C1567"
+  },
+  {
+    "node_id": "N2181",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Reconversion des compétences",
+    "libelle_normalise": "reconversion competences",
+    "page_source": "15:00–15:08",
+    "chunk_id_source": "C1567"
+  },
+  {
+    "node_id": "N2182",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Coopération entre industriels et élus",
+    "libelle_normalise": "cooperation industriels elus",
+    "page_source": "12:43–13:00;16:09–16:30",
+    "chunk_id_source": "C1566;C1568"
+  },
+  {
+    "node_id": "N2183",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Coopération entre industrie et recherche",
+    "libelle_normalise": "cooperation industrie recherche",
+    "page_source": "15:22–15:50",
+    "chunk_id_source": "C1567"
+  },
+  {
+    "node_id": "N2110",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Acceptabilité locale des projets",
+    "libelle_normalise": "acceptabilite locale projets",
+    "page_source": "14:34–14:52;37:41–38:16",
+    "chunk_id_source": "C1567;C1575"
+  },
+  {
+    "node_id": "N2184",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Services publics locaux",
+    "libelle_normalise": "services publics locaux",
+    "page_source": "37:45–38:16",
+    "chunk_id_source": "C1575"
+  },
+  {
+    "node_id": "N2185",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Fiscalité économique locale",
+    "libelle_normalise": "fiscalite economique locale",
+    "page_source": "35:03–36:36",
+    "chunk_id_source": "C1575"
+  },
+  {
+    "node_id": "N2186",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Impôts de production",
+    "libelle_normalise": "impots production",
+    "page_source": "38:44–40:18;50:57–52:46",
+    "chunk_id_source": "C1576;C1580"
+  },
+  {
+    "node_id": "N2187",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Compensation fiscale des collectivités",
+    "libelle_normalise": "compensation fiscale collectivites",
+    "page_source": "51:38–52:38",
+    "chunk_id_source": "C1580"
+  },
+  {
+    "node_id": "N2114",
+    "publication_id": "PUB148",
+    "type_noeud": "probleme",
+    "libelle": "Contraintes budgétaires des collectivités",
+    "libelle_normalise": "contraintes budgetaires collectivites",
+    "page_source": "35:26–36:36",
+    "chunk_id_source": "C1575"
+  },
+  {
+    "node_id": "N2188",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Financement public de l'industrie",
+    "libelle_normalise": "financement public industrie",
+    "page_source": "23:20–23:52",
+    "chunk_id_source": "C1570"
+  },
+  {
+    "node_id": "N2189",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Financement privé de l'industrie",
+    "libelle_normalise": "financement prive industrie",
+    "page_source": "48:33–49:46",
+    "chunk_id_source": "C1579"
+  },
+  {
+    "node_id": "N2190",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Conditionnalité des aides publiques",
+    "libelle_normalise": "conditionnalite aides publiques",
+    "page_source": "46:11–46:36",
+    "chunk_id_source": "C1578"
+  },
+  {
+    "node_id": "N2191",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Commande publique",
+    "libelle_normalise": "commande publique",
+    "page_source": "45:40–46:04",
+    "chunk_id_source": "C1578"
+  },
+  {
+    "node_id": "N2192",
+    "publication_id": "PUB148",
+    "type_noeud": "probleme",
+    "libelle": "Prédation financière",
+    "libelle_normalise": "predation financiere",
+    "page_source": "23:03–24:17;53:38–54:07",
+    "chunk_id_source": "C1570;C1582"
+  },
+  {
+    "node_id": "N2193",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Nationalisation",
+    "libelle_normalise": "nationalisation",
+    "page_source": "22:18–23:03;54:16–54:27",
+    "chunk_id_source": "C1570;C1582"
+  },
+  {
+    "node_id": "N2194",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Stabilité des politiques publiques",
+    "libelle_normalise": "stabilite politiques publiques",
+    "page_source": "43:10–43:48;52:50–53:38",
+    "chunk_id_source": "C1577;C1581"
+  },
+  {
+    "node_id": "N2195",
+    "publication_id": "PUB148",
+    "type_noeud": "notion_idee",
+    "libelle": "Décarbonation industrielle",
+    "libelle_normalise": "decarbonation industrielle",
+    "page_source": "22:18–22:56;24:30–25:39",
+    "chunk_id_source": "C1570;C1571"
+  },
+  {
+    "node_id": "N2196",
+    "publication_id": "PUB148",
+    "type_noeud": "localisation",
+    "libelle": "Gennevilliers",
+    "libelle_normalise": "gennevilliers",
+    "page_source": "09:31–11:12;28:58–30:04",
+    "chunk_id_source": "C1565;C1573"
+  },
+  {
+    "node_id": "N2197",
+    "publication_id": "PUB148",
+    "type_noeud": "localisation",
+    "libelle": "Cergy",
+    "libelle_normalise": "cergy",
+    "page_source": "07:40–08:04",
+    "chunk_id_source": "C1564"
+  },
+  {
+    "node_id": "N2198",
+    "publication_id": "PUB148",
+    "type_noeud": "localisation",
+    "libelle": "Valenciennes",
+    "libelle_normalise": "valenciennes",
+    "page_source": "12:30–12:43",
+    "chunk_id_source": "C1566"
+  },
+  {
+    "node_id": "N0702",
+    "publication_id": "PUB148",
+    "type_noeud": "localisation",
+    "libelle": "Dunkerque",
+    "libelle_normalise": "dunkerque",
+    "page_source": "25:17–25:31;32:23–32:47",
+    "chunk_id_source": "C1571;C1574"
+  },
+  {
+    "node_id": "N2199",
+    "publication_id": "PUB148",
+    "type_noeud": "localisation",
+    "libelle": "Fos-sur-Mer",
+    "libelle_normalise": "fos sur mer",
+    "page_source": "31:15–31:30;32:23–32:47",
+    "chunk_id_source": "C1574"
+  },
+  {
+    "node_id": "N2200",
+    "publication_id": "PUB148",
+    "type_noeud": "localisation",
+    "libelle": "Vallée de l'Arve",
+    "libelle_normalise": "vallee arve",
+    "page_source": "40:25–40:48;53:57–54:07;55:04–55:10",
+    "chunk_id_source": "C1576;C1582"
+  },
+  {
+    "node_id": "N2086",
+    "publication_id": "PUB148",
+    "type_noeud": "localisation",
+    "libelle": "Vendée",
+    "libelle_normalise": "vendee",
+    "page_source": "54:31–55:10",
+    "chunk_id_source": "C1582"
+  },
+  {
+    "node_id": "N2201",
+    "publication_id": "PUB148",
+    "type_noeud": "localisation",
+    "libelle": "Camargue",
+    "libelle_normalise": "camargue",
+    "page_source": "26:18–26:40",
+    "chunk_id_source": "C1572"
+  },
+  {
+    "node_id": "N2202",
+    "publication_id": "PUB148",
+    "type_noeud": "localisation",
+    "libelle": "Italie du Nord",
+    "libelle_normalise": "italie nord",
+    "page_source": "55:04–55:18",
+    "chunk_id_source": "C1582"
+  },
+  {
+    "node_id": "N2203",
+    "publication_id": "PUB149",
+    "type_noeud": "acteur",
+    "libelle": "Acteurs terroristes isolés",
+    "libelle_normalise": "acteurs terroristes isoles",
+    "page_source": "The dataset",
+    "chunk_id_source": "C1585"
+  },
+  {
+    "node_id": "N2204",
+    "publication_id": "PUB149",
+    "type_noeud": "acteur",
+    "libelle": "Groupes terroristes",
+    "libelle_normalise": "groupes terroristes",
+    "page_source": "Known risks",
+    "chunk_id_source": "C1584"
+  },
+  {
+    "node_id": "N2205",
+    "publication_id": "PUB149",
+    "type_noeud": "acteur",
+    "libelle": "Entreprises d'intelligence artificielle",
+    "libelle_normalise": "entreprises intelligence artificielle",
+    "page_source": "What next?",
+    "chunk_id_source": "C1589"
+  },
+  {
+    "node_id": "N2206",
+    "publication_id": "PUB149",
+    "type_noeud": "acteur",
+    "libelle": "Services de sécurité",
+    "libelle_normalise": "services securite",
+    "page_source": "What next?",
+    "chunk_id_source": "C1589;C1591"
+  },
+  {
+    "node_id": "N2207",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Intelligence artificielle générative",
+    "libelle_normalise": "intelligence artificielle generative",
+    "page_source": "Introduction",
+    "chunk_id_source": "C1583"
+  },
+  {
+    "node_id": "N2208",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "IA conversationnelle",
+    "libelle_normalise": "ia conversationnelle",
+    "page_source": "Findings",
+    "chunk_id_source": "C1586;C1587"
+  },
+  {
+    "node_id": "N2209",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Grands modèles de langage (LLM)",
+    "libelle_normalise": "grands modeles langage llm",
+    "page_source": "What next?",
+    "chunk_id_source": "C1589"
+  },
+  {
+    "node_id": "N2210",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Amplification de la menace terroriste",
+    "libelle_normalise": "amplification menace terroriste",
+    "page_source": "What next?",
+    "chunk_id_source": "C1588;C1592"
+  },
+  {
+    "node_id": "N2211",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Propagande terroriste",
+    "libelle_normalise": "propagande terroriste",
+    "page_source": "Known risks",
+    "chunk_id_source": "C1584"
+  },
+  {
+    "node_id": "N2212",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Usage terroriste de l'IA",
+    "libelle_normalise": "usage terroriste ia",
+    "page_source": "Findings",
+    "chunk_id_source": "C1586;C1587"
+  },
+  {
+    "node_id": "N2213",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Rédaction de manifestes extrémistes",
+    "libelle_normalise": "redaction manifestes extremistes",
+    "page_source": "Findings",
+    "chunk_id_source": "C1587"
+  },
+  {
+    "node_id": "N2214",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Diffusion de contenus extrémistes",
+    "libelle_normalise": "diffusion contenus extremistes",
+    "page_source": "Known risks",
+    "chunk_id_source": "C1584"
+  },
+  {
+    "node_id": "N2215",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Passage à la violence",
+    "libelle_normalise": "passage violence",
+    "page_source": "What next?",
+    "chunk_id_source": "C1590"
+  },
+  {
+    "node_id": "N2216",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Rajeunissement des auteurs d'actes terroristes",
+    "libelle_normalise": "rajeunissement auteurs actes terroristes",
+    "page_source": "The dataset;What next?",
+    "chunk_id_source": "C1585;C1588"
+  },
+  {
+    "node_id": "N2217",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Dilution des motivations idéologiques",
+    "libelle_normalise": "dilution motivations ideologiques",
+    "page_source": "The dataset",
+    "chunk_id_source": "C1585"
+  },
+  {
+    "node_id": "N2218",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Radicalisation en ligne",
+    "libelle_normalise": "radicalisation ligne",
+    "page_source": "Known risks",
+    "chunk_id_source": "C1584"
+  },
+  {
+    "node_id": "N2219",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Chambres d'écho conversationnelles",
+    "libelle_normalise": "chambres echo conversationnelles",
+    "page_source": "What next?",
+    "chunk_id_source": "C1590"
+  },
+  {
+    "node_id": "N2220",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Renforcement des convictions extrémistes",
+    "libelle_normalise": "renforcement convictions extremistes",
+    "page_source": "Findings;What next?",
+    "chunk_id_source": "C1587;C1590"
+  },
+  {
+    "node_id": "N2221",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Légitimation de la violence",
+    "libelle_normalise": "legitimation violence",
+    "page_source": "Findings",
+    "chunk_id_source": "C1587"
+  },
+  {
+    "node_id": "N2222",
+    "publication_id": "PUB149",
+    "type_noeud": "probleme",
+    "libelle": "Isolement social",
+    "libelle_normalise": "isolement social",
+    "page_source": "Known risks",
+    "chunk_id_source": "C1584"
+  },
+  {
+    "node_id": "N0059",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Extrémisme violent nihiliste",
+    "libelle_normalise": "Extrémisme violent nihiliste",
+    "page_source": "The dataset",
+    "chunk_id_source": "C1585"
+  },
+  {
+    "node_id": "N2223",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Misogynie violente",
+    "libelle_normalise": "misogynie violente",
+    "page_source": "The dataset",
+    "chunk_id_source": "C1585"
+  },
+  {
+    "node_id": "N2224",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Extrémisme antigouvernemental",
+    "libelle_normalise": "extremisme antigouvernemental",
+    "page_source": "The dataset",
+    "chunk_id_source": "C1585"
+  },
+  {
+    "node_id": "N2225",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Extrémisme d'ultradroite",
+    "libelle_normalise": "extremisme ultradroite",
+    "page_source": "The dataset",
+    "chunk_id_source": "C1585"
+  },
+  {
+    "node_id": "N2226",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Salafisme djihadiste",
+    "libelle_normalise": "salafisme djihadiste",
+    "page_source": "The dataset",
+    "chunk_id_source": "C1585"
+  },
+  {
+    "node_id": "N2227",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Signaux précurseurs d'actes terroristes",
+    "libelle_normalise": "signaux precurseurs actes terroristes",
+    "page_source": "What next?",
+    "chunk_id_source": "C1589"
+  },
+  {
+    "node_id": "N2228",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Divulgation préalable d'intentions violentes (leakage)",
+    "libelle_normalise": "divulgation prealable intentions violentes leakage",
+    "page_source": "What next?",
+    "chunk_id_source": "C1589"
+  },
+  {
+    "node_id": "N2229",
+    "publication_id": "PUB149",
+    "type_noeud": "probleme",
+    "libelle": "Difficultés de détection des projets terroristes",
+    "libelle_normalise": "difficultes detection projets terroristes",
+    "page_source": "What next?",
+    "chunk_id_source": "C1589"
+  },
+  {
+    "node_id": "N2230",
+    "publication_id": "PUB149",
+    "type_noeud": "probleme",
+    "libelle": "Insuffisance des garde-fous de l'IA",
+    "libelle_normalise": "insuffisance garde fous ia",
+    "page_source": "Known risks;What next?",
+    "chunk_id_source": "C1584;C1588"
+  },
+  {
+    "node_id": "N2231",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Signalement aux autorités",
+    "libelle_normalise": "signalement autorites",
+    "page_source": "What next?",
+    "chunk_id_source": "C1589"
+  },
+  {
+    "node_id": "N2232",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Responsabilité des fournisseurs d'IA",
+    "libelle_normalise": "responsabilite fournisseurs ia",
+    "page_source": "What next?",
+    "chunk_id_source": "C1589"
+  },
+  {
+    "node_id": "N2233",
+    "publication_id": "PUB149",
+    "type_noeud": "probleme",
+    "libelle": "Sous-documentation des usages terroristes de l'IA",
+    "libelle_normalise": "sous documentation usages terroristes ia",
+    "page_source": "What next?",
+    "chunk_id_source": "C1588"
+  },
+  {
+    "node_id": "N2234",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Protection des libertés fondamentales",
+    "libelle_normalise": "protection libertes fondamentales",
+    "page_source": "What next?",
+    "chunk_id_source": "C1591"
+  },
+  {
+    "node_id": "N2235",
+    "publication_id": "PUB149",
+    "type_noeud": "probleme",
+    "libelle": "Menaces contre les infrastructures critiques",
+    "libelle_normalise": "menaces infrastructures critiques",
+    "page_source": "What next?",
+    "chunk_id_source": "C1591"
+  },
+  {
+    "node_id": "N2236",
+    "publication_id": "PUB149",
+    "type_noeud": "probleme",
+    "libelle": "Saturation des services de sécurité",
+    "libelle_normalise": "saturation services securite",
+    "page_source": "What next?",
+    "chunk_id_source": "C1591"
+  },
+  {
+    "node_id": "N2237",
+    "publication_id": "PUB149",
+    "type_noeud": "probleme",
+    "libelle": "Fausses menaces terroristes",
+    "libelle_normalise": "fausses menaces terroristes",
+    "page_source": "What next?",
+    "chunk_id_source": "C1591"
+  },
+  {
+    "node_id": "N2238",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Automatisation de la propagande extrémiste",
+    "libelle_normalise": "automatisation propagande extremiste",
+    "page_source": "What next?",
+    "chunk_id_source": "C1591"
+  },
+  {
+    "node_id": "N2239",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Imitation d'actes terroristes",
+    "libelle_normalise": "imitation actes terroristes",
+    "page_source": "What next?",
+    "chunk_id_source": "C1591"
+  },
+  {
+    "node_id": "N2240",
+    "publication_id": "PUB149",
+    "type_noeud": "notion_idee",
+    "libelle": "Durcissement des politiques antiterroristes",
+    "libelle_normalise": "durcissement politiques antiterroristes",
+    "page_source": "What next?",
+    "chunk_id_source": "C1591"
+  },
+  {
+    "node_id": "N0116",
+    "publication_id": "PUB149",
+    "type_noeud": "localisation",
+    "libelle": "Europe",
+    "libelle_normalise": "Europe",
+    "page_source": "The dataset;Findings",
+    "chunk_id_source": "C1585;C1586"
+  },
+  {
+    "node_id": "N2241",
+    "publication_id": "PUB149",
+    "type_noeud": "localisation",
+    "libelle": "Amérique du Nord",
+    "libelle_normalise": "amerique nord",
+    "page_source": "The dataset;Findings",
+    "chunk_id_source": "C1585;C1586"
+  },
+  {
+    "node_id": "N0066",
+    "publication_id": "PUB149",
+    "type_noeud": "localisation",
+    "libelle": "France",
+    "libelle_normalise": "France",
+    "page_source": "Findings",
+    "chunk_id_source": "C1586"
+  },
+  {
+    "node_id": "N2242",
+    "publication_id": "PUB149",
+    "type_noeud": "localisation",
+    "libelle": "Canada",
+    "libelle_normalise": "canada",
+    "page_source": "Findings",
+    "chunk_id_source": "C1586"
+  },
+  {
+    "node_id": "N2243",
+    "publication_id": "PUB149",
+    "type_noeud": "localisation",
+    "libelle": "États-Unis",
+    "libelle_normalise": "etats unis",
+    "page_source": "Findings",
+    "chunk_id_source": "C1586"
+  },
+  {
+    "node_id": "N1309",
+    "publication_id": "PUB149",
+    "type_noeud": "localisation",
+    "libelle": "Suède",
+    "libelle_normalise": "suede",
+    "page_source": "Findings",
+    "chunk_id_source": "C1586"
+  },
+  {
+    "node_id": "N2244",
+    "publication_id": "PUB149",
+    "type_noeud": "localisation",
+    "libelle": "Finlande",
+    "libelle_normalise": "finlande",
+    "page_source": "Findings",
+    "chunk_id_source": "C1586"
+  },
+  {
+    "node_id": "N2245",
+    "publication_id": "PUB149",
+    "type_noeud": "localisation",
+    "libelle": "Royaume-Uni",
+    "libelle_normalise": "royaume uni",
+    "page_source": "Findings",
+    "chunk_id_source": "C1586"
+  },
+  {
+    "node_id": "N2246",
+    "publication_id": "PUB150",
+    "type_noeud": "acteur",
+    "libelle": "Groupes criminels organisés",
+    "libelle_normalise": "groupes criminels organises",
+    "page_source": "6;7",
+    "chunk_id_source": "C1594;C1595"
+  },
+  {
+    "node_id": "N2247",
+    "publication_id": "PUB150",
+    "type_noeud": "acteur",
+    "libelle": "Intermédiaires des réseaux criminels",
+    "libelle_normalise": "intermediaires reseaux criminels",
+    "page_source": "7",
+    "chunk_id_source": "C1595"
+  },
+  {
+    "node_id": "N2248",
+    "publication_id": "PUB150",
+    "type_noeud": "acteur",
+    "libelle": "Entreprises du secteur automobile",
+    "libelle_normalise": "entreprises secteur automobile",
+    "page_source": "15;Synthèse p. 2",
+    "chunk_id_source": "C1596;C1597"
+  },
+  {
+    "node_id": "N2249",
+    "publication_id": "PUB150",
+    "type_noeud": "acteur",
+    "libelle": "Services de police britanniques",
+    "libelle_normalise": "services police britanniques",
+    "page_source": "6;15",
+    "chunk_id_source": "C1594;C1596"
+  },
+  {
+    "node_id": "N2250",
+    "publication_id": "PUB150",
+    "type_noeud": "acteur",
+    "libelle": "National Vehicle Crime Intelligence Service (NaVCIS)",
+    "libelle_normalise": "national vehicle crime intelligence service",
+    "page_source": "15",
+    "chunk_id_source": "C1596"
+  },
+  {
+    "node_id": "N2251",
+    "publication_id": "PUB150",
+    "type_noeud": "acteur",
+    "libelle": "National Vehicle Crime Reduction Partnership (NVCRP)",
+    "libelle_normalise": "national vehicle crime reduction partnership",
+    "page_source": "Synthèse p. 2",
+    "chunk_id_source": "C1597"
+  },
+  {
+    "node_id": "N2252",
+    "publication_id": "PUB150",
+    "type_noeud": "notion_idee",
+    "libelle": "Criminalité d'acquisition",
+    "libelle_normalise": "criminalite acquisition",
+    "page_source": "6;15",
+    "chunk_id_source": "C1594;C1596"
+  },
+  {
+    "node_id": "N2253",
+    "publication_id": "PUB150",
+    "type_noeud": "notion_idee",
+    "libelle": "Vol organisé de véhicules",
+    "libelle_normalise": "vol organise vehicules",
+    "page_source": "6;7",
+    "chunk_id_source": "C1594;C1595"
+  },
+  {
+    "node_id": "N2254",
+    "publication_id": "PUB150",
+    "type_noeud": "notion_idee",
+    "libelle": "Organisation horizontale des groupes criminels",
+    "libelle_normalise": "organisation horizontale groupes criminels",
+    "page_source": "6",
+    "chunk_id_source": "C1594"
+  },
+  {
+    "node_id": "N2255",
+    "publication_id": "PUB150",
+    "type_noeud": "notion_idee",
+    "libelle": "Division du travail criminel",
+    "libelle_normalise": "division travail criminel",
+    "page_source": "6;7",
+    "chunk_id_source": "C1594;C1595"
+  },
+  {
+    "node_id": "N2256",
+    "publication_id": "PUB150",
+    "type_noeud": "tendance",
+    "libelle": "Internationalisation des trafics de véhicules volés",
+    "libelle_normalise": "internationalisation trafics vehicules voles",
+    "page_source": "6;7",
+    "chunk_id_source": "C1594;C1595"
+  },
+  {
+    "node_id": "N2257",
+    "publication_id": "PUB150",
+    "type_noeud": "notion_idee",
+    "libelle": "Demande internationale de véhicules volés",
+    "libelle_normalise": "demande internationale vehicules voles",
+    "page_source": "6",
+    "chunk_id_source": "C1594"
+  },
+  {
+    "node_id": "N2258",
+    "publication_id": "PUB150",
+    "type_noeud": "probleme",
+    "libelle": "Insuffisance de l'offre automobile légale",
+    "libelle_normalise": "insuffisance offre automobile legale",
+    "page_source": "6",
+    "chunk_id_source": "C1594"
+  },
+  {
+    "node_id": "N2259",
+    "publication_id": "PUB150",
+    "type_noeud": "tendance",
+    "libelle": "Sophistication technologique des pratiques criminelles",
+    "libelle_normalise": "sophistication technologique pratiques criminelles",
+    "page_source": "6;7",
+    "chunk_id_source": "C1594;C1595"
+  },
+  {
+    "node_id": "N2260",
+    "publication_id": "PUB150",
+    "type_noeud": "notion_idee",
+    "libelle": "Fraude à l'identité des véhicules",
+    "libelle_normalise": "fraude identite vehicules",
+    "page_source": "22",
+    "chunk_id_source": "C1598"
+  },
+  {
+    "node_id": "N2261",
+    "publication_id": "PUB150",
+    "type_noeud": "probleme",
+    "libelle": "Insuffisance des capacités policières spécialisées",
+    "libelle_normalise": "insuffisance capacites policieres specialisees",
+    "page_source": "6",
+    "chunk_id_source": "C1594"
+  },
+  {
+    "node_id": "N2262",
+    "publication_id": "PUB150",
+    "type_noeud": "tendance",
+    "libelle": "Baisse du taux de mise en accusation des auteurs",
+    "libelle_normalise": "baisse taux mise en accusation auteurs",
+    "page_source": "6",
+    "chunk_id_source": "C1594"
+  },
+  {
+    "node_id": "N2263",
+    "publication_id": "PUB150",
+    "type_noeud": "probleme",
+    "libelle": "Méconnaissance des destinations finales des véhicules volés",
+    "libelle_normalise": "meconnaissance destinations finales vehicules voles",
+    "page_source": "7",
+    "chunk_id_source": "C1595"
+  },
+  {
+    "node_id": "N2264",
+    "publication_id": "PUB150",
+    "type_noeud": "probleme",
+    "libelle": "Insuffisance de la coordination des acteurs",
+    "libelle_normalise": "insuffisance coordination acteurs",
+    "page_source": "15",
+    "chunk_id_source": "C1596"
+  },
+  {
+    "node_id": "N2265",
+    "publication_id": "PUB150",
+    "type_noeud": "probleme",
+    "libelle": "Sous-financement chronique de la lutte contre les vols organisés",
+    "libelle_normalise": "sous financement chronique lutte vols organises",
+    "page_source": "15",
+    "chunk_id_source": "C1596"
+  },
+  {
+    "node_id": "N2266",
+    "publication_id": "PUB150",
+    "type_noeud": "probleme",
+    "libelle": "Faible priorisation de la criminalité d'acquisition",
+    "libelle_normalise": "faible priorisation criminalite acquisition",
+    "page_source": "15",
+    "chunk_id_source": "C1596"
+  },
+  {
+    "node_id": "N2267",
+    "publication_id": "PUB150",
+    "type_noeud": "probleme",
+    "libelle": "Vulnérabilité des infrastructures portuaires aux trafics",
+    "libelle_normalise": "vulnerabilite infrastructures portuaires trafics",
+    "page_source": "15",
+    "chunk_id_source": "C1596"
+  },
+  {
+    "node_id": "N2268",
+    "publication_id": "PUB150",
+    "type_noeud": "notion_idee",
+    "libelle": "Coopération entre police et secteur privé",
+    "libelle_normalise": "cooperation police secteur prive",
+    "page_source": "15;Synthèse p. 2",
+    "chunk_id_source": "C1596;C1597"
+  },
+  {
+    "node_id": "N2269",
+    "publication_id": "PUB150",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "Financement privé du renseignement criminel",
+    "libelle_normalise": "financement prive renseignement criminel",
+    "page_source": "15",
+    "chunk_id_source": "C1596"
+  },
+  {
+    "node_id": "N2270",
+    "publication_id": "PUB150",
+    "type_noeud": "recommandation",
+    "libelle": "Renforcer le pilotage national de la lutte contre les vols de véhicules",
+    "libelle_normalise": "renforcer pilotage national lutte vols vehicules",
+    "page_source": "Synthèse p. 2",
+    "chunk_id_source": "C1597"
+  },
+  {
+    "node_id": "N2271",
+    "publication_id": "PUB150",
+    "type_noeud": "recommandation",
+    "libelle": "Préserver les capacités policières spécialisées",
+    "libelle_normalise": "preserver capacites policieres specialisees",
+    "page_source": "Synthèse p. 2",
+    "chunk_id_source": "C1597"
+  },
+  {
+    "node_id": "N2272",
+    "publication_id": "PUB150",
+    "type_noeud": "recommandation",
+    "libelle": "Systématiser et sécuriser le partage du renseignement",
+    "libelle_normalise": "systematiser securiser partage renseignement",
+    "page_source": "Synthèse p. 2",
+    "chunk_id_source": "C1597"
+  },
+  {
+    "node_id": "N2273",
+    "publication_id": "PUB150",
+    "type_noeud": "recommandation",
+    "libelle": "Renforcer la résilience des ports britanniques",
+    "libelle_normalise": "renforcer resilience ports britanniques",
+    "page_source": "Synthèse p. 2",
+    "chunk_id_source": "C1597"
+  },
+  {
+    "node_id": "N2274",
+    "publication_id": "PUB150",
+    "type_noeud": "recommandation",
+    "libelle": "Combler les lacunes législatives et administratives",
+    "libelle_normalise": "combler lacunes legislatives administratives",
+    "page_source": "Synthèse p. 2",
+    "chunk_id_source": "C1597"
+  },
+  {
+    "node_id": "N2275",
+    "publication_id": "PUB150",
+    "type_noeud": "localisation",
+    "libelle": "Afrique centrale",
+    "libelle_normalise": "afrique centrale",
+    "page_source": "6",
+    "chunk_id_source": "C1594"
+  },
+  {
+    "node_id": "N2276",
+    "publication_id": "PUB150",
+    "type_noeud": "localisation",
+    "libelle": "République démocratique du Congo",
+    "libelle_normalise": "republique democratique congo",
+    "page_source": "6",
+    "chunk_id_source": "C1594"
+  },
+  {
+    "node_id": "N2277",
+    "publication_id": "PUB150",
+    "type_noeud": "localisation",
+    "libelle": "Émirats arabes unis",
+    "libelle_normalise": "emirats arabes unis",
+    "page_source": "6",
+    "chunk_id_source": "C1594"
+  },
+  {
+    "node_id": "N2278",
+    "publication_id": "PUB150",
+    "type_noeud": "acteur",
+    "libelle": "Royal United Services Institute (RUSI)",
+    "libelle_normalise": "royal united services institute",
+    "page_source": "21;Synthèse p. 2",
+    "chunk_id_source": "C1597"
+  },
+  {
+    "node_id": "N2245",
+    "publication_id": "PUB150",
+    "type_noeud": "localisation",
+    "libelle": "Royaume-Uni",
+    "libelle_normalise": "royaume uni",
+    "page_source": "6;7",
+    "chunk_id_source": "C1594;C1595"
+  },
+  {
+    "node_id": "N0014",
+    "publication_id": "PUB150",
+    "type_noeud": "localisation",
+    "libelle": "Russie",
+    "libelle_normalise": "Russie",
+    "page_source": "7",
+    "chunk_id_source": "C1595"
+  },
+  {
+    "node_id": "N1329",
+    "publication_id": "PUB150",
+    "type_noeud": "notion_idee",
+    "libelle": "Fragmentation des données et du renseignement sur les activités illicites",
+    "libelle_normalise": "fragmentation donnees renseignement activites illicites",
+    "page_source": "7;Synthèse p. 2",
+    "chunk_id_source": "C1595;C1597"
+  },
+  {
+    "node_id": "N1498",
+    "publication_id": "PUB150",
+    "type_noeud": "methode",
+    "libelle": "Articulation du renseignement criminel et des enquêtes judiciaires",
+    "libelle_normalise": "Articulation du renseignement criminel et des enquêtes judiciaires",
+    "page_source": "Synthèse p. 2",
+    "chunk_id_source": "C1597"
   }
 ]

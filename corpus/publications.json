@@ -873,7 +873,7 @@
     "type_document": "Étude statistique",
     "domaine": "Violences conjugales / Homicides",
     "url_contenu": "",
-    "url_source": "",
+    "url_source": "https://www.vie-publique.fr/files/rapport/pdf/305074.pdf",
     "node_count": 8,
     "relation_count": 2,
     "chunk_count": 8,
@@ -891,7 +891,7 @@
     "type_document": "Focus",
     "domaine": "Renseignement / Contre-espionnage",
     "url_contenu": "",
-    "url_source": "",
+    "url_source": "https://www.ihemi.fr/publications/autre/espion-es-tu-la-comment-la-dgsi-lutte-contre-les-espions-infiltres-sur-notre-territoire",
     "node_count": 6,
     "relation_count": 3,
     "chunk_count": 6,
@@ -909,7 +909,7 @@
     "type_document": "Rapport de recherche",
     "domaine": "Criminalité environnementale / Coopération policière",
     "url_contenu": "",
-    "url_source": "",
+    "url_source": "https://www.researchgate.net/publication/414460247_Police_Capacity_Building_in_European_Models_of_Environmental_Crime_Enforcement_Strategic_Lessons_for_the_Dutch_Police",
     "node_count": 14,
     "relation_count": 9,
     "chunk_count": 14,
@@ -927,7 +927,7 @@
     "type_document": "Note prospective",
     "domaine": "Prospective / Intelligence artificielle / Sécurité",
     "url_contenu": "",
-    "url_source": "",
+    "url_source": "https://espas.eu/horizon.html",
     "node_count": 4,
     "relation_count": 3,
     "chunk_count": 4,
@@ -1053,7 +1053,7 @@
     "type_document": "Étude",
     "domaine": "Migrations / Intégration professionnelle / Emploi",
     "url_contenu": "",
-    "url_source": "",
+    "url_source": "https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/etude-favoriser-lintegration-durable-des-ressortissants-de-pays-tiers-sur-marche-du-travail.html",
     "node_count": 19,
     "relation_count": 16,
     "chunk_count": 30,
@@ -1071,7 +1071,7 @@
     "type_document": "Rapport",
     "domaine": "Sécurité publique / Santé mentale / Risques psychosociaux",
     "url_contenu": "",
-    "url_source": "",
+    "url_source": "https://www.education.gouv.fr/rapport-2025-de-la-mediatrice-de-l-education-nationale-et-de-l-enseignement-superieur-505214",
     "node_count": 16,
     "relation_count": 8,
     "chunk_count": 21,
@@ -1125,7 +1125,7 @@
     "type_document": "Note",
     "domaine": "Sécurité publique",
     "url_contenu": "",
-    "url_source": "",
+    "url_source": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/delinquance-enregistree-contre-elus-remuneres-en-2023",
     "node_count": 23,
     "relation_count": 24,
     "chunk_count": 13,
@@ -1143,7 +1143,7 @@
     "type_document": "Note",
     "domaine": "Sécurité publique",
     "url_contenu": "",
-    "url_source": "",
+    "url_source": "https://www.ihemi.fr/publications/autre/police-et-gendarmerie-histoire-dune-cooperation-institutionnelle",
     "node_count": 26,
     "relation_count": 24,
     "chunk_count": 14,
@@ -1161,7 +1161,7 @@
     "type_document": "Note",
     "domaine": "Drogues",
     "url_contenu": "",
-    "url_source": "",
+    "url_source": "https://www.ofdt.fr/publication/2026/substances-psychoactives-usagers-et-marches-tendances-en-2025-2743",
     "node_count": 43,
     "relation_count": 35,
     "chunk_count": 23,
@@ -1179,7 +1179,7 @@
     "type_document": "Séminaire",
     "domaine": "Narcotrafic",
     "url_contenu": "",
-    "url_source": "",
+    "url_source": "https://fabiengranjon.eu/seminaire-penser-les-surveillances-ii-universite-paris-8-paris-nanterre-sophiapol/",
     "node_count": 42,
     "relation_count": 40,
     "chunk_count": 29,
@@ -1197,7 +1197,7 @@
     "type_document": "Rapport d’enquête",
     "domaine": "Violences sexuelles",
     "url_contenu": "",
-    "url_source": "",
+    "url_source": "https://www.vie-publique.fr/en-bref/305343-violences-sexuelles-les-15-21-ans-particulierement-exposes",
     "node_count": 62,
     "relation_count": 41,
     "chunk_count": 32,
@@ -1233,7 +1233,7 @@
     "type_document": "Ouvrage",
     "domaine": "Criminalités / Traite des êtres humains",
     "url_contenu": "",
-    "url_source": "",
+    "url_source": "https://www.grasset.fr/livre/corps-perdus-9782246837282/",
     "node_count": 30,
     "relation_count": 22,
     "chunk_count": 0,
@@ -1269,13 +1269,13 @@
     "type_document": "Entretien",
     "domaine": "Administration territoriale de l'État",
     "url_contenu": "",
-    "url_source": "",
+    "url_source": "https://villessousprefectures.fr/2026/10/09/le-2eme-numero-de-235-villes-davenir-vient-de-sortir/",
     "node_count": 43,
     "relation_count": 38,
     "chunk_count": 0,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB146.png"
   },
   {
     "publication_id": "PUB147",
@@ -1292,8 +1292,8 @@
     "relation_count": 44,
     "chunk_count": 17,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB147.png"
   },
   {
     "publication_id": "PUB148",
@@ -1310,8 +1310,8 @@
     "relation_count": 61,
     "chunk_count": 22,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB148.png"
   },
   {
     "publication_id": "PUB149",
@@ -1328,8 +1328,8 @@
     "relation_count": 37,
     "chunk_count": 11,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB149.png"
   },
   {
     "publication_id": "PUB150",
@@ -1346,7 +1346,7 @@
     "relation_count": 35,
     "chunk_count": 5,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB150.png"
   }
 ]

@@ -19456,5 +19456,1031 @@
     "libelle_normalise": "Articulation du renseignement criminel et des enquêtes judiciaires",
     "page_source": "Synthèse p. 2",
     "chunk_id_source": "C1597"
+  },
+  {
+    "node_id": "N2279",
+    "publication_id": "PUB151",
+    "type_noeud": "notion_idee",
+    "libelle": "Mobilisations lycéennes et sociales, automne 2026",
+    "libelle_normalise": "mobilisations lyceennes et sociales automne 2026",
+    "page_source": "1",
+    "chunk_id_source": "C1599"
+  },
+  {
+    "node_id": "N2280",
+    "publication_id": "PUB151",
+    "type_noeud": "notion_idee",
+    "libelle": "Infractions liées aux manifestations",
+    "libelle_normalise": "infractions liees aux manifestations",
+    "page_source": "1;3",
+    "chunk_id_source": "C1599;C1600"
+  },
+  {
+    "node_id": "N2281",
+    "publication_id": "PUB151",
+    "type_noeud": "notion_idee",
+    "libelle": "Attroupements ou participations à un groupement violent",
+    "libelle_normalise": "attroupements ou participations a un groupement violent",
+    "page_source": "3;6",
+    "chunk_id_source": "C1600;C1602"
+  },
+  {
+    "node_id": "N2282",
+    "publication_id": "PUB151",
+    "type_noeud": "notion_idee",
+    "libelle": "Violences et outrages envers les personnes dépositaires de l'autorité publique",
+    "libelle_normalise": "violences et outrages envers les personnes depositaires de l autorite publique",
+    "page_source": "5;6;7",
+    "chunk_id_source": "C1601;C1602;C1603"
+  },
+  {
+    "node_id": "N1747",
+    "publication_id": "PUB151",
+    "type_noeud": "notion_idee",
+    "libelle": "Destructions et dégradations volontaires",
+    "libelle_normalise": "destructions et dégradations volontaires",
+    "page_source": "3;5;6",
+    "chunk_id_source": "C1600;C1601;C1602"
+  },
+  {
+    "node_id": "N2283",
+    "publication_id": "PUB151",
+    "type_noeud": "notion_idee",
+    "libelle": "Cambriolages de locaux industriels, commerciaux ou financiers",
+    "libelle_normalise": "cambriolages de locaux industriels commerciaux ou financiers",
+    "page_source": "3;5;9",
+    "chunk_id_source": "C1600;C1601;C1604"
+  },
+  {
+    "node_id": "N2284",
+    "publication_id": "PUB151",
+    "type_noeud": "tendance",
+    "libelle": "Forte augmentation des infractions enregistrées à partir du 29 septembre 2026",
+    "libelle_normalise": "forte augmentation des infractions enregistrees a partir du 29 septembre 2026",
+    "page_source": "1;3",
+    "chunk_id_source": "C1599;C1600"
+  },
+  {
+    "node_id": "N2285",
+    "publication_id": "PUB151",
+    "type_noeud": "tendance",
+    "libelle": "Pic d'infractions enregistrées le 17 octobre 2026",
+    "libelle_normalise": "pic d infractions enregistrees le 17 octobre 2026",
+    "page_source": "1;5",
+    "chunk_id_source": "C1599;C1601"
+  },
+  {
+    "node_id": "N2286",
+    "publication_id": "PUB151",
+    "type_noeud": "tendance",
+    "libelle": "Recul des infractions enregistrées après le 17 octobre, malgré la poursuite des mobilisations",
+    "libelle_normalise": "recul des infractions enregistrees apres le 17 octobre malgre la poursuite des mobilisations",
+    "page_source": "6",
+    "chunk_id_source": "C1602"
+  },
+  {
+    "node_id": "N2287",
+    "publication_id": "PUB151",
+    "type_noeud": "tendance",
+    "libelle": "Concentration des infractions enregistrées dans les grands centres urbains",
+    "libelle_normalise": "concentration des infractions enregistrees dans les grands centres urbains",
+    "page_source": "1;7;9",
+    "chunk_id_source": "C1599;C1603;C1604"
+  },
+  {
+    "node_id": "N2288",
+    "publication_id": "PUB151",
+    "type_noeud": "tendance",
+    "libelle": "Surreprésentation des mineurs parmi les mis en cause pour attroupement ou groupement violent",
+    "libelle_normalise": "surrepresentation des mineurs parmi les mis en cause pour attroupement ou groupement violent",
+    "page_source": "9;10",
+    "chunk_id_source": "C1605;C1606"
+  },
+  {
+    "node_id": "N2289",
+    "publication_id": "PUB151",
+    "type_noeud": "tendance",
+    "libelle": "Forte hausse des violences enregistrées sur les personnes dépositaires de l'autorité publique",
+    "libelle_normalise": "forte hausse des violences enregistrees sur les personnes depositaires de l autorite publique",
+    "page_source": "6;7",
+    "chunk_id_source": "C1602;C1603"
+  },
+  {
+    "node_id": "N1384",
+    "publication_id": "PUB152",
+    "type_noeud": "probleme",
+    "libelle": "Désinformation",
+    "libelle_normalise": "desinformation",
+    "page_source": "5;7;29",
+    "chunk_id_source": "C1607;C1608;C1618"
+  },
+  {
+    "node_id": "N1385",
+    "publication_id": "PUB152",
+    "type_noeud": "notion_idee",
+    "libelle": "Distinction entre désinformation et mésinformation",
+    "libelle_normalise": "distinction desinformation mesinformation",
+    "page_source": "5",
+    "chunk_id_source": "C1607"
+  },
+  {
+    "node_id": "N2290",
+    "publication_id": "PUB152",
+    "type_noeud": "notion_idee",
+    "libelle": "Viralité des contenus numériques",
+    "libelle_normalise": "viralite des contenus numeriques",
+    "page_source": "18;19;29",
+    "chunk_id_source": "C1612;C1613;C1618"
+  },
+  {
+    "node_id": "N1052",
+    "publication_id": "PUB152",
+    "type_noeud": "probleme",
+    "libelle": "Modèle économique des réseaux sociaux favorisant la captation de l’attention et l’amplification des contenus émotionnels",
+    "libelle_normalise": "modele economique des reseaux sociaux favorisant la captation de l attention et l amplification des contenus emotionnels",
+    "page_source": "13;19;20;29",
+    "chunk_id_source": "C1610;C1613;C1614;C1618"
+  },
+  {
+    "node_id": "N2291",
+    "publication_id": "PUB152",
+    "type_noeud": "notion_idee",
+    "libelle": "Réception et interprétation des informations",
+    "libelle_normalise": "reception et interpretation des informations",
+    "page_source": "11;12",
+    "chunk_id_source": "C1609"
+  },
+  {
+    "node_id": "N2292",
+    "publication_id": "PUB152",
+    "type_noeud": "notion_idee",
+    "libelle": "Culture de l’enquête contradictoire",
+    "libelle_normalise": "culture de l enquete contradictoire",
+    "page_source": "14;15",
+    "chunk_id_source": "C1611"
+  },
+  {
+    "node_id": "N2293",
+    "publication_id": "PUB152",
+    "type_noeud": "recommandation",
+    "libelle": "Renforcer la transparence sur l’origine et la production de l’information",
+    "libelle_normalise": "renforcer la transparence sur l origine et la production de l information",
+    "page_source": "15",
+    "chunk_id_source": "C1611"
+  },
+  {
+    "node_id": "N2294",
+    "publication_id": "PUB152",
+    "type_noeud": "recommandation",
+    "libelle": "Ralentir la circulation des contenus numériques pour freiner la viralité",
+    "libelle_normalise": "ralentir la circulation des contenus numeriques pour freiner la viralite",
+    "page_source": "19;20;21",
+    "chunk_id_source": "C1613;C1614"
+  },
+  {
+    "node_id": "N2295",
+    "publication_id": "PUB152",
+    "type_noeud": "notion_idee",
+    "libelle": "Liberté d’expression et diffusion illimitée des contenus, deux principes distincts",
+    "libelle_normalise": "liberte d expression et diffusion illimitee des contenus deux principes distincts",
+    "page_source": "19",
+    "chunk_id_source": "C1613"
+  },
+  {
+    "node_id": "N0466",
+    "publication_id": "PUB152",
+    "type_noeud": "action",
+    "libelle": "Maintien de l’ordre",
+    "libelle_normalise": "maintien de l’ordre",
+    "page_source": "23;25;26;27",
+    "chunk_id_source": "C1615;C1616;C1617"
+  },
+  {
+    "node_id": "N2296",
+    "publication_id": "PUB152",
+    "type_noeud": "notion_idee",
+    "libelle": "Viralité numérique, amplificateur de tensions préexistantes",
+    "libelle_normalise": "viralite numerique amplificateur de tensions preexistantes",
+    "page_source": "27",
+    "chunk_id_source": "C1617"
+  },
+  {
+    "node_id": "N2297",
+    "publication_id": "PUB152",
+    "type_noeud": "probleme",
+    "libelle": "Réseaux sociaux, outils de coordination des violences urbaines",
+    "libelle_normalise": "reseaux sociaux outils de coordination des violences urbaines",
+    "page_source": "25;26;27",
+    "chunk_id_source": "C1616;C1617"
+  },
+  {
+    "node_id": "N2298",
+    "publication_id": "PUB152",
+    "type_noeud": "probleme",
+    "libelle": "Décalage entre vitesse de propagation numérique et temps de réaction des forces de l’ordre",
+    "libelle_normalise": "decalage entre vitesse de propagation numerique et temps de reaction des forces de l ordre",
+    "page_source": "26;27",
+    "chunk_id_source": "C1617"
+  },
+  {
+    "node_id": "N1055",
+    "publication_id": "PUB152",
+    "type_noeud": "tendance",
+    "libelle": "Intelligence artificielle, deepfakes et robots conversationnels accentuant le brouillage entre vrai et faux",
+    "libelle_normalise": "intelligence artificielle deepfakes et robots conversationnels accentuant le brouillage entre vrai et faux",
+    "page_source": "29",
+    "chunk_id_source": "C1618"
+  },
+  {
+    "node_id": "N1054",
+    "publication_id": "PUB152",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "Viginum, service de vigilance et de protection contre les ingérences numériques étrangères",
+    "libelle_normalise": "viginum service de vigilance et de protection contre les ingerences numeriques etrangeres",
+    "page_source": "30",
+    "chunk_id_source": "C1619"
+  },
+  {
+    "node_id": "N1050",
+    "publication_id": "PUB152",
+    "type_noeud": "action",
+    "libelle": "Éducation aux médias et à l’information, développement de l’esprit critique et de l’autonomie face aux sources",
+    "libelle_normalise": "education aux medias et a l information developpement de l esprit critique et de l autonomie face aux sources",
+    "page_source": "14;15;31",
+    "chunk_id_source": "C1611;C1620"
+  },
+  {
+    "node_id": "N2300",
+    "publication_id": "PUB152",
+    "type_noeud": "methode",
+    "libelle": "Prébunking (préparation à la reconnaissance des techniques de manipulation)",
+    "libelle_normalise": "prebunking preparation a la reconnaissance des techniques de manipulation",
+    "page_source": "30",
+    "chunk_id_source": "C1619"
+  },
+  {
+    "node_id": "N2301",
+    "publication_id": "PUB152",
+    "type_noeud": "methode",
+    "libelle": "Friction numérique, ralentissement du partage des contenus",
+    "libelle_normalise": "friction numerique ralentissement du partage des contenus",
+    "page_source": "30",
+    "chunk_id_source": "C1619"
+  },
+  {
+    "node_id": "N2299",
+    "publication_id": "PUB152",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "Digital Services Act, obligation d’évaluation des risques systémiques des plateformes",
+    "libelle_normalise": "digital services act obligation d evaluation des risques systemiques des plateformes",
+    "page_source": "7;29;31",
+    "chunk_id_source": "C1608;C1618;C1620"
+  },
+  {
+    "node_id": "N2302",
+    "publication_id": "PUB153",
+    "type_noeud": "acteur",
+    "libelle": "Alexandre Guérec",
+    "libelle_normalise": "alexandre guerec",
+    "page_source": "Ép. 1, 02:12–02:19;Ép. 2, 10:50",
+    "chunk_id_source": "C1621;C1629"
+  },
+  {
+    "node_id": "N2303",
+    "publication_id": "PUB153",
+    "type_noeud": "acteur",
+    "libelle": "Madeleine Chenin",
+    "libelle_normalise": "madeleine chenin",
+    "page_source": "Ép. 2, 14:29–14:35;Ép. 4, 07:31–10:55",
+    "chunk_id_source": "C1630;C1637;C1638"
+  },
+  {
+    "node_id": "N2304",
+    "publication_id": "PUB153",
+    "type_noeud": "acteur",
+    "libelle": "Romy Descamps",
+    "libelle_normalise": "romy descamps",
+    "page_source": "Ép. 2, 26:38–30:13",
+    "chunk_id_source": "C1632;C1633"
+  },
+  {
+    "node_id": "N2305",
+    "publication_id": "PUB153",
+    "type_noeud": "acteur",
+    "libelle": "Éric Linarès",
+    "libelle_normalise": "eric linares",
+    "page_source": "Ép. 2, 26:38–26:44",
+    "chunk_id_source": "C1632"
+  },
+  {
+    "node_id": "N2306",
+    "publication_id": "PUB153",
+    "type_noeud": "acteur",
+    "libelle": "Marc-Antoine Poncet",
+    "libelle_normalise": "marc antoine poncet",
+    "page_source": "Ép. 2, 00:21–01:18",
+    "chunk_id_source": "C1626"
+  },
+  {
+    "node_id": "N2307",
+    "publication_id": "PUB153",
+    "type_noeud": "acteur",
+    "libelle": "Léonore Devouquey",
+    "libelle_normalise": "leonore devouquey",
+    "page_source": "Ép. 4, 01:35–01:53",
+    "chunk_id_source": "C1634"
+  },
+  {
+    "node_id": "N2308",
+    "publication_id": "PUB153",
+    "type_noeud": "acteur",
+    "libelle": "Nicolas Varelle, alias PakRat",
+    "libelle_normalise": "nicolas varelle alias pakrat",
+    "page_source": "Ép. 2, 25:29–26:04;27:03–30:13",
+    "chunk_id_source": "C1632;C1633"
+  },
+  {
+    "node_id": "N2309",
+    "publication_id": "PUB153",
+    "type_noeud": "acteur",
+    "libelle": "Agence nationale de la sécurité des systèmes d'information (ANSSI)",
+    "libelle_normalise": "agence nationale de la securite des systemes d information anssi",
+    "page_source": "Ép. 1, 00:48–02:19;Ép. 2, 02:52–03:15",
+    "chunk_id_source": "C1621;C1628"
+  },
+  {
+    "node_id": "N2310",
+    "publication_id": "PUB153",
+    "type_noeud": "acteur",
+    "libelle": "Direction générale de la sécurité extérieure (DGSE)",
+    "libelle_normalise": "direction generale de la securite exterieure dgse",
+    "page_source": "Ép. 2, 25:22–30:13",
+    "chunk_id_source": "C1632;C1633"
+  },
+  {
+    "node_id": "N2311",
+    "publication_id": "PUB153",
+    "type_noeud": "acteur",
+    "libelle": "Direction générale de la sécurité intérieure (DGSI)",
+    "libelle_normalise": "direction generale de la securite interieure dgsi",
+    "page_source": "Ép. 1, 12:17–12:23",
+    "chunk_id_source": "C1666"
+  },
+  {
+    "node_id": "N2312",
+    "publication_id": "PUB153",
+    "type_noeud": "acteur",
+    "libelle": "Commandement de la cyberdéfense (COMCYBER, armées)",
+    "libelle_normalise": "commandement de la cyberdefense comcyber armees",
+    "page_source": "Ép. 2, 02:52–03:15",
+    "chunk_id_source": "C1628"
+  },
+  {
+    "node_id": "N2313",
+    "publication_id": "PUB153",
+    "type_noeud": "acteur",
+    "libelle": "Conseil de l'Union européenne",
+    "libelle_normalise": "conseil de l union europeenne",
+    "page_source": "Ép. 4, 04:06–04:35",
+    "chunk_id_source": "C1635"
+  },
+  {
+    "node_id": "N2314",
+    "publication_id": "PUB153",
+    "type_noeud": "acteur",
+    "libelle": "Délégation française au Conseil de l'Union européenne",
+    "libelle_normalise": "delegation francaise au conseil de l union europeenne",
+    "page_source": "Ép. 4, 07:31–10:55",
+    "chunk_id_source": "C1637;C1638"
+  },
+  {
+    "node_id": "N2315",
+    "publication_id": "PUB153",
+    "type_noeud": "acteur",
+    "libelle": "Délégation irlandaise au Conseil de l'Union européenne",
+    "libelle_normalise": "delegation irlandaise au conseil de l union europeenne",
+    "page_source": "Ép. 4, 09:53–10:55",
+    "chunk_id_source": "C1638"
+  },
+  {
+    "node_id": "N2316",
+    "publication_id": "PUB153",
+    "type_noeud": "acteur",
+    "libelle": "Délégation néerlandaise au Conseil de l'Union européenne",
+    "libelle_normalise": "delegation neerlandaise au conseil de l union europeenne",
+    "page_source": "Ép. 4, 06:54–07:15",
+    "chunk_id_source": "C1636"
+  },
+  {
+    "node_id": "N2317",
+    "publication_id": "PUB153",
+    "type_noeud": "acteur",
+    "libelle": "Slapshot, groupe cybercriminel fictif",
+    "libelle_normalise": "slapshot groupe cybercriminel fictif",
+    "page_source": "Ép. 1, 01:24–01:28;Ép. 2, 02:00–02:41",
+    "chunk_id_source": "C1621;C1627"
+  },
+  {
+    "node_id": "N2318",
+    "publication_id": "PUB153",
+    "type_noeud": "acteur",
+    "libelle": "Cryptalis, entreprise fictive",
+    "libelle_normalise": "cryptalis entreprise fictive",
+    "page_source": "Ép. 1, 16:06–16:29;Ép. 4, 01:35–01:53",
+    "chunk_id_source": "C1623;C1634"
+  },
+  {
+    "node_id": "N2319",
+    "publication_id": "PUB153",
+    "type_noeud": "acteur",
+    "libelle": "Adelar, entreprise fictive",
+    "libelle_normalise": "adelar entreprise fictive",
+    "page_source": "Ép. 1, 26:59–27:14",
+    "chunk_id_source": "C1625"
+  },
+  {
+    "node_id": "N2320",
+    "publication_id": "PUB153",
+    "type_noeud": "acteur",
+    "libelle": "Microsoft",
+    "libelle_normalise": "microsoft",
+    "page_source": "Ép. 2, 22:14–22:22;Ép. 4, 30:13–30:31",
+    "chunk_id_source": "C1667;C1639"
+  },
+  {
+    "node_id": "N2321",
+    "publication_id": "PUB153",
+    "type_noeud": "acteur",
+    "libelle": "Amazon Web Services",
+    "libelle_normalise": "amazon web services",
+    "page_source": "Ép. 2, 24:33–25:03",
+    "chunk_id_source": "C1631"
+  },
+  {
+    "node_id": "N2322",
+    "publication_id": "PUB153",
+    "type_noeud": "acteur",
+    "libelle": "Salario, éditeur fictif de logiciel de paie",
+    "libelle_normalise": "salario editeur fictif de logiciel de paie",
+    "page_source": "Ép. 2, 10:42–13:13",
+    "chunk_id_source": "C1629"
+  },
+  {
+    "node_id": "N2323",
+    "publication_id": "PUB153",
+    "type_noeud": "probleme",
+    "libelle": "Cyberattaque fictive, paralysie des systèmes d'un établissement pénitentiaire",
+    "libelle_normalise": "cyberattaque fictive paralysie des systemes d un etablissement penitentiaire",
+    "page_source": "Ép. 1, 01:02–01:17;02:56–03:05",
+    "chunk_id_source": "C1621;C1622"
+  },
+  {
+    "node_id": "N2324",
+    "publication_id": "PUB153",
+    "type_noeud": "methode",
+    "libelle": "Gestion d'une cybercrise, isolation, investigation et restauration",
+    "libelle_normalise": "gestion d une cybercrise isolation investigation et restauration",
+    "page_source": "Ép. 1, 03:09–03:19",
+    "chunk_id_source": "C1622"
+  },
+  {
+    "node_id": "N2325",
+    "publication_id": "PUB153",
+    "type_noeud": "probleme",
+    "libelle": "Attribution des cyberattaques, incertitude et revendications trompeuses",
+    "libelle_normalise": "attribution des cyberattaques incertitude et revendications trompeuses",
+    "page_source": "Ép. 2, 02:19–02:29",
+    "chunk_id_source": "C1627"
+  },
+  {
+    "node_id": "N2326",
+    "publication_id": "PUB153",
+    "type_noeud": "notion_idee",
+    "libelle": "Cyberdéfense, séparation des missions défensives et offensives",
+    "libelle_normalise": "cyberdefense separation des missions defensives et offensives",
+    "page_source": "Ép. 2, 02:52–03:15",
+    "chunk_id_source": "C1628"
+  },
+  {
+    "node_id": "N2327",
+    "publication_id": "PUB153",
+    "type_noeud": "methode",
+    "libelle": "Infiltration des réseaux cybercriminels, exposition des agents",
+    "libelle_normalise": "infiltration des reseaux cybercriminels exposition des agents",
+    "page_source": "Ép. 2, 27:03–30:13",
+    "chunk_id_source": "C1633"
+  },
+  {
+    "node_id": "N2328",
+    "publication_id": "PUB153",
+    "type_noeud": "notion_idee",
+    "libelle": "Souveraineté numérique européenne",
+    "libelle_normalise": "souverainete numerique europeenne",
+    "page_source": "Ép. 1, 16:47–19:19;Ép. 4, 03:24–04:35",
+    "chunk_id_source": "C1624;C1635"
+  },
+  {
+    "node_id": "N2329",
+    "publication_id": "PUB153",
+    "type_noeud": "notion_idee",
+    "libelle": "Négociations européennes, hébergement des données sensibles",
+    "libelle_normalise": "negociations europeennes hebergement des donnees sensibles",
+    "page_source": "Ép. 4, 03:24–04:35;07:31–10:55",
+    "chunk_id_source": "C1635;C1637;C1638"
+  },
+  {
+    "node_id": "N2330",
+    "publication_id": "PUB153",
+    "type_noeud": "probleme",
+    "libelle": "Dépendance aux fournisseurs américains de technologies numériques",
+    "libelle_normalise": "dependance aux fournisseurs americains de technologies numeriques",
+    "page_source": "Ép. 4, 30:47–32:17",
+    "chunk_id_source": "C1640"
+  },
+  {
+    "node_id": "N2331",
+    "publication_id": "PUB153",
+    "type_noeud": "probleme",
+    "libelle": "Panne informatique systémique, perturbation des services essentiels",
+    "libelle_normalise": "panne informatique systemique perturbation des services essentiels",
+    "page_source": "Ép. 4, 29:47–30:34",
+    "chunk_id_source": "C1639"
+  },
+  {
+    "node_id": "N2332",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Zoocriminalité sexuelle",
+    "libelle_normalise": "zoocriminalite sexuelle",
+    "page_source": "7-11",
+    "chunk_id_source": "C1641;C1642;C1643;C1644;C1645"
+  },
+  {
+    "node_id": "N2333",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Continuum des violences envers les animaux et les personnes",
+    "libelle_normalise": "continuum des violences envers les animaux et les personnes",
+    "page_source": "8",
+    "chunk_id_source": "C1642"
+  },
+  {
+    "node_id": "N2334",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Atteintes aux animaux, possibles signaux d’alerte de violences envers les personnes",
+    "libelle_normalise": "atteintes aux animaux possibles signaux d alerte de violences envers les personnes",
+    "page_source": "8;11",
+    "chunk_id_source": "C1642;C1645"
+  },
+  {
+    "node_id": "N2335",
+    "publication_id": "PUB154",
+    "type_noeud": "probleme",
+    "libelle": "Connaissance insuffisante des profils d’auteurs de zoocriminalité",
+    "libelle_normalise": "connaissance insuffisante des profils d auteurs de zoocriminalite",
+    "page_source": "8",
+    "chunk_id_source": "C1642"
+  },
+  {
+    "node_id": "N2336",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Animaux utilisés comme moyens de pression, d’intimidation ou d’emprise",
+    "libelle_normalise": "animaux utilises comme moyens de pression d intimidation ou d emprise",
+    "page_source": "9",
+    "chunk_id_source": "C1643"
+  },
+  {
+    "node_id": "N2337",
+    "publication_id": "PUB154",
+    "type_noeud": "methode",
+    "libelle": "Recherche croisée des violences envers les animaux et les personnes dans les enquêtes",
+    "libelle_normalise": "recherche croisee des violences envers les animaux et les personnes dans les enquetes",
+    "page_source": "9",
+    "chunk_id_source": "C1643"
+  },
+  {
+    "node_id": "N2338",
+    "publication_id": "PUB154",
+    "type_noeud": "methode",
+    "libelle": "Croisement pluridisciplinaire des expertises dans les enquêtes de zoocriminalité",
+    "libelle_normalise": "croisement pluridisciplinaire des expertises dans les enquetes de zoocriminalite",
+    "page_source": "9",
+    "chunk_id_source": "C1643"
+  },
+  {
+    "node_id": "N2339",
+    "publication_id": "PUB154",
+    "type_noeud": "methode",
+    "libelle": "Expertise vétérinaire dans les procédures judiciaires",
+    "libelle_normalise": "expertise veterinaire dans les procedures judiciaires",
+    "page_source": "9",
+    "chunk_id_source": "C1643"
+  },
+  {
+    "node_id": "N2340",
+    "publication_id": "PUB154",
+    "type_noeud": "recommandation",
+    "libelle": "Développement de la médecine légale vétérinaire",
+    "libelle_normalise": "developpement de la medecine legale veterinaire",
+    "page_source": "9",
+    "chunk_id_source": "C1643"
+  },
+  {
+    "node_id": "N2341",
+    "publication_id": "PUB154",
+    "type_noeud": "acteur",
+    "libelle": "Référents maltraitance animale",
+    "libelle_normalise": "referents maltraitance animale",
+    "page_source": "10",
+    "chunk_id_source": "C1644"
+  },
+  {
+    "node_id": "N2342",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Cooccurrence des contenus zoopornographiques et pédocriminels",
+    "libelle_normalise": "cooccurrence des contenus zoopornographiques et pedocriminels",
+    "page_source": "10",
+    "chunk_id_source": "C1644"
+  },
+  {
+    "node_id": "N2343",
+    "publication_id": "PUB154",
+    "type_noeud": "recommandation",
+    "libelle": "Décloisonnement des investigations en cyberpédocriminalité et cyberzoocriminalité",
+    "libelle_normalise": "decloisonnement des investigations en cyberpedocriminalite et cyberzoocriminalite",
+    "page_source": "10",
+    "chunk_id_source": "C1644"
+  },
+  {
+    "node_id": "N2344",
+    "publication_id": "PUB154",
+    "type_noeud": "recommandation",
+    "libelle": "Création d’une base de rapprochement des contenus zoocriminels",
+    "libelle_normalise": "creation d une base de rapprochement des contenus zoocriminels",
+    "page_source": "10",
+    "chunk_id_source": "C1644"
+  },
+  {
+    "node_id": "N2345",
+    "publication_id": "PUB154",
+    "type_noeud": "recommandation",
+    "libelle": "Intégration de la zoocriminalité dans la formation des enquêteurs",
+    "libelle_normalise": "integration de la zoocriminalite dans la formation des enqueteurs",
+    "page_source": "9;10",
+    "chunk_id_source": "C1643;C1644"
+  },
+  {
+    "node_id": "N2346",
+    "publication_id": "PUB154",
+    "type_noeud": "recommandation",
+    "libelle": "Extension de la répression pénale des usages de contenus zoopornographiques",
+    "libelle_normalise": "extension de la repression penale des usages de contenus zoopornographiques",
+    "page_source": "11",
+    "chunk_id_source": "C1645"
+  },
+  {
+    "node_id": "N2347",
+    "publication_id": "PUB154",
+    "type_noeud": "acteur",
+    "libelle": "Division nationale de lutte contre la maltraitance animale (DNLMA)",
+    "libelle_normalise": "division nationale de lutte contre la maltraitance animale (dnlma)",
+    "page_source": "7",
+    "chunk_id_source": "C1641"
+  },
+  {
+    "node_id": "N2348",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Protection pénale des animaux",
+    "libelle_normalise": "protection penale des animaux",
+    "page_source": "13-16",
+    "chunk_id_source": "C1647;C1648;C1649;C1650"
+  },
+  {
+    "node_id": "N2349",
+    "publication_id": "PUB154",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "Loi Grammont du 2 juillet 1850",
+    "libelle_normalise": "loi grammont du 2 juillet 1850",
+    "page_source": "13",
+    "chunk_id_source": "C1647"
+  },
+  {
+    "node_id": "N2350",
+    "publication_id": "PUB154",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "Loi du 30 novembre 2021 visant à lutter contre la maltraitance animale",
+    "libelle_normalise": "loi du 30 novembre 2021 visant a lutter contre la maltraitance animale",
+    "page_source": "13;14",
+    "chunk_id_source": "C1647;C1648"
+  },
+  {
+    "node_id": "N2351",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Autonomisation pénale des atteintes sexuelles sur les animaux",
+    "libelle_normalise": "autonomisation penale des atteintes sexuelles sur les animaux",
+    "page_source": "14",
+    "chunk_id_source": "C1648"
+  },
+  {
+    "node_id": "N2352",
+    "publication_id": "PUB154",
+    "type_noeud": "probleme",
+    "libelle": "Absence de gradation des sanctions selon la nature de l’atteinte sexuelle sur l’animal",
+    "libelle_normalise": "absence de gradation des sanctions selon la nature de l atteinte sexuelle sur l animal",
+    "page_source": "14",
+    "chunk_id_source": "C1648"
+  },
+  {
+    "node_id": "N2353",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Qualité de propriétaire de l’animal, circonstance aggravante",
+    "libelle_normalise": "qualite de proprietaire de l animal circonstance aggravante",
+    "page_source": "14",
+    "chunk_id_source": "C1648"
+  },
+  {
+    "node_id": "N2354",
+    "publication_id": "PUB154",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "Incrimination de l’enregistrement et de la diffusion d’images d’atteintes sexuelles sur les animaux",
+    "libelle_normalise": "incrimination de l enregistrement et de la diffusion d images d atteintes sexuelles sur les animaux",
+    "page_source": "14",
+    "chunk_id_source": "C1648"
+  },
+  {
+    "node_id": "N2355",
+    "publication_id": "PUB154",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "Incrimination de la proposition ou de la sollicitation d’atteintes sexuelles sur les animaux",
+    "libelle_normalise": "incrimination de la proposition ou de la sollicitation d atteintes sexuelles sur les animaux",
+    "page_source": "14",
+    "chunk_id_source": "C1648"
+  },
+  {
+    "node_id": "N2356",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Inspiration du droit pénal animalier par le droit des infractions sexuelles envers les personnes",
+    "libelle_normalise": "inspiration du droit penal animalier par le droit des infractions sexuelles envers les personnes",
+    "page_source": "14-16",
+    "chunk_id_source": "C1648;C1649;C1650"
+  },
+  {
+    "node_id": "N2357",
+    "publication_id": "PUB154",
+    "type_noeud": "probleme",
+    "libelle": "Ambiguïté du champ d’application de l’article 521-1-1 du code pénal",
+    "libelle_normalise": "ambiguite du champ d application de l article 521-1-1 du code penal",
+    "page_source": "15",
+    "chunk_id_source": "C1649"
+  },
+  {
+    "node_id": "N2358",
+    "publication_id": "PUB154",
+    "type_noeud": "probleme",
+    "libelle": "Représentations zoopornographiques virtuelles générées par IA, lacune pénale",
+    "libelle_normalise": "representations zoopornographiques virtuelles generees par ia lacune penale",
+    "page_source": "15",
+    "chunk_id_source": "C1649"
+  },
+  {
+    "node_id": "N2359",
+    "publication_id": "PUB154",
+    "type_noeud": "probleme",
+    "libelle": "Répression incomplète de la consultation et de la détention de contenus zoopornographiques",
+    "libelle_normalise": "repression incomplete de la consultation et de la detention de contenus zoopornographiques",
+    "page_source": "15",
+    "chunk_id_source": "C1649"
+  },
+  {
+    "node_id": "N2360",
+    "publication_id": "PUB154",
+    "type_noeud": "probleme",
+    "libelle": "Répression incomplète des modes de diffusion des contenus zoopornographiques",
+    "libelle_normalise": "repression incomplete des modes de diffusion des contenus zoopornographiques",
+    "page_source": "16",
+    "chunk_id_source": "C1650"
+  },
+  {
+    "node_id": "N2361",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Zoocriminologie",
+    "libelle_normalise": "zoocriminologie",
+    "page_source": "23;24",
+    "chunk_id_source": "C1652;C1653"
+  },
+  {
+    "node_id": "N2362",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Zoophilie, attirance sexuelle durable envers les animaux",
+    "libelle_normalise": "zoophilie attirance sexuelle durable envers les animaux",
+    "page_source": "23",
+    "chunk_id_source": "C1652"
+  },
+  {
+    "node_id": "N2363",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Bestialité, passage à l’acte sexuel sur les animaux",
+    "libelle_normalise": "bestialite passage a l acte sexuel sur les animaux",
+    "page_source": "23",
+    "chunk_id_source": "C1652"
+  },
+  {
+    "node_id": "N2364",
+    "publication_id": "PUB154",
+    "type_noeud": "probleme",
+    "libelle": "Hétérogénéité des définitions criminologiques et juridiques de la zoophilie",
+    "libelle_normalise": "heterogeneite des definitions criminologiques et juridiques de la zoophilie",
+    "page_source": "23;25",
+    "chunk_id_source": "C1652;C1654"
+  },
+  {
+    "node_id": "N2365",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Rationalisation des pratiques zoophiles dans les communautés numériques",
+    "libelle_normalise": "rationalisation des pratiques zoophiles dans les communautes numeriques",
+    "page_source": "23;24",
+    "chunk_id_source": "C1652;C1653"
+  },
+  {
+    "node_id": "N2366",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Internet, catalyseur des pratiques zoocriminelles",
+    "libelle_normalise": "internet catalyseur des pratiques zoocriminelles",
+    "page_source": "24",
+    "chunk_id_source": "C1653"
+  },
+  {
+    "node_id": "N2367",
+    "publication_id": "PUB154",
+    "type_noeud": "probleme",
+    "libelle": "Sous-déclaration des actes zoophiles",
+    "libelle_normalise": "sous-declaration des actes zoophiles",
+    "page_source": "25",
+    "chunk_id_source": "C1654"
+  },
+  {
+    "node_id": "N2368",
+    "publication_id": "PUB154",
+    "type_noeud": "probleme",
+    "libelle": "Biais de sélection des populations étudiées en zoocriminologie",
+    "libelle_normalise": "biais de selection des populations etudiees en zoocriminologie",
+    "page_source": "25",
+    "chunk_id_source": "C1654"
+  },
+  {
+    "node_id": "N2369",
+    "publication_id": "PUB154",
+    "type_noeud": "probleme",
+    "libelle": "Absence d’études longitudinales sur les trajectoires des auteurs d’actes zoophiles",
+    "libelle_normalise": "absence d etudes longitudinales sur les trajectoires des auteurs d actes zoophiles",
+    "page_source": "25",
+    "chunk_id_source": "C1654"
+  },
+  {
+    "node_id": "N2370",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Maltraitance animale et violences interpersonnelles, cooccurrence documentée",
+    "libelle_normalise": "maltraitance animale et violences interpersonnelles cooccurrence documentee",
+    "page_source": "25;27",
+    "chunk_id_source": "C1654;C1656"
+  },
+  {
+    "node_id": "N2371",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Valeur prédictive incertaine des atteintes sexuelles aux animaux",
+    "libelle_normalise": "valeur predictive incertaine des atteintes sexuelles aux animaux",
+    "page_source": "26;27",
+    "chunk_id_source": "C1655;C1656"
+  },
+  {
+    "node_id": "N2372",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Hypothèse du lien entre maltraitance animale et violences interpersonnelles (The Link)",
+    "libelle_normalise": "hypothese du lien entre maltraitance animale et violences interpersonnelles (the link)",
+    "page_source": "27",
+    "chunk_id_source": "C1656"
+  },
+  {
+    "node_id": "N2373",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Hypothèse de la graduation prédictive des violences",
+    "libelle_normalise": "hypothese de la graduation predictive des violences",
+    "page_source": "27",
+    "chunk_id_source": "C1656"
+  },
+  {
+    "node_id": "N2374",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Hypothèse du nuage de déviances (Generalized Deviance Hypothesis)",
+    "libelle_normalise": "hypothese du nuage de deviances (generalized deviance hypothesis)",
+    "page_source": "27;28",
+    "chunk_id_source": "C1656;C1657"
+  },
+  {
+    "node_id": "N2375",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Cumul de plusieurs paraphilies, profil paraphilique polymorphe",
+    "libelle_normalise": "cumul de plusieurs paraphilies profil paraphilique polymorphe",
+    "page_source": "27",
+    "chunk_id_source": "C1656"
+  },
+  {
+    "node_id": "N2376",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Expériences traumatiques vécues durant l’enfance (ACE)",
+    "libelle_normalise": "experiences traumatiques vecues durant l enfance (ace)",
+    "page_source": "26;28;29",
+    "chunk_id_source": "C1655;C1657;C1658"
+  },
+  {
+    "node_id": "N2377",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Spécisme, facteur associé à la maltraitance animale chez les adolescents",
+    "libelle_normalise": "specisme facteur associe a la maltraitance animale chez les adolescents",
+    "page_source": "28",
+    "chunk_id_source": "C1657"
+  },
+  {
+    "node_id": "N2378",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Fantasmes zoophiles et attitudes favorables à certaines formes de violence sexuelle, association statistique",
+    "libelle_normalise": "fantasmes zoophiles et attitudes favorables a certaines formes de violence sexuelle association statistique",
+    "page_source": "28",
+    "chunk_id_source": "C1657"
+  },
+  {
+    "node_id": "N2379",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Anthropomorphisme et croyances erronées sur le consentement animal",
+    "libelle_normalise": "anthropomorphisme et croyances erronees sur le consentement animal",
+    "page_source": "28;29",
+    "chunk_id_source": "C1657;C1658"
+  },
+  {
+    "node_id": "N2380",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Affaire Sultane, décision du 13 février 2026",
+    "libelle_normalise": "affaire sultane decision du 13 fevrier 2026",
+    "page_source": "31;34-36",
+    "chunk_id_source": "C1660;C1663;C1664;C1665"
+  },
+  {
+    "node_id": "N2381",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Reconnaissance judiciaire du préjudice animalier",
+    "libelle_normalise": "reconnaissance judiciaire du prejudice animalier",
+    "page_source": "31;36",
+    "chunk_id_source": "C1660;C1665"
+  },
+  {
+    "node_id": "N2382",
+    "publication_id": "PUB154",
+    "type_noeud": "methode",
+    "libelle": "Expertise vétérinaire comportementale",
+    "libelle_normalise": "expertise veterinaire comportementale",
+    "page_source": "34;35",
+    "chunk_id_source": "C1663;C1664"
+  },
+  {
+    "node_id": "N2383",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Souffrance psychologique animale en l’absence de séquelles physiques apparentes",
+    "libelle_normalise": "souffrance psychologique animale en l absence de sequelles physiques apparentes",
+    "page_source": "33;34",
+    "chunk_id_source": "C1662;C1663"
+  },
+  {
+    "node_id": "N2384",
+    "publication_id": "PUB154",
+    "type_noeud": "notion_idee",
+    "libelle": "Révélation de violences sexuelles intrafamiliales à la suite de la découverte de sévices sur un animal",
+    "libelle_normalise": "revelation de violences sexuelles intrafamiliales a la suite de la decouverte de sevices sur un animal",
+    "page_source": "32;33;35",
+    "chunk_id_source": "C1661;C1662;C1664"
   }
 ]

@@ -20482,5 +20482,1616 @@
     "libelle_normalise": "revelation de violences sexuelles intrafamiliales a la suite de la decouverte de sevices sur un animal",
     "page_source": "32;33;35",
     "chunk_id_source": "C1661;C1662;C1664"
+  },
+  {
+    "node_id": "N2385",
+    "publication_id": "PUB155",
+    "type_noeud": "expert_public",
+    "libelle": "Julien Marion",
+    "libelle_normalise": "julien marion",
+    "page_source": "12",
+    "chunk_id_source": "C1668"
+  },
+  {
+    "node_id": "N2386",
+    "publication_id": "PUB155",
+    "type_noeud": "action",
+    "libelle": "Réorganisation de la direction générale de la sécurité civile et de la gestion des crises en 2026",
+    "libelle_normalise": "reorganisation de la direction generale de la securite civile et de la gestion des crises en 2026",
+    "page_source": "14",
+    "chunk_id_source": "C1670"
+  },
+  {
+    "node_id": "N2387",
+    "publication_id": "PUB155",
+    "type_noeud": "tendance",
+    "libelle": "Intensification et récurrence des crises",
+    "libelle_normalise": "intensification et recurrence des crises",
+    "page_source": "12",
+    "chunk_id_source": "C1668"
+  },
+  {
+    "node_id": "N2388",
+    "publication_id": "PUB155",
+    "type_noeud": "acteur",
+    "libelle": "Direction des sapeurs-pompiers",
+    "libelle_normalise": "direction des sapeurs-pompiers",
+    "page_source": "14",
+    "chunk_id_source": "C1670"
+  },
+  {
+    "node_id": "N2389",
+    "publication_id": "PUB155",
+    "type_noeud": "acteur",
+    "libelle": "Direction des moyens nationaux",
+    "libelle_normalise": "direction des moyens nationaux",
+    "page_source": "14;78",
+    "chunk_id_source": "C1670;C1680"
+  },
+  {
+    "node_id": "N2390",
+    "publication_id": "PUB155",
+    "type_noeud": "acteur",
+    "libelle": "Direction de la préparation, de la conduite opérationnelle et de la gestion des crises",
+    "libelle_normalise": "direction de la preparation de la conduite operationnelle et de la gestion des crises",
+    "page_source": "14",
+    "chunk_id_source": "C1670;C1671"
+  },
+  {
+    "node_id": "N2391",
+    "publication_id": "PUB155",
+    "type_noeud": "notion_idee",
+    "libelle": "Gestion intégrée du cycle de crise",
+    "libelle_normalise": "gestion integree du cycle de crise",
+    "page_source": "14",
+    "chunk_id_source": "C1671"
+  },
+  {
+    "node_id": "N2392",
+    "publication_id": "PUB155",
+    "type_noeud": "methode",
+    "libelle": "Coordination interministérielle des crises",
+    "libelle_normalise": "coordination interministerielle des crises",
+    "page_source": "13;14",
+    "chunk_id_source": "C1669;C1671"
+  },
+  {
+    "node_id": "N2393",
+    "publication_id": "PUB155",
+    "type_noeud": "methode",
+    "libelle": "Relèvement des territoires après une crise",
+    "libelle_normalise": "relevement des territoires apres une crise",
+    "page_source": "14",
+    "chunk_id_source": "C1671"
+  },
+  {
+    "node_id": "N2394",
+    "publication_id": "PUB155",
+    "type_noeud": "notion_idee",
+    "libelle": "Organisation de la sécurité civile",
+    "libelle_normalise": "organisation de la securite civile",
+    "page_source": "12;14",
+    "chunk_id_source": "C1668;C1670"
+  },
+  {
+    "node_id": "N2395",
+    "publication_id": "PUB155",
+    "type_noeud": "methode",
+    "libelle": "Préparation et anticipation des crises",
+    "libelle_normalise": "preparation et anticipation des crises",
+    "page_source": "14;26",
+    "chunk_id_source": "C1671;C1673"
+  },
+  {
+    "node_id": "N0296",
+    "publication_id": "PUB155",
+    "type_noeud": "acteur",
+    "libelle": "Direction générale de la sécurité civile et de la gestion des crises",
+    "libelle_normalise": "direction generale securite civile gestion crises",
+    "page_source": "12;14",
+    "chunk_id_source": "C1668;C1670"
+  },
+  {
+    "node_id": "N2396",
+    "publication_id": "PUB155",
+    "type_noeud": "expert_public",
+    "libelle": "Thierry Carret",
+    "libelle_normalise": "thierry carret",
+    "page_source": "26",
+    "chunk_id_source": "C1672"
+  },
+  {
+    "node_id": "N2397",
+    "publication_id": "PUB155",
+    "type_noeud": "methode",
+    "libelle": "Attaque précoce des feux naissants",
+    "libelle_normalise": "attaque precoce des feux naissants",
+    "page_source": "26",
+    "chunk_id_source": "C1673"
+  },
+  {
+    "node_id": "N2398",
+    "publication_id": "PUB155",
+    "type_noeud": "methode",
+    "libelle": "Prépositionnement des moyens de lutte",
+    "libelle_normalise": "prepositionnement des moyens de lutte",
+    "page_source": "26;28",
+    "chunk_id_source": "C1673;C1677"
+  },
+  {
+    "node_id": "N2399",
+    "publication_id": "PUB155",
+    "type_noeud": "methode",
+    "libelle": "Analyse quotidienne du risque d’incendie",
+    "libelle_normalise": "analyse quotidienne du risque d incendie",
+    "page_source": "26",
+    "chunk_id_source": "C1673"
+  },
+  {
+    "node_id": "N2400",
+    "publication_id": "PUB155",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "Guet aérien armé",
+    "libelle_normalise": "guet aerien arme",
+    "page_source": "26",
+    "chunk_id_source": "C1673"
+  },
+  {
+    "node_id": "N2401",
+    "publication_id": "PUB155",
+    "type_noeud": "acteur",
+    "libelle": "Centre national de coordination avancé de la sécurité civile",
+    "libelle_normalise": "centre national de coordination avance de la securite civile",
+    "page_source": "26",
+    "chunk_id_source": "C1674"
+  },
+  {
+    "node_id": "N2402",
+    "publication_id": "PUB155",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "Pactes capacitaires feux de forêt",
+    "libelle_normalise": "pactes capacitaires feux de foret",
+    "page_source": "27",
+    "chunk_id_source": "C1675"
+  },
+  {
+    "node_id": "N2403",
+    "publication_id": "PUB155",
+    "type_noeud": "methode",
+    "libelle": "Solidarité opérationnelle entre services de secours",
+    "libelle_normalise": "solidarite operationnelle entre services de secours",
+    "page_source": "27",
+    "chunk_id_source": "C1676"
+  },
+  {
+    "node_id": "N2404",
+    "publication_id": "PUB155",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "Stratégie nationale de défense des forêts contre les incendies",
+    "libelle_normalise": "strategie nationale de defense des forets contre les incendies",
+    "page_source": "28",
+    "chunk_id_source": "C1678"
+  },
+  {
+    "node_id": "N2405",
+    "publication_id": "PUB155",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "Plans de prévention des risques d’incendie de forêt",
+    "libelle_normalise": "plans de prevention des risques d incendie de foret",
+    "page_source": "28",
+    "chunk_id_source": "C1678"
+  },
+  {
+    "node_id": "N2406",
+    "publication_id": "PUB155",
+    "type_noeud": "action",
+    "libelle": "Renforcement des moyens terrestres",
+    "libelle_normalise": "renforcement des moyens terrestres",
+    "page_source": "27",
+    "chunk_id_source": "C1675"
+  },
+  {
+    "node_id": "N2407",
+    "publication_id": "PUB155",
+    "type_noeud": "action",
+    "libelle": "Mesures de prévention des incendies",
+    "libelle_normalise": "mesures de prevention des incendies",
+    "page_source": "28",
+    "chunk_id_source": "C1678"
+  },
+  {
+    "node_id": "N2408",
+    "publication_id": "PUB155",
+    "type_noeud": "acteur",
+    "libelle": "Moyens nationaux de la sécurité civile",
+    "libelle_normalise": "moyens nationaux de la securite civile",
+    "page_source": "26;78",
+    "chunk_id_source": "C1674;C1679;C1680"
+  },
+  {
+    "node_id": "N2409",
+    "publication_id": "PUB155",
+    "type_noeud": "methode",
+    "libelle": "Déminage et dépollution pyrotechnique",
+    "libelle_normalise": "deminage et depollution pyrotechnique",
+    "page_source": "78",
+    "chunk_id_source": "C1679"
+  },
+  {
+    "node_id": "N2410",
+    "publication_id": "PUB155",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "Réserve nationale de matériels de secours",
+    "libelle_normalise": "reserve nationale de materiels de secours",
+    "page_source": "78",
+    "chunk_id_source": "C1679"
+  },
+  {
+    "node_id": "N2411",
+    "publication_id": "PUB155",
+    "type_noeud": "methode",
+    "libelle": "Revue stratégique des capacités de lutte contre les feux de forêt",
+    "libelle_normalise": "revue strategique des capacites de lutte contre les feux de foret",
+    "page_source": "78",
+    "chunk_id_source": "C1681"
+  },
+  {
+    "node_id": "N2412",
+    "publication_id": "PUB155",
+    "type_noeud": "action",
+    "libelle": "Renouvellement de la flotte d’hélicoptères",
+    "libelle_normalise": "renouvellement de la flotte d helicopteres",
+    "page_source": "78;79",
+    "chunk_id_source": "C1682"
+  },
+  {
+    "node_id": "N2413",
+    "publication_id": "PUB155",
+    "type_noeud": "action",
+    "libelle": "Diversification de la flotte d’avions bombardiers d’eau",
+    "libelle_normalise": "diversification de la flotte d avions bombardiers d eau",
+    "page_source": "79",
+    "chunk_id_source": "C1682"
+  },
+  {
+    "node_id": "N2414",
+    "publication_id": "PUB155",
+    "type_noeud": "notion_idee",
+    "libelle": "Robotique et drones pour les opérations de sécurité civile",
+    "libelle_normalise": "robotique et drones pour les operations de securite civile",
+    "page_source": "79",
+    "chunk_id_source": "C1682"
+  },
+  {
+    "node_id": "N2415",
+    "publication_id": "PUB155",
+    "type_noeud": "recommandation",
+    "libelle": "Programmation capacitaire pluriannuelle",
+    "libelle_normalise": "programmation capacitaire pluriannuelle",
+    "page_source": "79",
+    "chunk_id_source": "C1683"
+  },
+  {
+    "node_id": "N2416",
+    "publication_id": "PUB155",
+    "type_noeud": "probleme",
+    "libelle": "Formation et renouvellement des compétences spécialisées",
+    "libelle_normalise": "formation et renouvellement des competences specialisees",
+    "page_source": "79",
+    "chunk_id_source": "C1683"
+  },
+  {
+    "node_id": "N2417",
+    "publication_id": "PUB155",
+    "type_noeud": "notion_idee",
+    "libelle": "Opérations de secours",
+    "libelle_normalise": "operations de secours",
+    "page_source": "78",
+    "chunk_id_source": "C1679"
+  },
+  {
+    "node_id": "N2418",
+    "publication_id": "PUB155",
+    "type_noeud": "action",
+    "libelle": "Renouvellement des équipements",
+    "libelle_normalise": "renouvellement des equipements",
+    "page_source": "79",
+    "chunk_id_source": "C1682;C1683"
+  },
+  {
+    "node_id": "N2419",
+    "publication_id": "PUB155",
+    "type_noeud": "probleme",
+    "libelle": "Sécurité des personnels en intervention",
+    "libelle_normalise": "securite des personnels en intervention",
+    "page_source": "79",
+    "chunk_id_source": "C1682"
+  },
+  {
+    "node_id": "N2420",
+    "publication_id": "PUB155",
+    "type_noeud": "notion_idee",
+    "libelle": "Renforcement des capacités de sécurité civile",
+    "libelle_normalise": "renforcement des capacites de securite civile",
+    "page_source": "27;78;79",
+    "chunk_id_source": "C1675;C1681;C1683"
+  },
+  {
+    "node_id": "N2421",
+    "publication_id": "PUB155",
+    "type_noeud": "expert_public",
+    "libelle": "Régine Engström",
+    "libelle_normalise": "regine engstrom",
+    "page_source": "19",
+    "chunk_id_source": "C1684"
+  },
+  {
+    "node_id": "N0295",
+    "publication_id": "PUB155",
+    "type_noeud": "acteur",
+    "libelle": "Direction générale de la prévention des risques (Ministère de la Transition écologique)",
+    "libelle_normalise": "direction generale prevention risques ministere transition ecologique",
+    "page_source": "19;20",
+    "chunk_id_source": "C1684;C1686"
+  },
+  {
+    "node_id": "N0885",
+    "publication_id": "PUB155",
+    "type_noeud": "tendance",
+    "libelle": "Changement climatique : augmentation de la fréquence et de l’intensité des événements météorologiques extrêmes",
+    "libelle_normalise": "changement climatique : augmentation de la fréquence et de l’intensité des événements météorologiques extrêmes",
+    "page_source": "19;20",
+    "chunk_id_source": "C1684;C1685"
+  },
+  {
+    "node_id": "N0892",
+    "publication_id": "PUB155",
+    "type_noeud": "tendance",
+    "libelle": "Hausse de la sinistralité liée à la sécheresse et au retrait-gonflement des argiles",
+    "libelle_normalise": "hausse de la sinistralité liée à la sécheresse et au retrait-gonflement des argiles",
+    "page_source": "19",
+    "chunk_id_source": "C1684"
+  },
+  {
+    "node_id": "N0900",
+    "publication_id": "PUB155",
+    "type_noeud": "recommandation",
+    "libelle": "Actualisation des plans de prévention des risques en fonction du changement climatique",
+    "libelle_normalise": "actualisation des plans de prévention des risques en fonction du changement climatique",
+    "page_source": "20",
+    "chunk_id_source": "C1685;C1686"
+  },
+  {
+    "node_id": "N2422",
+    "publication_id": "PUB155",
+    "type_noeud": "notion_idee",
+    "libelle": "Prévention des risques",
+    "libelle_normalise": "prevention des risques",
+    "page_source": "19;20",
+    "chunk_id_source": "C1684;C1686"
+  },
+  {
+    "node_id": "N2423",
+    "publication_id": "PUB155",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "Trajectoire de référence pour l’adaptation climatique",
+    "libelle_normalise": "trajectoire de reference pour l adaptation climatique",
+    "page_source": "19;20",
+    "chunk_id_source": "C1684;C1685"
+  },
+  {
+    "node_id": "N2424",
+    "publication_id": "PUB155",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "Plan national d’adaptation au changement climatique",
+    "libelle_normalise": "plan national d adaptation au changement climatique",
+    "page_source": "20",
+    "chunk_id_source": "C1685"
+  },
+  {
+    "node_id": "N2425",
+    "publication_id": "PUB155",
+    "type_noeud": "methode",
+    "libelle": "Connaissance scientifique des aléas",
+    "libelle_normalise": "connaissance scientifique des aleas",
+    "page_source": "20",
+    "chunk_id_source": "C1686"
+  },
+  {
+    "node_id": "N2426",
+    "publication_id": "PUB155",
+    "type_noeud": "methode",
+    "libelle": "Maîtrise de l’urbanisation dans les zones exposées",
+    "libelle_normalise": "maitrise de l urbanisation dans les zones exposees",
+    "page_source": "20",
+    "chunk_id_source": "C1686"
+  },
+  {
+    "node_id": "N2427",
+    "publication_id": "PUB155",
+    "type_noeud": "methode",
+    "libelle": "Surveillance et prévision des phénomènes dangereux",
+    "libelle_normalise": "surveillance et prevision des phenomenes dangereux",
+    "page_source": "20",
+    "chunk_id_source": "C1686"
+  },
+  {
+    "node_id": "N2428",
+    "publication_id": "PUB155",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "Chaîne de vigilance et d’alerte",
+    "libelle_normalise": "chaine de vigilance et d alerte",
+    "page_source": "20;21",
+    "chunk_id_source": "C1686;C1687"
+  },
+  {
+    "node_id": "N2429",
+    "publication_id": "PUB155",
+    "type_noeud": "methode",
+    "libelle": "Développement de la culture du risque",
+    "libelle_normalise": "developpement de la culture du risque",
+    "page_source": "21",
+    "chunk_id_source": "C1687"
+  },
+  {
+    "node_id": "N2430",
+    "publication_id": "PUB155",
+    "type_noeud": "methode",
+    "libelle": "Accompagnement des collectivités dans la prévention",
+    "libelle_normalise": "accompagnement des collectivites dans la prevention",
+    "page_source": "21;22",
+    "chunk_id_source": "C1687;C1688"
+  },
+  {
+    "node_id": "N2431",
+    "publication_id": "PUB155",
+    "type_noeud": "notion_idee",
+    "libelle": "Résilience des territoires face aux risques climatiques",
+    "libelle_normalise": "resilience des territoires face aux risques climatiques",
+    "page_source": "20;22",
+    "chunk_id_source": "C1685;C1688"
+  },
+  {
+    "node_id": "N2432",
+    "publication_id": "PUB155",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "Financement des actions de prévention",
+    "libelle_normalise": "financement des actions de prevention",
+    "page_source": "22",
+    "chunk_id_source": "C1688"
+  },
+  {
+    "node_id": "N2433",
+    "publication_id": "PUB155",
+    "type_noeud": "methode",
+    "libelle": "Coordination territoriale de la prévention par les préfets",
+    "libelle_normalise": "coordination territoriale de la prevention par les prefets",
+    "page_source": "22",
+    "chunk_id_source": "C1688"
+  },
+  {
+    "node_id": "N2434",
+    "publication_id": "PUB155",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "Programmes d’actions de prévention des inondations",
+    "libelle_normalise": "programmes d actions de prevention des inondations",
+    "page_source": "22",
+    "chunk_id_source": "C1688"
+  },
+  {
+    "node_id": "N2435",
+    "publication_id": "PUB156",
+    "type_noeud": "expert_public",
+    "libelle": "François Chambon",
+    "libelle_normalise": "francois chambon",
+    "page_source": "",
+    "chunk_id_source": "C1689"
+  },
+  {
+    "node_id": "N2436",
+    "publication_id": "PUB156",
+    "type_noeud": "acteur",
+    "libelle": "Délégation à la prospective",
+    "libelle_normalise": "delegation a la prospective",
+    "page_source": "",
+    "chunk_id_source": "C1689"
+  },
+  {
+    "node_id": "N2437",
+    "publication_id": "PUB156",
+    "type_noeud": "acteur",
+    "libelle": "Comité des missions prospective",
+    "libelle_normalise": "comite des missions prospective",
+    "page_source": "",
+    "chunk_id_source": "C1689"
+  },
+  {
+    "node_id": "N2438",
+    "publication_id": "PUB156",
+    "type_noeud": "notion_idee",
+    "libelle": "Prospective ministérielle",
+    "libelle_normalise": "prospective ministerielle",
+    "page_source": "",
+    "chunk_id_source": "C1689"
+  },
+  {
+    "node_id": "N2439",
+    "publication_id": "PUB156",
+    "type_noeud": "notion_idee",
+    "libelle": "Exploration des futurs possibles, plausibles, probables et préférables",
+    "libelle_normalise": "exploration des futurs possibles plausibles probables et preferables",
+    "page_source": "",
+    "chunk_id_source": "C1689"
+  },
+  {
+    "node_id": "N2440",
+    "publication_id": "PUB156",
+    "type_noeud": "notion_idee",
+    "libelle": "Aide à la décision stratégique",
+    "libelle_normalise": "aide a la decision strategique",
+    "page_source": "",
+    "chunk_id_source": "C1689"
+  },
+  {
+    "node_id": "N2441",
+    "publication_id": "PUB156",
+    "type_noeud": "action",
+    "libelle": "Décloisonnement des services",
+    "libelle_normalise": "decloisonnement des services",
+    "page_source": "",
+    "chunk_id_source": "C1689"
+  },
+  {
+    "node_id": "N2442",
+    "publication_id": "PUB156",
+    "type_noeud": "action",
+    "libelle": "Accompagnement du changement",
+    "libelle_normalise": "accompagnement du changement",
+    "page_source": "",
+    "chunk_id_source": "C1689"
+  },
+  {
+    "node_id": "N2443",
+    "publication_id": "PUB156",
+    "type_noeud": "methode",
+    "libelle": "Confrontation des points de vue",
+    "libelle_normalise": "confrontation des points de vue",
+    "page_source": "",
+    "chunk_id_source": "C1689"
+  },
+  {
+    "node_id": "N2444",
+    "publication_id": "PUB156",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "Missions flash de prospective",
+    "libelle_normalise": "missions flash de prospective",
+    "page_source": "",
+    "chunk_id_source": "C1689"
+  },
+  {
+    "node_id": "N2445",
+    "publication_id": "PUB156",
+    "type_noeud": "action",
+    "libelle": "Formations et sensibilisations à la prospective",
+    "libelle_normalise": "formations et sensibilisations a la prospective",
+    "page_source": "",
+    "chunk_id_source": "C1689"
+  },
+  {
+    "node_id": "N2446",
+    "publication_id": "PUB156",
+    "type_noeud": "methode",
+    "libelle": "Diagnostic prospectif",
+    "libelle_normalise": "diagnostic prospectif",
+    "page_source": "",
+    "chunk_id_source": "C1689"
+  },
+  {
+    "node_id": "N2447",
+    "publication_id": "PUB156",
+    "type_noeud": "methode",
+    "libelle": "Identification des facteurs d'influence",
+    "libelle_normalise": "identification des facteurs d influence",
+    "page_source": "",
+    "chunk_id_source": "C1689"
+  },
+  {
+    "node_id": "N2448",
+    "publication_id": "PUB156",
+    "type_noeud": "methode",
+    "libelle": "Construction de scénarios prospectifs",
+    "libelle_normalise": "construction de scenarios prospectifs",
+    "page_source": "",
+    "chunk_id_source": "C1689"
+  },
+  {
+    "node_id": "N2449",
+    "publication_id": "PUB156",
+    "type_noeud": "notion_idee",
+    "libelle": "Scénarios tendanciels, de rupture et normatifs",
+    "libelle_normalise": "scenarios tendanciels de rupture et normatifs",
+    "page_source": "",
+    "chunk_id_source": "C1689"
+  },
+  {
+    "node_id": "N2450",
+    "publication_id": "PUB156",
+    "type_noeud": "recommandation",
+    "libelle": "Recommandations à court, moyen et long terme",
+    "libelle_normalise": "recommandations a court moyen et long terme",
+    "page_source": "",
+    "chunk_id_source": "C1689"
+  },
+  {
+    "node_id": "N2451",
+    "publication_id": "PUB156",
+    "type_noeud": "methode",
+    "libelle": "Diversité des profils mobilisés dans la prospective",
+    "libelle_normalise": "diversite des profils mobilises dans la prospective",
+    "page_source": "",
+    "chunk_id_source": "C1689"
+  },
+  {
+    "node_id": "N2452",
+    "publication_id": "PUB156",
+    "type_noeud": "methode",
+    "libelle": "Recours aux scénaristes et créateurs",
+    "libelle_normalise": "recours aux scenaristes et createurs",
+    "page_source": "",
+    "chunk_id_source": "C1689"
+  },
+  {
+    "node_id": "N2453",
+    "publication_id": "PUB156",
+    "type_noeud": "methode",
+    "libelle": "Recherche bibliographique",
+    "libelle_normalise": "recherche bibliographique",
+    "page_source": "",
+    "chunk_id_source": "C1689"
+  },
+  {
+    "node_id": "N2454",
+    "publication_id": "PUB156",
+    "type_noeud": "notion_idee",
+    "libelle": "Intelligence artificielle et gestion des titres",
+    "libelle_normalise": "intelligence artificielle et gestion des titres",
+    "page_source": "",
+    "chunk_id_source": "C1689"
+  },
+  {
+    "node_id": "N2455",
+    "publication_id": "PUB156",
+    "type_noeud": "notion_idee",
+    "libelle": "Police prédictive",
+    "libelle_normalise": "police predictive",
+    "page_source": "",
+    "chunk_id_source": "C1689"
+  },
+  {
+    "node_id": "N2456",
+    "publication_id": "PUB156",
+    "type_noeud": "probleme",
+    "libelle": "Vulnérabilités numériques des forces de sécurité intérieure",
+    "libelle_normalise": "vulnerabilites numeriques des forces de securite interieure",
+    "page_source": "",
+    "chunk_id_source": "C1689"
+  },
+  {
+    "node_id": "N0886",
+    "publication_id": "PUB156",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "Régime d’indemnisation des catastrophes naturelles, Cat-Nat",
+    "libelle_normalise": "régime d’indemnisation des catastrophes naturelles, cat-nat",
+    "page_source": "",
+    "chunk_id_source": "C1689"
+  },
+  {
+    "node_id": "N2457",
+    "publication_id": "PUB156",
+    "type_noeud": "probleme",
+    "libelle": "Biais cognitifs et institutionnels",
+    "libelle_normalise": "biais cognitifs et institutionnels",
+    "page_source": "",
+    "chunk_id_source": "C1689"
+  },
+  {
+    "node_id": "N2458",
+    "publication_id": "PUB157",
+    "type_noeud": "acteur",
+    "libelle": "Inspection générale de l’éducation, du sport et de la recherche",
+    "libelle_normalise": "inspection generale de l education du sport et de la recherche",
+    "page_source": "5",
+    "chunk_id_source": "C1690"
+  },
+  {
+    "node_id": "N2459",
+    "publication_id": "PUB157",
+    "type_noeud": "acteur",
+    "libelle": "Proviseurs des lycées durablement perturbés",
+    "libelle_normalise": "proviseurs des lycees durablement perturbes",
+    "page_source": "5;10;12",
+    "chunk_id_source": "C1690;C1697;C1699"
+  },
+  {
+    "node_id": "N2460",
+    "publication_id": "PUB157",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "Mission flash sur les lycées bloqués et durablement perturbés",
+    "libelle_normalise": "mission flash sur les lycees bloques et durablement perturbes",
+    "page_source": "5",
+    "chunk_id_source": "C1690"
+  },
+  {
+    "node_id": "N2461",
+    "publication_id": "PUB157",
+    "type_noeud": "probleme",
+    "libelle": "Blocages et perturbations durables des lycées",
+    "libelle_normalise": "blocages et perturbations durables des lycees",
+    "page_source": "5;6",
+    "chunk_id_source": "C1691"
+  },
+  {
+    "node_id": "N2462",
+    "publication_id": "PUB157",
+    "type_noeud": "probleme",
+    "libelle": "Dégradation des conditions matérielles et pédagogiques de scolarité",
+    "libelle_normalise": "degradation des conditions materielles et pedagogiques de scolarite",
+    "page_source": "5;6",
+    "chunk_id_source": "C1691;C1692"
+  },
+  {
+    "node_id": "N2463",
+    "publication_id": "PUB157",
+    "type_noeud": "tendance",
+    "libelle": "Durcissement des violences après les vacances de la Toussaint",
+    "libelle_normalise": "durcissement des violences apres les vacances de la toussaint",
+    "page_source": "5;6",
+    "chunk_id_source": "C1691"
+  },
+  {
+    "node_id": "N2464",
+    "publication_id": "PUB157",
+    "type_noeud": "probleme",
+    "libelle": "Configuration architecturale des lycées facilitant les intrusions",
+    "libelle_normalise": "configuration architecturale des lycees facilitant les intrusions",
+    "page_source": "7",
+    "chunk_id_source": "C1692"
+  },
+  {
+    "node_id": "N2465",
+    "publication_id": "PUB157",
+    "type_noeud": "tendance",
+    "libelle": "Interactions de proximité entre lycées et établissements universitaires",
+    "libelle_normalise": "interactions de proximite entre lycees et etablissements universitaires",
+    "page_source": "8",
+    "chunk_id_source": "C1693"
+  },
+  {
+    "node_id": "N2466",
+    "publication_id": "PUB157",
+    "type_noeud": "acteur",
+    "libelle": "Groupes extérieurs intervenant aux abords des lycées",
+    "libelle_normalise": "groupes exterieurs intervenant aux abords des lycees",
+    "page_source": "8;9",
+    "chunk_id_source": "C1693"
+  },
+  {
+    "node_id": "N2467",
+    "publication_id": "PUB157",
+    "type_noeud": "notion_idee",
+    "libelle": "Politisation des revendications lycéennes",
+    "libelle_normalise": "politisation des revendications lyceennes",
+    "page_source": "7;9;10",
+    "chunk_id_source": "C1692;C1694;C1696"
+  },
+  {
+    "node_id": "N2468",
+    "publication_id": "PUB157",
+    "type_noeud": "notion_idee",
+    "libelle": "Sentiment de relégation et d’inégalité parmi les lycéens",
+    "libelle_normalise": "sentiment de relegation et d inegalite parmi les lyceens",
+    "page_source": "10",
+    "chunk_id_source": "C1696"
+  },
+  {
+    "node_id": "N2469",
+    "publication_id": "PUB157",
+    "type_noeud": "tendance",
+    "libelle": "Émulation et surenchère numérique entre lycées",
+    "libelle_normalise": "emulation et surenchere numerique entre lycees",
+    "page_source": "9",
+    "chunk_id_source": "C1695"
+  },
+  {
+    "node_id": "N2470",
+    "publication_id": "PUB157",
+    "type_noeud": "probleme",
+    "libelle": "Épuisement physique et psychologique des personnels de direction",
+    "libelle_normalise": "epuisement physique et psychologique des personnels de direction",
+    "page_source": "10;11",
+    "chunk_id_source": "C1697;C1698"
+  },
+  {
+    "node_id": "N2471",
+    "publication_id": "PUB157",
+    "type_noeud": "probleme",
+    "libelle": "Fractures internes des équipes éducatives",
+    "libelle_normalise": "fractures internes des equipes educatives",
+    "page_source": "11",
+    "chunk_id_source": "C1697;C1698"
+  },
+  {
+    "node_id": "N2472",
+    "publication_id": "PUB157",
+    "type_noeud": "probleme",
+    "libelle": "Risque de décrochage scolaire après les blocages",
+    "libelle_normalise": "risque de decrochage scolaire apres les blocages",
+    "page_source": "5;13",
+    "chunk_id_source": "C1691;C1700"
+  },
+  {
+    "node_id": "N2473",
+    "publication_id": "PUB157",
+    "type_noeud": "probleme",
+    "libelle": "Menaces et cyberharcèlement visant les chefs d’établissement",
+    "libelle_normalise": "menaces et cyberharcelement visant les chefs d etablissement",
+    "page_source": "6;10;11",
+    "chunk_id_source": "C1691;C1697"
+  },
+  {
+    "node_id": "N2474",
+    "publication_id": "PUB157",
+    "type_noeud": "methode",
+    "libelle": "Accompagnement académique des équipes de direction",
+    "libelle_normalise": "accompagnement academique des equipes de direction",
+    "page_source": "11",
+    "chunk_id_source": "C1698"
+  },
+  {
+    "node_id": "N2475",
+    "publication_id": "PUB157",
+    "type_noeud": "recommandation",
+    "libelle": "Doctrine nationale de gestion des blocages et intrusions",
+    "libelle_normalise": "doctrine nationale de gestion des blocages et intrusions",
+    "page_source": "14",
+    "chunk_id_source": "C1701"
+  },
+  {
+    "node_id": "N2476",
+    "publication_id": "PUB157",
+    "type_noeud": "probleme",
+    "libelle": "Besoin de coordination territoriale de la présence préventive des forces de l’ordre",
+    "libelle_normalise": "besoin de coordination territoriale de la presence preventive des forces de l ordre",
+    "page_source": "12",
+    "chunk_id_source": "C1699"
+  },
+  {
+    "node_id": "N2477",
+    "publication_id": "PUB157",
+    "type_noeud": "recommandation",
+    "libelle": "Réserve académique de cadres mobilisables",
+    "libelle_normalise": "reserve academique de cadres mobilisables",
+    "page_source": "14",
+    "chunk_id_source": "C1701"
+  },
+  {
+    "node_id": "N2478",
+    "publication_id": "PUB157",
+    "type_noeud": "recommandation",
+    "libelle": "Veille des réseaux sociaux et partage d’informations",
+    "libelle_normalise": "veille des reseaux sociaux et partage d informations",
+    "page_source": "14",
+    "chunk_id_source": "C1701"
+  },
+  {
+    "node_id": "N2479",
+    "publication_id": "PUB157",
+    "type_noeud": "recommandation",
+    "libelle": "Tableau de bord de suivi post-crise",
+    "libelle_normalise": "tableau de bord de suivi post crise",
+    "page_source": "14",
+    "chunk_id_source": "C1701"
+  },
+  {
+    "node_id": "N2480",
+    "publication_id": "PUB157",
+    "type_noeud": "recommandation",
+    "libelle": "Retour d’expérience interinstitutionnel",
+    "libelle_normalise": "retour d experience interinstitutionnel",
+    "page_source": "14",
+    "chunk_id_source": "C1701"
+  },
+  {
+    "node_id": "N2481",
+    "publication_id": "PUB157",
+    "type_noeud": "recommandation",
+    "libelle": "Formation des personnels de direction à la gestion de crise",
+    "libelle_normalise": "formation des personnels de direction a la gestion de crise",
+    "page_source": "14",
+    "chunk_id_source": "C1701"
+  },
+  {
+    "node_id": "N2482",
+    "publication_id": "PUB157",
+    "type_noeud": "recommandation",
+    "libelle": "Sécurisation juridique des décisions liées aux blocages",
+    "libelle_normalise": "securisation juridique des decisions liees aux blocages",
+    "page_source": "14",
+    "chunk_id_source": "C1701"
+  },
+  {
+    "node_id": "N2483",
+    "publication_id": "PUB157",
+    "type_noeud": "probleme",
+    "libelle": "Besoin de reconstruction du dialogue lycéen",
+    "libelle_normalise": "besoin de reconstruction du dialogue lyceen",
+    "page_source": "13",
+    "chunk_id_source": "C1700"
+  },
+  {
+    "node_id": "N2484",
+    "publication_id": "PUB157",
+    "type_noeud": "probleme",
+    "libelle": "Besoin de rattrapage pédagogique après les perturbations",
+    "libelle_normalise": "besoin de rattrapage pedagogique apres les perturbations",
+    "page_source": "13",
+    "chunk_id_source": "C1700"
+  },
+  {
+    "node_id": "N2279",
+    "publication_id": "PUB157",
+    "type_noeud": "notion_idee",
+    "libelle": "Mobilisations lycéennes et sociales, automne 2026",
+    "libelle_normalise": "mobilisations lyceennes et sociales automne 2026",
+    "page_source": "5;6",
+    "chunk_id_source": "C1691"
+  },
+  {
+    "node_id": "N1747",
+    "publication_id": "PUB157",
+    "type_noeud": "notion_idee",
+    "libelle": "Destructions et dégradations volontaires",
+    "libelle_normalise": "destructions et degradations volontaires",
+    "page_source": "6;8",
+    "chunk_id_source": "C1691;C1693"
+  },
+  {
+    "node_id": "N2296",
+    "publication_id": "PUB157",
+    "type_noeud": "notion_idee",
+    "libelle": "Viralité numérique, amplificateur de tensions préexistantes",
+    "libelle_normalise": "viralite numerique amplificateur de tensions preexistantes",
+    "page_source": "9",
+    "chunk_id_source": "C1695"
+  },
+  {
+    "node_id": "N2297",
+    "publication_id": "PUB157",
+    "type_noeud": "probleme",
+    "libelle": "Réseaux sociaux, outils de coordination des violences urbaines",
+    "libelle_normalise": "reseaux sociaux outils de coordination des violences urbaines",
+    "page_source": "9",
+    "chunk_id_source": "C1695"
+  },
+  {
+    "node_id": "N2485",
+    "publication_id": "PUB158",
+    "type_noeud": "probleme",
+    "libelle": "Fraude au fret (détournement de marchandises par tromperie, notamment par usurpation d’identité de transporteurs)",
+    "libelle_normalise": "fraude au fret detournement de marchandises par tromperie notamment par usurpation d identite de transporteurs",
+    "page_source": "4",
+    "chunk_id_source": "C1702"
+  },
+  {
+    "node_id": "N2486",
+    "publication_id": "PUB158",
+    "type_noeud": "notion_idee",
+    "libelle": "Vol physique de marchandises",
+    "libelle_normalise": "vol physique de marchandises",
+    "page_source": "4",
+    "chunk_id_source": "C1702"
+  },
+  {
+    "node_id": "N2487",
+    "publication_id": "PUB158",
+    "type_noeud": "tendance",
+    "libelle": "Développement de la fraude au fret facilitée en ligne",
+    "libelle_normalise": "developpement de la fraude au fret facilitee en ligne",
+    "page_source": "4;5",
+    "chunk_id_source": "C1702;C1703"
+  },
+  {
+    "node_id": "N2488",
+    "publication_id": "PUB158",
+    "type_noeud": "acteur",
+    "libelle": "Réseaux criminels spécialisés dans la fraude au fret",
+    "libelle_normalise": "reseaux criminels specialises dans la fraude au fret",
+    "page_source": "3;10",
+    "chunk_id_source": "C1702;C1708"
+  },
+  {
+    "node_id": "N0112",
+    "publication_id": "PUB158",
+    "type_noeud": "acteur",
+    "libelle": "Europol",
+    "libelle_normalise": "Europol",
+    "page_source": "12",
+    "chunk_id_source": "C1711"
+  },
+  {
+    "node_id": "N2489",
+    "publication_id": "PUB158",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "Plateformes numériques de mise en relation du fret",
+    "libelle_normalise": "plateformes numeriques de mise en relation du fret",
+    "page_source": "7;8;9",
+    "chunk_id_source": "C1704;C1705;C1706"
+  },
+  {
+    "node_id": "N2490",
+    "publication_id": "PUB158",
+    "type_noeud": "methode",
+    "libelle": "Usurpation d’identité de sociétés de transport",
+    "libelle_normalise": "usurpation d identite de societes de transport",
+    "page_source": "8",
+    "chunk_id_source": "C1705"
+  },
+  {
+    "node_id": "N2491",
+    "publication_id": "PUB158",
+    "type_noeud": "methode",
+    "libelle": "Création et utilisation de sociétés écrans",
+    "libelle_normalise": "creation et utilisation de societes ecrans",
+    "page_source": "6;9",
+    "chunk_id_source": "C1704;C1706"
+  },
+  {
+    "node_id": "N1916",
+    "publication_id": "PUB158",
+    "type_noeud": "notion_idee",
+    "libelle": "Utilisation criminelle des infrastructures légales",
+    "libelle_normalise": "utilisation criminelle des infrastructures legales",
+    "page_source": "6;9",
+    "chunk_id_source": "C1704;C1706"
+  },
+  {
+    "node_id": "N2492",
+    "publication_id": "PUB158",
+    "type_noeud": "methode",
+    "libelle": "Rachat de sociétés de transport existantes par des réseaux criminels",
+    "libelle_normalise": "rachat de societes de transport existantes par des reseaux criminels",
+    "page_source": "9",
+    "chunk_id_source": "C1706"
+  },
+  {
+    "node_id": "N2493",
+    "publication_id": "PUB158",
+    "type_noeud": "methode",
+    "libelle": "Falsification de documents de transport et d’assurance",
+    "libelle_normalise": "falsification de documents de transport et d assurance",
+    "page_source": "3;8",
+    "chunk_id_source": "C1702;C1705"
+  },
+  {
+    "node_id": "N2494",
+    "publication_id": "PUB158",
+    "type_noeud": "methode",
+    "libelle": "Hameçonnage (technique de fraude consistant à usurper l’identité d’un organisme ou d’une personne de confiance pour obtenir des informations confidentielles, notamment des identifiants de connexion)",
+    "libelle_normalise": "hameconnage technique de fraude consistant a usurper l identite d un organisme ou d une personne de confiance pour obtenir des informations confidentielles notamment des identifiants de connexion",
+    "page_source": "8",
+    "chunk_id_source": "C1705"
+  },
+  {
+    "node_id": "N2495",
+    "publication_id": "PUB158",
+    "type_noeud": "methode",
+    "libelle": "Détournement de cargaisons vers des destinations non prévues",
+    "libelle_normalise": "detournement de cargaisons vers des destinations non prevues",
+    "page_source": "7;9",
+    "chunk_id_source": "C1704;C1706"
+  },
+  {
+    "node_id": "N2496",
+    "publication_id": "PUB158",
+    "type_noeud": "methode",
+    "libelle": "Sous-traitance à des transporteurs légitimes",
+    "libelle_normalise": "sous traitance a des transporteurs legitimes",
+    "page_source": "7;9",
+    "chunk_id_source": "C1704;C1706"
+  },
+  {
+    "node_id": "N2497",
+    "publication_id": "PUB158",
+    "type_noeud": "notion_idee",
+    "libelle": "Recel de marchandises détournées",
+    "libelle_normalise": "recel de marchandises detournees",
+    "page_source": "10",
+    "chunk_id_source": "C1707"
+  },
+  {
+    "node_id": "N2498",
+    "publication_id": "PUB158",
+    "type_noeud": "notion_idee",
+    "libelle": "Blanchiment des revenus criminels",
+    "libelle_normalise": "blanchiment des revenus criminels",
+    "page_source": "3;10",
+    "chunk_id_source": "C1702;C1708"
+  },
+  {
+    "node_id": "N2499",
+    "publication_id": "PUB158",
+    "type_noeud": "probleme",
+    "libelle": "Opacité des circuits de recel et des réseaux criminels",
+    "libelle_normalise": "opacite des circuits de recel et des reseaux criminels",
+    "page_source": "10",
+    "chunk_id_source": "C1707;C1708"
+  },
+  {
+    "node_id": "N2500",
+    "publication_id": "PUB158",
+    "type_noeud": "probleme",
+    "libelle": "Pertes financières liées à la fraude au fret",
+    "libelle_normalise": "pertes financieres liees a la fraude au fret",
+    "page_source": "11",
+    "chunk_id_source": "C1709"
+  },
+  {
+    "node_id": "N2501",
+    "publication_id": "PUB158",
+    "type_noeud": "probleme",
+    "libelle": "Perturbations des chaînes d’approvisionnement",
+    "libelle_normalise": "perturbations des chaines d approvisionnement",
+    "page_source": "11",
+    "chunk_id_source": "C1709"
+  },
+  {
+    "node_id": "N2502",
+    "publication_id": "PUB158",
+    "type_noeud": "signal_faible",
+    "libelle": "Intelligence artificielle générative et fraude documentaire",
+    "libelle_normalise": "intelligence artificielle generative et fraude documentaire",
+    "page_source": "11",
+    "chunk_id_source": "C1710"
+  },
+  {
+    "node_id": "N2503",
+    "publication_id": "PUB158",
+    "type_noeud": "signal_faible",
+    "libelle": "Cyberintrusions facilitant la fraude au fret",
+    "libelle_normalise": "cyberintrusions facilitant la fraude au fret",
+    "page_source": "6;8",
+    "chunk_id_source": "C1704;C1705"
+  },
+  {
+    "node_id": "N2504",
+    "publication_id": "PUB158",
+    "type_noeud": "methode",
+    "libelle": "Coopération entre forces de l’ordre et secteur logistique",
+    "libelle_normalise": "cooperation entre forces de l ordre et secteur logistique",
+    "page_source": "12",
+    "chunk_id_source": "C1711"
+  },
+  {
+    "node_id": "N2505",
+    "publication_id": "PUB159",
+    "type_noeud": "acteur",
+    "libelle": "Office fédéral allemand de police criminelle",
+    "libelle_normalise": "office federal allemand de police criminelle",
+    "page_source": "5",
+    "chunk_id_source": "C1712"
+  },
+  {
+    "node_id": "N1491",
+    "publication_id": "PUB159",
+    "type_noeud": "notion_idee",
+    "libelle": "Définition et critères de la criminalité organisée",
+    "libelle_normalise": "Définition et critères de la criminalité organisée",
+    "page_source": "5",
+    "chunk_id_source": "C1712"
+  },
+  {
+    "node_id": "N2506",
+    "publication_id": "PUB159",
+    "type_noeud": "tendance",
+    "libelle": "Hausse des enquêtes sur la criminalité organisée en Allemagne",
+    "libelle_normalise": "hausse des enquetes sur la criminalite organisee en allemagne",
+    "page_source": "6;7",
+    "chunk_id_source": "C1712"
+  },
+  {
+    "node_id": "N2507",
+    "publication_id": "PUB159",
+    "type_noeud": "tendance",
+    "libelle": "Prédominance du narcotrafic dans les enquêtes allemandes",
+    "libelle_normalise": "predominance du narcotrafic dans les enquetes allemandes",
+    "page_source": "22",
+    "chunk_id_source": "C1721"
+  },
+  {
+    "node_id": "N2508",
+    "publication_id": "PUB159",
+    "type_noeud": "tendance",
+    "libelle": "Dimension transnationale de la criminalité organisée",
+    "libelle_normalise": "dimension transnationale de la criminalite organisee",
+    "page_source": "28",
+    "chunk_id_source": "C1722"
+  },
+  {
+    "node_id": "N2509",
+    "publication_id": "PUB159",
+    "type_noeud": "notion_idee",
+    "libelle": "Criminalité structurée grave, distincte de la criminalité organisée",
+    "libelle_normalise": "criminalite structuree grave distincte de la criminalite organisee",
+    "page_source": "32",
+    "chunk_id_source": "C1724"
+  },
+  {
+    "node_id": "N0941",
+    "publication_id": "PUB159",
+    "type_noeud": "notion_idee",
+    "libelle": "Crime-as-a-Service : vente de services permettant à d’autres criminels de commettre plus facilement des infractions",
+    "libelle_normalise": "crime-as-a-service : vente de services permettant à d’autres criminels de commettre plus facilement des infractions",
+    "page_source": "20",
+    "chunk_id_source": "C1718"
+  },
+  {
+    "node_id": "N2510",
+    "publication_id": "PUB159",
+    "type_noeud": "tendance",
+    "libelle": "Développement des services criminels externalisés",
+    "libelle_normalise": "developpement des services criminels externalises",
+    "page_source": "20",
+    "chunk_id_source": "C1718"
+  },
+  {
+    "node_id": "N2511",
+    "publication_id": "PUB159",
+    "type_noeud": "methode",
+    "libelle": "Blanchiment à la demande (Money-Laundering-as-a-Service)",
+    "libelle_normalise": "blanchiment a la demande money laundering as a service",
+    "page_source": "13;20",
+    "chunk_id_source": "C1714;C1718"
+  },
+  {
+    "node_id": "N2512",
+    "publication_id": "PUB159",
+    "type_noeud": "methode",
+    "libelle": "Systèmes bancaires clandestins de blanchiment",
+    "libelle_normalise": "systemes bancaires clandestins de blanchiment",
+    "page_source": "13",
+    "chunk_id_source": "C1714"
+  },
+  {
+    "node_id": "N2513",
+    "publication_id": "PUB159",
+    "type_noeud": "methode",
+    "libelle": "Blanchiment de cryptomonnaies par des services de mixage",
+    "libelle_normalise": "blanchiment de cryptomonnaies par des services de mixage",
+    "page_source": "13",
+    "chunk_id_source": "C1714"
+  },
+  {
+    "node_id": "N1916",
+    "publication_id": "PUB159",
+    "type_noeud": "notion_idee",
+    "libelle": "Utilisation criminelle des infrastructures légales",
+    "libelle_normalise": "utilisation criminelle des infrastructures legales",
+    "page_source": "13",
+    "chunk_id_source": "C1714"
+  },
+  {
+    "node_id": "N2049",
+    "publication_id": "PUB159",
+    "type_noeud": "instrument_dispositif",
+    "libelle": "Saisies pénales des avoirs criminels",
+    "libelle_normalise": "saisies pénales des avoirs criminels",
+    "page_source": "11;12",
+    "chunk_id_source": "C1713"
+  },
+  {
+    "node_id": "N2514",
+    "publication_id": "PUB159",
+    "type_noeud": "probleme",
+    "libelle": "Écart entre les revenus criminels et les avoirs saisis",
+    "libelle_normalise": "ecart entre les revenus criminels et les avoirs saisis",
+    "page_source": "10;11;12",
+    "chunk_id_source": "C1713"
+  },
+  {
+    "node_id": "N2515",
+    "publication_id": "PUB159",
+    "type_noeud": "tendance",
+    "libelle": "Intensification des violences et de l’armement criminel",
+    "libelle_normalise": "intensification des violences et de l armement criminel",
+    "page_source": "14;15;16",
+    "chunk_id_source": "C1715"
+  },
+  {
+    "node_id": "N2516",
+    "publication_id": "PUB159",
+    "type_noeud": "notion_idee",
+    "libelle": "Violence à la demande (Violence-as-a-Service)",
+    "libelle_normalise": "violence a la demande violence as a service",
+    "page_source": "14;20",
+    "chunk_id_source": "C1715;C1718"
+  },
+  {
+    "node_id": "N1720",
+    "publication_id": "PUB159",
+    "type_noeud": "probleme",
+    "libelle": "Recrutement de jeunes vulnérables pour des violences commanditées par les réseaux criminels",
+    "libelle_normalise": "recrutement de jeunes vulnérables pour des violences commanditées par les réseaux criminels",
+    "page_source": "20",
+    "chunk_id_source": "C1719"
+  },
+  {
+    "node_id": "N2517",
+    "publication_id": "PUB159",
+    "type_noeud": "methode",
+    "libelle": "Recrutement de mineurs sur les réseaux sociaux et plateformes de jeux",
+    "libelle_normalise": "recrutement de mineurs sur les reseaux sociaux et plateformes de jeux",
+    "page_source": "20",
+    "chunk_id_source": "C1719"
+  },
+  {
+    "node_id": "N2518",
+    "publication_id": "PUB159",
+    "type_noeud": "methode",
+    "libelle": "Ludification du recrutement criminel des mineurs (présentation d’actes délictueux comme des missions de jeu à accomplir en échange de récompenses)",
+    "libelle_normalise": "ludification du recrutement criminel des mineurs presentation d actes delictueux comme des missions de jeu a accomplir en echange de recompenses",
+    "page_source": "21",
+    "chunk_id_source": "C1719"
+  },
+  {
+    "node_id": "N2519",
+    "publication_id": "PUB159",
+    "type_noeud": "methode",
+    "libelle": "Coopération policière européenne contre les violences commanditées",
+    "libelle_normalise": "cooperation policiere europeenne contre les violences commanditees",
+    "page_source": "15",
+    "chunk_id_source": "C1715"
+  },
+  {
+    "node_id": "N1493",
+    "publication_id": "PUB159",
+    "type_noeud": "notion_idee",
+    "libelle": "Corruption systémique des organisations criminelles",
+    "libelle_normalise": "Corruption systémique des organisations criminelles",
+    "page_source": "17;18",
+    "chunk_id_source": "C1716"
+  },
+  {
+    "node_id": "N1555",
+    "publication_id": "PUB159",
+    "type_noeud": "probleme",
+    "libelle": "Corruption des institutions publiques et menace sur l'État de droit",
+    "libelle_normalise": "corruption des institutions publiques et menace sur l'état de droit",
+    "page_source": "17;18",
+    "chunk_id_source": "C1716"
+  },
+  {
+    "node_id": "N2520",
+    "publication_id": "PUB159",
+    "type_noeud": "methode",
+    "libelle": "Utilisation de personnels initiés dans les entreprises et administrations",
+    "libelle_normalise": "utilisation de personnels inities dans les entreprises et administrations",
+    "page_source": "17;18",
+    "chunk_id_source": "C1716"
+  },
+  {
+    "node_id": "N2521",
+    "publication_id": "PUB159",
+    "type_noeud": "methode",
+    "libelle": "Intimidation des témoins, magistrats et enquêteurs",
+    "libelle_normalise": "intimidation des temoins magistrats et enqueteurs",
+    "page_source": "18",
+    "chunk_id_source": "C1716"
+  },
+  {
+    "node_id": "N2522",
+    "publication_id": "PUB159",
+    "type_noeud": "probleme",
+    "libelle": "Influence criminelle sur les structures politiques, administratives et économiques",
+    "libelle_normalise": "influence criminelle sur les structures politiques administratives et economiques",
+    "page_source": "17;18",
+    "chunk_id_source": "C1716"
+  },
+  {
+    "node_id": "N2523",
+    "publication_id": "PUB159",
+    "type_noeud": "tendance",
+    "libelle": "Fragmentation des services de communication chiffrée utilisés par les réseaux criminels",
+    "libelle_normalise": "fragmentation des services de communication chiffree utilises par les reseaux criminels",
+    "page_source": "19",
+    "chunk_id_source": "C1717"
+  },
+  {
+    "node_id": "N2524",
+    "publication_id": "PUB159",
+    "type_noeud": "methode",
+    "libelle": "Exploitation policière des données de communications déchiffrées",
+    "libelle_normalise": "exploitation policiere des donnees de communications dechiffrees",
+    "page_source": "19",
+    "chunk_id_source": "C1717"
+  },
+  {
+    "node_id": "N2525",
+    "publication_id": "PUB159",
+    "type_noeud": "methode",
+    "libelle": "Coopération policière transnationale contre la criminalité organisée",
+    "libelle_normalise": "cooperation policiere transnationale contre la criminalite organisee",
+    "page_source": "28;29;30",
+    "chunk_id_source": "C1722"
+  },
+  {
+    "node_id": "N2526",
+    "publication_id": "PUB159",
+    "type_noeud": "signal_faible",
+    "libelle": "Instrumentalisation possible des réseaux criminels par des acteurs étatiques",
+    "libelle_normalise": "instrumentalisation possible des reseaux criminels par des acteurs etatiques",
+    "page_source": "31",
+    "chunk_id_source": "C1723"
+  },
+  {
+    "node_id": "N2527",
+    "publication_id": "PUB159",
+    "type_noeud": "signal_faible",
+    "libelle": "Utilisation de l’intelligence artificielle dans les activités criminelles organisées",
+    "libelle_normalise": "utilisation de l intelligence artificielle dans les activites criminelles organisees",
+    "page_source": "21",
+    "chunk_id_source": "C1720"
+  },
+  {
+    "node_id": "N2528",
+    "publication_id": "PUB160",
+    "type_noeud": "methode",
+    "libelle": "Spoofing téléphonique (usurpation du numéro de téléphone d'un interlocuteur légitime), fraude au faux conseiller bancaire",
+    "libelle_normalise": "spoofing telephonique usurpation du numero de telephone d un interlocuteur legitime fraude au faux conseiller bancaire",
+    "page_source": "02:03–02:25;06:06–07:03",
+    "chunk_id_source": "C1726"
+  },
+  {
+    "node_id": "N2529",
+    "publication_id": "PUB160",
+    "type_noeud": "methode",
+    "libelle": "Ingénierie sociale (techniques de manipulation psychologique visant à obtenir des informations ou à faire accomplir des actions), exploitation de la confiance, de l’urgence et du stress",
+    "libelle_normalise": "ingenierie sociale techniques de manipulation psychologique visant a obtenir des informations ou a faire accomplir des actions exploitation de la confiance de l urgence et du stress",
+    "page_source": "06:41–08:12",
+    "chunk_id_source": "C1727"
+  },
+  {
+    "node_id": "N2530",
+    "publication_id": "PUB160",
+    "type_noeud": "methode",
+    "libelle": "Hameçonnage, détournement des identifiants bancaires par des liens frauduleux",
+    "libelle_normalise": "hameconnage detournement des identifiants bancaires par des liens frauduleux",
+    "page_source": "02:27–02:39",
+    "chunk_id_source": "C1728"
+  },
+  {
+    "node_id": "N2531",
+    "publication_id": "PUB160",
+    "type_noeud": "notion_idee",
+    "libelle": "Opération de paiement non autorisée, distinction avec un paiement effectué sous l'effet d'une tromperie",
+    "libelle_normalise": "operation de paiement non autorisee distinction avec un paiement effectue sous l effet d une tromperie",
+    "page_source": "28:26–30:14",
+    "chunk_id_source": "C1729"
+  },
+  {
+    "node_id": "N2532",
+    "publication_id": "PUB160",
+    "type_noeud": "notion_idee",
+    "libelle": "Négligence grave du client, appréciation judiciaire au cas par cas",
+    "libelle_normalise": "negligence grave du client appreciation judiciaire au cas par cas",
+    "page_source": "19:34–21:37",
+    "chunk_id_source": "C1730"
+  },
+  {
+    "node_id": "N2533",
+    "publication_id": "PUB160",
+    "type_noeud": "notion_idee",
+    "libelle": "Authentification bancaire, distinction entre preuve technique et consentement",
+    "libelle_normalise": "authentification bancaire distinction entre preuve technique et consentement",
+    "page_source": "14:15–16:50",
+    "chunk_id_source": "C1731"
+  },
+  {
+    "node_id": "N2534",
+    "publication_id": "PUB160",
+    "type_noeud": "probleme",
+    "libelle": "Ingénierie sociale, sophistication croissante des techniques de manipulation",
+    "libelle_normalise": "ingenierie sociale sophistication croissante des techniques de manipulation",
+    "page_source": "23:33–25:48",
+    "chunk_id_source": "C1732"
+  },
+  {
+    "node_id": "N2535",
+    "publication_id": "PUB160",
+    "type_noeud": "tendance",
+    "libelle": "Sensibilisation des clients, évolution de l'appréciation de leur vigilance",
+    "libelle_normalise": "sensibilisation des clients evolution de l appreciation de leur vigilance",
+    "page_source": "10:54–13:22",
+    "chunk_id_source": "C1733"
+  },
+  {
+    "node_id": "N2536",
+    "publication_id": "PUB160",
+    "type_noeud": "notion_idee",
+    "libelle": "Fraude au faux conseiller, absence de remboursement systématique",
+    "libelle_normalise": "fraude au faux conseiller absence de remboursement systematique",
+    "page_source": "18:52–21:37",
+    "chunk_id_source": "C1734"
+  },
+  {
+    "node_id": "N2537",
+    "publication_id": "PUB160",
+    "type_noeud": "notion_idee",
+    "libelle": "Preuve de l'authentification des paiements, charge pesant sur la banque",
+    "libelle_normalise": "preuve de l authentification des paiements charge pesant sur la banque",
+    "page_source": "15:04–18:17",
+    "chunk_id_source": "C1735"
+  },
+  {
+    "node_id": "N2538",
+    "publication_id": "PUB160",
+    "type_noeud": "notion_idee",
+    "libelle": "Opérations non autorisées, remboursement immédiat par la banque",
+    "libelle_normalise": "operations non autorisees remboursement immediat par la banque",
+    "page_source": "33:38–35:29",
+    "chunk_id_source": "C1736"
+  },
+  {
+    "node_id": "N2539",
+    "publication_id": "PUB160",
+    "type_noeud": "notion_idee",
+    "libelle": "Banque, détection des anomalies apparentes dans les opérations autorisées",
+    "libelle_normalise": "banque detection des anomalies apparentes dans les operations autorisees",
+    "page_source": "26:47–28:25",
+    "chunk_id_source": "C1737"
+  },
+  {
+    "node_id": "N2540",
+    "publication_id": "PUB160",
+    "type_noeud": "notion_idee",
+    "libelle": "Indemnisation des victimes, distinction entre responsabilité bancaire et solidarité nationale",
+    "libelle_normalise": "indemnisation des victimes distinction entre responsabilite bancaire et solidarite nationale",
+    "page_source": "40:53–42:34",
+    "chunk_id_source": "C1738"
+  },
+  {
+    "node_id": "N2541",
+    "publication_id": "PUB160",
+    "type_noeud": "tendance",
+    "libelle": "Réforme européenne des services de paiement, renforcement envisagé de la protection contre les fraudes",
+    "libelle_normalise": "reforme europeenne des services de paiement renforcement envisage de la protection contre les fraudes",
+    "page_source": "43:47–46:55",
+    "chunk_id_source": "C1739"
+  },
+  {
+    "node_id": "N2542",
+    "publication_id": "PUB160",
+    "type_noeud": "probleme",
+    "libelle": "Responsabilité des plateformes et opérateurs de télécommunications dans la prévention des fraudes",
+    "libelle_normalise": "responsabilite des plateformes et operateurs de telecommunications dans la prevention des fraudes",
+    "page_source": "39:32–39:58;46:19–46:40",
+    "chunk_id_source": "C1740"
+  },
+  {
+    "node_id": "N2543",
+    "publication_id": "PUB160",
+    "type_noeud": "probleme",
+    "libelle": "Cyberescroqueries, exposition particulière des personnes économiquement vulnérables",
+    "libelle_normalise": "cyberescroqueries exposition particuliere des personnes economiquement vulnerables",
+    "page_source": "50:45–53:03",
+    "chunk_id_source": "C1741"
+  },
+  {
+    "node_id": "N2544",
+    "publication_id": "PUB160",
+    "type_noeud": "notion_idee",
+    "libelle": "Répartition du risque de fraude, responsabilité des prestataires de paiement",
+    "libelle_normalise": "repartition du risque de fraude responsabilite des prestataires de paiement",
+    "page_source": "38:18–39:28",
+    "chunk_id_source": "C1742"
   }
 ]
